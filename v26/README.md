@@ -1,8 +1,10 @@
 # Hero on Node 26 + Chrome 143
 
-This fork's `node26-chrome143` branch makes the Hero monorepo build and run on Node.js 26 (Active LTS since
-2026-10-28), and moves Hero's default browser from Chrome 139 to Chrome 143. This folder holds the scripts
-used to check that, plus a postinstall patch for people who use the npm-published `2.0.0-alpha.34` packages.
+The `node26-chrome143` branch of [Stag-Org/hero](https://github.com/Stag-Org/hero) (a fork of
+[ulixee/hero](https://github.com/ulixee/hero)) makes the Hero monorepo build and run on Node.js 26 (Active LTS
+since 2026-10-28), moves Hero's default browser from Chrome 139 to Chrome 143, and renames the published
+packages from `@ulixee/*` to `@stag-org/*` for GitHub Packages. This folder holds the scripts used to check
+that, plus a postinstall patch for people who use upstream's npm-published `@ulixee` `2.0.0-alpha.34` packages.
 
 ## What the branch changes
 
@@ -14,9 +16,18 @@ used to check that, plus a postinstall patch for people who use the npm-publishe
 | `yarn.lock` | Chrome 143, `better-sqlite3` 12.11.1, `yargs` 17.7.2 → 17.7.3 | yargs 17.7.2 can't be loaded via `require('yargs/yargs')` on Node 26 (its extensionless CommonJS file sits in a `"type": "module"` package, which Node 26 now runs as ESM). 17.7.3 fixes that. Nothing else in the lockfile moved. |
 | `double-agent-stacks/data/external/userAgentConfig.json` | `chrome-139-0, chrome-138-0` → `chrome-143-0, chrome-142-0` | What `syncLatestAgentIds.ts` writes for the new default browser. |
 | `.github/workflows/lint-and-test.yml` | Test matrix runs Node 26 only (was 20 and 22), including the older-Chrome jobs; `PUPPETEER_SKIP_DOWNLOAD`; lint runs on the Ubuntu job again | Lint was tied to Node 18, which upstream had already dropped from the matrix, so it had stopped running. It passes on Node 26 (662 files, 0 errors). Puppeteer: see "Known Node 26 issues" below. |
-| `.github/workflows/{js-branch,double-agent-probes,double-agent-rsync,emulator-data,profile-doms,new-profiles}.yml` | `node-version` `18`/`20` → `26`; `PUPPETEER_SKIP_DOWNLOAD` | None of these jobs runs DoubleAgent's puppeteer runner. The data workflows need Ulixee's secrets and servers, so they can't run on a fork; `emulator-data` and `new-profiles` also build `main`, not this branch. |
+| `.github/workflows/{js-branch,double-agent-probes,double-agent-rsync,emulator-data,profile-doms,new-profiles}.yml` | `node-version` `18`/`20` → `26`; `PUPPETEER_SKIP_DOWNLOAD` | None of these jobs runs DoubleAgent's puppeteer runner. |
 | `.nvmrc` | `20` → `26` | |
 | `tsconfig.json`, `tsconfig.dist.json` | exclude `v26` | Keeps this folder out of `build/`. |
+
+### Stag-Org namespace
+
+| What | Change |
+|---|---|
+| Package names | The 17 published packages are now `@stag-org/*`: `commons`, `net`, `js-path`, `hero`, `hero-core`, `hero-interfaces`, `hero-playground`, `hero-plugin-utils`, `hero-timetravel`, `real-user-agents`, `default-browser-emulator`, `default-human-emulator`, `execute-js-plugin`, `unblocked-agent`, `unblocked-agent-mitm`, `unblocked-agent-mitm-socket`, `unblocked-specification` (1,676 references in 485 files). `commons` and `net` count because `package.dist.json` publishes them. Unchanged: the private workspace packages (`@ulixee/hero-testing`, `@ulixee/double-agent-stacks`, …), Ulixee's own packages this repo depends on (`@ulixee/chrome-143-0`, `awaited-dom`, `chrome-app`, `repo-tools`), and the changelogs. |
+| Publishing | Each published `package.json` has `publishConfig.registry` set to `https://npm.pkg.github.com`; the root `package.json`'s `repository` (copied into every published package) is `Stag-Org/hero`; `.npmrc` and `double-agent/.npmrc` map `@stag-org` to GitHub Packages, like other Stag-Org repos. |
+| Data repos | `.gitmodules`, the data workflows, `browser-profiler/main/scripts/cloneData.ts` and `default-browser-emulator/bin/downloadData.ts` use the Stag-Org forks of `browser-profile-data`, `double-agent-probes` and `unblocked-emulator-data`. |
+| Server | `collect-controller`'s `prod` script no longer hardcodes Ulixee's domains, `double-agent/.env.defaults` no longer names Ulixee's server, `browser-profiler/.env.defaults` points at `localhost`, and the workflows take the server from repository variables (below). `js-branch.yml` pushes its `-built-js` branch to this repo instead of `ulixee/hero`. |
 
 ## Known Node 26 issues this branch does not fix
 
@@ -29,6 +40,55 @@ used to check that, plus a postinstall patch for people who use the npm-publishe
   skips it because it's optional.
 - **Warnings, not errors:** Node prints `DEP0194` (HTTP/2 priority signaling was removed in Node 24.2 / 22.23, so
   the priority Hero forwards from Chrome is now ignored) and `DEP0169` (`url.parse()` in `lookupPublicIp.ts`).
+
+## Running the data workflows on Stag-Org
+
+The DA Probes, Emulator Data, Profiles, Profile:DOM and Rsync workflows refresh browser profiles and emulator data.
+Upstream ran them with Ulixee's own credentials and server, which a fork can't use. To run them here:
+
+**Repository secrets** (Settings → Secrets and variables → Actions):
+
+| Secret | What |
+|---|---|
+| `PAT` | A token with write access to `Stag-Org/hero` and the three Stag-Org data repos (the workflows commit to them) |
+| `BROWSERSTACK_USER`, `BROWSERSTACK_ACCESS_KEY` | A BrowserStack Automate account (Profiles, Profile:DOM) |
+| `SSH_KEY`, `KNOWN_HOSTS` | A private key that can log in as root on your DoubleAgent server, and that server's host key (Rsync) |
+
+**Repository variables:**
+
+| Variable | Example | Used by |
+|---|---|---|
+| `DA_SERVER` | `203.0.113.10` | Rsync: where to copy and restart DoubleAgent |
+| `DA_COLLECT_CONTROLLER_HOST` | `http://da.example.com:3000` | Profiles, Profile:DOM: the BrowserStack browsers get their test assignments from it |
+
+**The DoubleAgent server** (the code is `double-agent/` in this repo; `yarn prod` runs `collect-controller`):
+
+- A Linux machine with root (the TCP plugin captures packets) and ports 80, 443, 3000 and 3001–20000 open.
+- Node 24 via nvm, plus Yarn 1, pm2 and `libpcap-dev`. Not Node 26: the `pcap` module doesn't compile on it.
+- Four hostnames pointing at it: a main domain, `sub.` and `tls.` names under it, and one on a different
+  registrable domain for the cross-site tests. Let's Encrypt certificates in `/etc/letsencrypt/live/<MAIN_DOMAIN>`
+  (also covering the sub and cross-site names, since the HTTP servers use it for all three) and
+  `/etc/letsencrypt/live/<TLS_DOMAIN>`.
+- `~/double-agent/.env` with `MAIN_DOMAIN`, `SUB_DOMAIN`, `TLS_DOMAIN` and `CROSS_DOMAIN`. The build copies it next
+  to the code and it overrides `.env.defaults`; Rsync doesn't overwrite it.
+- `~/.npmrc` with a token that can read Stag-Org's packages (`//npm.pkg.github.com/:_authToken=…`). DoubleAgent
+  installs `@stag-org/commons` and friends from GitHub Packages when it's built outside the monorepo, so
+  **publish the packages first**. The Rsync workflow's own build step has the same need.
+
+Scheduled workflows only run from the default branch (and GitHub may want them enabled in the Actions tab of a
+fork), so these start running on their own only once this branch is merged into `main`. Until the secrets and
+variables exist they will fail.
+
+## Publishing to GitHub Packages
+
+Not tried yet. Upstream's flow, from its scripts: `yarn build:dist` compiles into `build-dist/` and writes each
+package's final `package.json` (with the `publishConfig` above); `build-dist/package.json` then has a `dist` script
+that runs lerna-lite's `publish from-package`. You need a token with `write:packages` in `~/.npmrc`
+(`//npm.pkg.github.com/:_authToken=…`).
+
+To use them in another project, add `@stag-org:registry=https://npm.pkg.github.com` and a token with
+`read:packages` to its `.npmrc`, then `npm install @stag-org/hero-playground` (or `@stag-org/hero` +
+`@stag-org/hero-core`).
 
 ## Building on Node 26
 
@@ -78,11 +138,17 @@ them, and fails the install if Hero couldn't use Chrome 143.
 | npm `alpha.34` + `better-sqlite3` override | 139.0.7258.155 | Chrome 139, macOS 14.1 | 10/10 |
 | npm `alpha.34` + data patched by hand | 143.0.7499.193 | Chrome 143, macOS 15.1 | 10/10 |
 | npm `alpha.34` + `npm-postinstall/` | 143.0.7499.193 | Chrome 143, macOS 26.1 | 10/10 |
-| This branch's `build/` | 143.0.7499.193 | Chrome 143, macOS 12.1 | 10/10 |
+| This branch's `build/` (`@ulixee` names) | 143.0.7499.193 | Chrome 143, macOS 12.1 | 10/10 |
+| This branch's `build/` (`@stag-org` names, clean rebuild) | 143.0.7499.193 | Chrome 143, macOS 14.1 | 10/10 |
 
 The emulated OS is picked at random per session. In every run the only Node warning was `DEP0194`, and the
 only Hero log warnings were Chrome's own GPU messages on stderr. `load-test.mjs` loaded every package with no
-deprecation warnings.
+deprecation warnings, under both names.
+
+After the rename, on the rebuilt `build/`: lint passes, and six Jest files (`client` and `core` basics, `core`
+resources, `execute-js`, browser detection, `BrowserProcess`) pass 60/60. In the first CI run with Node 26 only
+(before the rename), all four Ubuntu jobs passed every suite except `dns.test.js` (below) and lint passed; the
+Windows and macOS jobs were cancelled partway through when the repo moved to Stag-Org.
 
 The full Jest suite on GitHub Actions (run [47161493026](https://github.com/ngault/hero/actions/runs/47161493026),
 when the matrix still had Node 20, 22 and 26):
@@ -100,5 +166,5 @@ The one failure everywhere is `agent/mitm/test/dns.test.js` ("should cache and r
 Locally on macOS, `default-browser-emulator/test/polyfills.test.js` fails 5/5 (Chrome stops responding while the
 DOM extractor walks `window`), with Chrome 139 too and on Node 24. It passes on GitHub's Linux and Windows runners.
 
-Not tested: how well Chrome 143 avoids bot detection (DoubleAgent), and the data workflows (they need Ulixee's
-secrets).
+Not tested: how well Chrome 143 avoids bot detection (DoubleAgent), publishing to GitHub Packages, and the data
+workflows (they need the secrets, variables and server described above).

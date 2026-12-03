@@ -35,18 +35,18 @@ jobs:
         uses: shimataro/ssh-key-action@v2
         with:
           key: ${{ secrets.SSH_KEY }}
-          name: id_rsa_ulixee_digital_ocean
+          name: id_da_server
           known_hosts: ${{ secrets.KNOWN_HOSTS }}
 
       - name: rsync over ssh
         working-directory: ./double-agent
-        run: rsync -avzhm -e "ssh -i ~/.ssh/id_rsa_ulixee_digital_ocean" --exclude-from '.rsyncignore' . root@$REMOTE:~/double-agent
+        run: rsync -avzhm -e "ssh -i ~/.ssh/id_da_server" --exclude-from '.rsyncignore' . root@$REMOTE:~/double-agent
         env:
-          REMOTE: 174.138.36.46
+          REMOTE: ${{ vars.DA_SERVER }}
 
       - name: reboot server
         run: |
-          ssh -i "~/.ssh/id_rsa_ulixee_digital_ocean" "root@$REMOTE" /bin/bash << EOF
+          ssh -i "~/.ssh/id_da_server" "root@$REMOTE" /bin/bash << EOF
             cd double-agent
             source "\$HOME/.nvm/nvm.sh"
             pm2 stop da &> /dev/null
@@ -57,4 +57,4 @@ jobs:
             pm2 start "yarn prod" --name=da --time
           EOF
         env:
-          REMOTE: 174.138.36.46
+          REMOTE: ${{ vars.DA_SERVER }}

@@ -28,7 +28,7 @@ jobs:
         with:
           ref: main
           token: ${{ secrets.PAT }}
-          repository: ulixee/browser-profile-data
+          repository: Stag-Org/browser-profile-data
           path: browser-profile-data
 
       - uses: actions/setup-node@v4

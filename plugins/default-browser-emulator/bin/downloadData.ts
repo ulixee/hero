@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { httpGet } from '@ulixee/commons/lib/downloadFile';
+import { httpGet } from '@stag-org/commons/lib/downloadFile';
 import * as Tar from 'tar';
 import { createGunzip } from 'zlib';
 import { emulatorDataDir } from '../paths';
@@ -7,7 +7,7 @@ import { emulatorDataDir } from '../paths';
 /**
  * Download the latest data files for the browser engines into ./data
  */
-const url = 'https://github.com/ulixee/unblocked-emulator-data/archive/refs/heads/main.tar.gz';
+const url = 'https://github.com/Stag-Org/unblocked-emulator-data/archive/refs/heads/main.tar.gz';
 
 (async function downloadData() {
   return new Promise((resolve, reject) => {

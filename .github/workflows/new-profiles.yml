@@ -16,6 +16,8 @@ jobs:
     env:
       # puppeteer 23 (used only by DoubleAgent's puppeteer runner) cannot unpack its Chrome download on Node 26; this job doesn't use it
       PUPPETEER_SKIP_DOWNLOAD: 'true'
+      # address of your DoubleAgent collect-controller, e.g. http://da.example.com:3000
+      DA_COLLECT_CONTROLLER_HOST: ${{ vars.DA_COLLECT_CONTROLLER_HOST }}
     timeout-minutes: 60
     steps:
       - name: Install pcap
@@ -25,7 +27,7 @@ jobs:
         with:
           ref: main
           token: ${{ secrets.PAT }}
-          repository: ulixee/browser-profile-data
+          repository: Stag-Org/browser-profile-data
           path: browser-profile-data
 
       - uses: actions/checkout@v4
@@ -53,14 +55,14 @@ jobs:
         run: sudo $(npx install-browser-deps)
 
       - name: 'Collect new Browserstack User Agents'
-        run: yarn workspace @ulixee/real-user-agents update:agents
+        run: yarn workspace @stag-org/real-user-agents update:agents
         working-directory: ./hero
         env:
           BROWSERSTACK_USER: ${{ secrets.BROWSERSTACK_USER }}
           BROWSERSTACK_ACCESS_KEY: ${{ secrets.BROWSERSTACK_ACCESS_KEY }}
 
       - name: 'Update Real UserAgent Stats'
-        run: yarn workspace @ulixee/real-user-agents update
+        run: yarn workspace @stag-org/real-user-agents update
         working-directory: ./hero
 
       - name: 'Clear plugin-ids from manual'
