@@ -1,0 +1,14 @@
+{
+  "name": "hero-chrome-143",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/patch-hero-chrome.cjs"
+  },
+  "dependencies": {
+    "@ulixee/chrome-143-0": "^7499.193.11",
+    "@ulixee/hero-playground": "2.0.0-alpha.34"
+  },
+  "overrides": {
+    "better-sqlite3": "^12.10.0"
+  }
+}
