@@ -1,6 +1,6 @@
-import IResolvablePromise from '@ulixee/commons/interfaces/IResolvablePromise';
-import { createPromise } from '@ulixee/commons/lib/utils';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
+import IResolvablePromise from '@stag-org/commons/interfaces/IResolvablePromise';
+import { createPromise } from '@stag-org/commons/lib/utils';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
 
 export default class PendingMessages<IPayload> {
   private lastId = 0;

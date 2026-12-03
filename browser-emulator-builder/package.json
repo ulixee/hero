@@ -18,11 +18,11 @@
     "@double-agent/collect-http-ua-hints": "2.0.0-alpha.34",
     "@double-agent/collect-http2-session": "2.0.0-alpha.34",
     "@double-agent/collect-tls-clienthello": "2.0.0-alpha.34",
-    "@ulixee/commons": "2.0.0-alpha.34",
-    "@ulixee/real-user-agents": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
+    "@stag-org/real-user-agents": "2.0.0-alpha.34",
     "@ulixee/unblocked-browser-profiler": "2.0.0-alpha.34",
     "@ulixee/unblocked-browser-profiler-dom-bridger": "2.0.0-alpha.34",
-    "@ulixee/unblocked-specification": "2.0.0-alpha.34",
+    "@stag-org/unblocked-specification": "2.0.0-alpha.34",
     "lodash": "^4.17.20"
   },
   "devDependencies": {

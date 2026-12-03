@@ -8,6 +8,17 @@ const path = require('node:path');
 
 const root = path.resolve(process.argv[2] || path.join(__dirname, '..', 'build'));
 const req = createRequire(path.join(root, 'package.json'));
+// This branch names Hero's packages @stag-org/*; upstream's npm releases are @ulixee/*. Use whichever is installed.
+const scope =
+  ['@stag-org', '@ulixee'].find(s => {
+    try {
+      req.resolve(`${s}/hero-core`);
+      return true;
+    } catch {
+      return false;
+    }
+  }) || '@stag-org';
+console.log('package scope:', scope);
 // Keep test sessions out of the default Ulixee data folder unless one is given.
 process.env.ULX_DATA_DIR ||= fs.mkdtempSync(path.join(os.tmpdir(), 'hero-e2e-'));
 
@@ -31,9 +42,11 @@ async function waitForText(hero, selector, timeoutMs = 15e3) {
 }
 
 async function main() {
-  console.log(`node ${process.version} (ABI ${process.versions.modules}, V8 ${process.versions.v8}, OpenSSL ${process.versions.openssl})`);
+  console.log(
+    `node ${process.version} (ABI ${process.versions.modules}, V8 ${process.versions.v8}, OpenSSL ${process.versions.openssl})`,
+  );
   console.log(`hero from ${root}; data in ${process.env.ULX_DATA_DIR}`);
-  const { default: Hero, Core } = req('@ulixee/hero-playground');
+  const { default: Hero, Core } = req(`${scope}/hero-playground`);
   const { WebSocketServer } = req('ws');
 
   // Local site: HTML + fetch() + WebSocket echo, all of which must pass through Hero's MITM proxy.
@@ -65,16 +78,33 @@ ws.onmessage = e => { document.querySelector('#ws').textContent = e.data; };
   try {
     sessionId = await hero.sessionId;
     const meta = await hero.meta;
-    check('Hero session started (Chrome + MITM up)', !!sessionId, `${meta.userAgentString?.slice(0, 80)}...`);
+    check(
+      'Hero session started (Chrome + MITM up)',
+      !!sessionId,
+      `${meta.userAgentString?.slice(0, 80)}...`,
+    );
 
     // 1. Local HTTP page through the MITM
     const local = await hero.goto(`http://localhost:${port}/`);
     await hero.waitForPaintingStable();
-    check('Local page via MITM: status 200', local.response.statusCode === 200, `status=${local.response.statusCode}`);
-    check('DOM query: h1 text', (await hero.querySelector('#title').textContent) === 'Hero local page');
-    check('DOM query: querySelectorAll length', (await hero.querySelectorAll('li.item').length) === 3);
+    check(
+      'Local page via MITM: status 200',
+      local.response.statusCode === 200,
+      `status=${local.response.statusCode}`,
+    );
+    check(
+      'DOM query: h1 text',
+      (await hero.querySelector('#title').textContent) === 'Hero local page',
+    );
+    check(
+      'DOM query: querySelectorAll length',
+      (await hero.querySelectorAll('li.item').length) === 3,
+    );
     check('fetch() from page through MITM', (await waitForText(hero, '#api')) === 'api ok=true');
-    check('WebSocket upgrade + echo through MITM', (await waitForText(hero, '#ws')) === 'pong:ping');
+    check(
+      'WebSocket upgrade + echo through MITM',
+      (await waitForText(hero, '#ws')) === 'pong:ping',
+    );
     check('getJsValue (CDP evaluate)', (await hero.getJsValue('document.title')) === 'local test');
 
     // 2. Real HTTPS sites (TLS via the Go connect binary; HTTP/2 on the Node side)
@@ -83,7 +113,11 @@ ws.onmessage = e => { document.querySelector('#ws').textContent = e.data; };
         const res = await hero.goto(url, { timeoutMs: 30e3 });
         await hero.waitForPaintingStable();
         const title = await hero.document.title;
-        check(`HTTPS ${url}`, res.response.statusCode === 200 && !!title, `status=${res.response.statusCode} title="${title}"`);
+        check(
+          `HTTPS ${url}`,
+          res.response.statusCode === 200 && !!title,
+          `status=${res.response.statusCode} title="${title}"`,
+        );
       } catch (err) {
         check(`HTTPS ${url}`, false, err.message.split('\n')[0]);
       }
@@ -102,15 +136,38 @@ ws.onmessage = e => { document.querySelector('#ws').textContent = e.data; };
   if (sessionId && fs.existsSync(dbPath)) {
     const Database = req('better-sqlite3');
     const db = new Database(dbPath, { readonly: true });
-    const tables = db.prepare(`select name from sqlite_master where type='table'`).all().map(x => x.name);
-    const count = t => (tables.includes(t) ? db.prepare(`select count(*) c from ${t}`).get().c : 'n/a');
-    const cols = tables.includes('Resources') ? db.prepare(`pragma table_info(Resources)`).all().map(c => c.name) : [];
+    const tables = db
+      .prepare(`select name from sqlite_master where type='table'`)
+      .all()
+      .map(x => x.name);
+    const count = t =>
+      tables.includes(t) ? db.prepare(`select count(*) c from ${t}`).get().c : 'n/a';
+    const cols = tables.includes('Resources')
+      ? db
+          .prepare(`pragma table_info(Resources)`)
+          .all()
+          .map(c => c.name)
+      : [];
     const protocols = cols.includes('protocol')
-      ? db.prepare(`select protocol, count(*) c from Resources group by protocol`).all().map(r => `${r.protocol}:${r.c}`).join(', ')
+      ? db
+          .prepare(`select protocol, count(*) c from Resources group by protocol`)
+          .all()
+          .map(r => `${r.protocol}:${r.c}`)
+          .join(', ')
       : 'n/a';
-    check('Session DB readable', tables.length > 0, `Commands=${count('Commands')} Resources=${count('Resources')} Websocket msgs=${count('WebsocketMessages')} protocols={${protocols}}`);
-    const s = db.prepare('select renderingEngineVersion, browserFullVersion, operatingSystemName, operatingSystemVersion, userAgentString from Session').get();
-    console.log(`      session: engine=${s.renderingEngineVersion} emulating=chrome ${s.browserFullVersion} on ${s.operatingSystemName} ${s.operatingSystemVersion}`);
+    check(
+      'Session DB readable',
+      tables.length > 0,
+      `Commands=${count('Commands')} Resources=${count('Resources')} Websocket msgs=${count('WebsocketMessages')} protocols={${protocols}}`,
+    );
+    const s = db
+      .prepare(
+        'select renderingEngineVersion, browserFullVersion, operatingSystemName, operatingSystemVersion, userAgentString from Session',
+      )
+      .get();
+    console.log(
+      `      session: engine=${s.renderingEngineVersion} emulating=chrome ${s.browserFullVersion} on ${s.operatingSystemName} ${s.operatingSystemVersion}`,
+    );
     console.log(`      UA: ${s.userAgentString}`);
     db.close();
   } else {

@@ -1,5 +1,5 @@
 {
-  "name": "@ulixee/commons",
+  "name": "@stag-org/commons",
   "version": "2.0.0-alpha.34",
   "private": true,
   "description": "Common utilities for Ulixee",
@@ -13,5 +13,8 @@
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.11",
     "source-map-js": "^1.0.2"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

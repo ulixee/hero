@@ -1,8 +1,8 @@
 import * as Helpers from '@ulixee/unblocked-agent-testing/helpers';
 import { inspect } from 'util';
-import Log from '@ulixee/commons/lib/Logger';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import { Browser } from '@ulixee/unblocked-agent';
+import Log from '@stag-org/commons/lib/Logger';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import { Browser } from '@stag-org/unblocked-agent';
 import { defaultHooks } from '@ulixee/unblocked-agent-testing/browserUtils';
 import { getOverrideScript, injectedSourceUrl } from '../lib/DomOverridesBuilder';
 // @ts-ignore

@@ -1,6 +1,6 @@
 import { createSession, ITestKoaServer } from '@ulixee/hero-testing/helpers';
 import { Helpers } from '@ulixee/hero-testing';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
 import Core from '../index';
 
 let koaServer: ITestKoaServer;

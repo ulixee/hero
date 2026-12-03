@@ -1,7 +1,7 @@
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import TypeSerializer from '@ulixee/commons/lib/TypeSerializer';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import TypeSerializer from '@stag-org/commons/lib/TypeSerializer';
 import * as http from 'http';
 import { ClientRequest, IncomingHttpHeaders } from 'http';
 import * as https from 'https';

@@ -6,27 +6,27 @@ import {
   IMousePositionXY,
   InteractionCommand,
   isMousePositionXY,
-} from '@ulixee/unblocked-specification/agent/interact/IInteractions';
-import { assert } from '@ulixee/commons/lib/utils';
+} from '@stag-org/unblocked-specification/agent/interact/IInteractions';
+import { assert } from '@stag-org/commons/lib/utils';
 import {
   getKeyboardKey,
   IKeyboardKey,
   KeyboardKey,
-} from '@ulixee/unblocked-specification/agent/interact/IKeyboardLayoutUS';
+} from '@stag-org/unblocked-specification/agent/interact/IKeyboardLayoutUS';
 import IInteractionsHelper, {
   IRectLookup,
   IViewportSize,
-} from '@ulixee/unblocked-specification/agent/interact/IInteractionsHelper';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import { INodePointer, IJsPath, INodeVisibility } from '@ulixee/js-path';
-import IPoint from '@ulixee/unblocked-specification/agent/browser/IPoint';
-import IMouseResult from '@ulixee/unblocked-specification/agent/interact/IMouseResult';
-import IResolvablePromise from '@ulixee/commons/interfaces/IResolvablePromise';
-import { IInteractHooks } from '@ulixee/unblocked-specification/agent/hooks/IHooks';
-import IRect from '@ulixee/unblocked-specification/agent/browser/IRect';
-import { IKeyboard, IMouse } from '@ulixee/unblocked-specification/agent/interact/IInput';
-import IWindowOffset from '@ulixee/unblocked-specification/agent/browser/IWindowOffset';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
+} from '@stag-org/unblocked-specification/agent/interact/IInteractionsHelper';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import { INodePointer, IJsPath, INodeVisibility } from '@stag-org/js-path';
+import IPoint from '@stag-org/unblocked-specification/agent/browser/IPoint';
+import IMouseResult from '@stag-org/unblocked-specification/agent/interact/IMouseResult';
+import IResolvablePromise from '@stag-org/commons/interfaces/IResolvablePromise';
+import { IInteractHooks } from '@stag-org/unblocked-specification/agent/hooks/IHooks';
+import IRect from '@stag-org/unblocked-specification/agent/browser/IRect';
+import { IKeyboard, IMouse } from '@stag-org/unblocked-specification/agent/interact/IInput';
+import IWindowOffset from '@stag-org/unblocked-specification/agent/browser/IWindowOffset';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
 import Frame from './Frame';
 import { JsPath } from './JsPath';
 import MouseListener from './MouseListener';

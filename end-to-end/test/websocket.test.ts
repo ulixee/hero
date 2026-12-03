@@ -1,12 +1,12 @@
 import { Helpers, Hero } from '@ulixee/hero-testing';
-import MitmServer from '@ulixee/unblocked-agent-mitm/lib/MitmProxy';
-import { createPromise } from '@ulixee/commons/lib/utils';
+import MitmServer from '@stag-org/unblocked-agent-mitm/lib/MitmProxy';
+import { createPromise } from '@stag-org/commons/lib/utils';
 import WebSocket = require('ws');
-import HttpUpgradeHandler from '@ulixee/unblocked-agent-mitm/handlers/HttpUpgradeHandler';
-import WebsocketResource from '@ulixee/hero/lib/WebsocketResource';
+import HttpUpgradeHandler from '@stag-org/unblocked-agent-mitm/handlers/HttpUpgradeHandler';
+import WebsocketResource from '@stag-org/hero/lib/WebsocketResource';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
 import { AddressInfo } from 'net';
-import Core from '@ulixee/hero-core';
+import Core from '@stag-org/hero-core';
 
 let koaServer: ITestKoaServer;
 beforeAll(async () => {

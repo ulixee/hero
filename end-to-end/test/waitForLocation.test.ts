@@ -1,6 +1,6 @@
 import { Hero, Helpers } from '@ulixee/hero-testing';
 import { getLogo, ITestKoaServer } from '@ulixee/hero-testing/helpers';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
 
 let koaServer: ITestKoaServer;
 beforeAll(async () => {

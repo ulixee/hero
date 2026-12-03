@@ -1,5 +1,5 @@
-import IDevtoolsSession from '@ulixee/unblocked-specification/agent/browser/IDevtoolsSession';
-import IEmulationProfile from '@ulixee/unblocked-specification/plugin/IEmulationProfile';
+import IDevtoolsSession from '@stag-org/unblocked-specification/agent/browser/IDevtoolsSession';
+import IEmulationProfile from '@stag-org/unblocked-specification/plugin/IEmulationProfile';
 
 export default async function setActiveAndFocused(
   emulationProfile: IEmulationProfile,

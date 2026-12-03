@@ -1,5 +1,5 @@
 {
-  "name": "@ulixee/unblocked-agent-mitm-socket",
+  "name": "@stag-org/unblocked-agent-mitm-socket",
   "version": "2.0.0-alpha.34",
   "description": "Man-in-the-middle socket library to emulate TLS and TCP settings",
   "main": "index.js",
@@ -8,8 +8,8 @@
     "build-install": "npm run build"
   },
   "dependencies": {
-    "@ulixee/commons": "2.0.0-alpha.34",
-    "@ulixee/unblocked-specification": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
+    "@stag-org/unblocked-specification": "2.0.0-alpha.34",
     "nanoid": "^3.3.11"
   },
   "devDependencies": {
@@ -18,5 +18,8 @@
     "proxy": "^2.2.0",
     "simple-socks": "^2.1.0",
     "ws": "^8.18.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

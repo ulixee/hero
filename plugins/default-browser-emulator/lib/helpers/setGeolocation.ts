@@ -1,7 +1,7 @@
-import { assert } from '@ulixee/commons/lib/utils';
-import { IPage } from '@ulixee/unblocked-specification/agent/browser/IPage';
-import IEmulationProfile from '@ulixee/unblocked-specification/plugin/IEmulationProfile';
-import { IFrame } from '@ulixee/unblocked-specification/agent/browser/IFrame';
+import { assert } from '@stag-org/commons/lib/utils';
+import { IPage } from '@stag-org/unblocked-specification/agent/browser/IPage';
+import IEmulationProfile from '@stag-org/unblocked-specification/plugin/IEmulationProfile';
+import { IFrame } from '@stag-org/unblocked-specification/agent/browser/IFrame';
 
 export default function setActiveAndFocused(
   emulationProfile: IEmulationProfile,

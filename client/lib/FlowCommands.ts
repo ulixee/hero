@@ -1,6 +1,6 @@
-import ISourceCodeLocation from '@ulixee/commons/interfaces/ISourceCodeLocation';
-import IDomState from '@ulixee/hero-interfaces/IDomState';
-import IFlowCommandOptions from '@ulixee/hero-interfaces/IFlowCommandOptions';
+import ISourceCodeLocation from '@stag-org/commons/interfaces/ISourceCodeLocation';
+import IDomState from '@stag-org/hero-interfaces/IDomState';
+import IFlowCommandOptions from '@stag-org/hero-interfaces/IFlowCommandOptions';
 import CoreTab from './CoreTab';
 import FlowCommand from './FlowCommand';
 

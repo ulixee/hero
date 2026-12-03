@@ -1,4 +1,4 @@
-import { IKeyboardKey } from '@ulixee/unblocked-specification/agent/interact/IKeyboardLayoutUS';
+import { IKeyboardKey } from '@stag-org/unblocked-specification/agent/interact/IKeyboardLayoutUS';
 import TestLogger from '@ulixee/unblocked-agent-testing/TestLogger';
 import { defaultBrowserEngine } from '@ulixee/unblocked-agent-testing/browserUtils';
 import { TestServer } from './server';

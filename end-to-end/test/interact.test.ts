@@ -1,8 +1,8 @@
 import { Helpers, Hero } from '@ulixee/hero-testing';
-import { KeyboardKey } from '@ulixee/unblocked-specification/agent/interact/IKeyboardLayoutUS';
+import { KeyboardKey } from '@stag-org/unblocked-specification/agent/interact/IKeyboardLayoutUS';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
-import { Session } from '@ulixee/hero-core';
-import { LocationStatus, Command } from '@ulixee/hero';
+import { Session } from '@stag-org/hero-core';
+import { LocationStatus, Command } from '@stag-org/hero';
 
 let koaServer: ITestKoaServer;
 beforeAll(async () => {

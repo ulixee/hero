@@ -1,15 +1,15 @@
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 import ICorePlugin, {
   ICorePluginClass,
   IOnClientCommandMeta,
   ISessionSummary,
-} from '@ulixee/hero-interfaces/ICorePlugin';
-import requirePlugins from '@ulixee/hero-plugin-utils/lib/utils/requirePlugins';
-import ICorePlugins from '@ulixee/hero-interfaces/ICorePlugins';
-import { PluginTypes } from '@ulixee/hero-interfaces/IPluginTypes';
-import IEmulationProfile from '@ulixee/unblocked-specification/plugin/IEmulationProfile';
-import Agent from '@ulixee/unblocked-agent/lib/Agent';
-import { PluginConfigs } from '@ulixee/unblocked-specification/plugin/IUnblockedPlugin';
+} from '@stag-org/hero-interfaces/ICorePlugin';
+import requirePlugins from '@stag-org/hero-plugin-utils/lib/utils/requirePlugins';
+import ICorePlugins from '@stag-org/hero-interfaces/ICorePlugins';
+import { PluginTypes } from '@stag-org/hero-interfaces/IPluginTypes';
+import IEmulationProfile from '@stag-org/unblocked-specification/plugin/IEmulationProfile';
+import Agent from '@stag-org/unblocked-agent/lib/Agent';
+import { PluginConfigs } from '@stag-org/unblocked-specification/plugin/IUnblockedPlugin';
 import Core from '../index';
 
 interface IOptionsCreate {

@@ -1,9 +1,9 @@
-import DefaultBrowserEmulator from '@ulixee/default-browser-emulator';
-import { ConnectionToHeroCore } from '@ulixee/hero';
-import HeroCore from '@ulixee/hero-core';
-import ExecuteJsPlugin from '@ulixee/execute-js-plugin';
-import Hero, { LocationTrigger } from '@ulixee/hero';
-import TransportBridge from '@ulixee/net/lib/TransportBridge';
+import DefaultBrowserEmulator from '@stag-org/default-browser-emulator';
+import { ConnectionToHeroCore } from '@stag-org/hero';
+import HeroCore from '@stag-org/hero-core';
+import ExecuteJsPlugin from '@stag-org/execute-js-plugin';
+import Hero, { LocationTrigger } from '@stag-org/hero';
+import TransportBridge from '@stag-org/net/lib/TransportBridge';
 
 async function run() {
   HeroCore.defaultUnblockedPlugins = [DefaultBrowserEmulator];

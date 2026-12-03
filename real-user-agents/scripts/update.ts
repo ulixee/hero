@@ -1,6 +1,6 @@
-import '@ulixee/commons/lib/SourceMapSupport';
+import '@stag-org/commons/lib/SourceMapSupport';
 import * as Fs from 'fs';
-import { readFileAsJson } from '@ulixee/commons/lib/fileUtils';
+import { readFileAsJson } from '@stag-org/commons/lib/fileUtils';
 import OsGenerator from '../data-generators/OsGenerator';
 import BrowserGenerator from '../data-generators/BrowserGenerator';
 import UserAgentGenerator from '../data-generators/UserAgentGenerator';

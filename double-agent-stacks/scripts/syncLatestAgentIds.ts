@@ -1,5 +1,5 @@
-import '@ulixee/commons/lib/SourceMapSupport';
-import { defaultBrowserEngine } from '@ulixee/default-browser-emulator';
+import '@stag-org/commons/lib/SourceMapSupport';
+import { defaultBrowserEngine } from '@stag-org/default-browser-emulator';
 import IUserAgentConfig from '@double-agent/runner/interfaces/IUserAgentConfig';
 import * as Fs from 'fs';
 import { getExternalDataPath } from '../paths';

@@ -1,10 +1,10 @@
-import IHttpHeaders from '@ulixee/unblocked-specification/agent/net/IHttpHeaders';
+import IHttpHeaders from '@stag-org/unblocked-specification/agent/net/IHttpHeaders';
 import * as http from 'http';
 import * as http2 from 'http2';
-import OriginType from '@ulixee/unblocked-specification/agent/net/OriginType';
-import IResourceType from '@ulixee/unblocked-specification/agent/net/IResourceType';
+import OriginType from '@stag-org/unblocked-specification/agent/net/OriginType';
+import IResourceType from '@stag-org/unblocked-specification/agent/net/IResourceType';
 import { URL } from 'url';
-import IHttpResourceLoadDetails from '@ulixee/unblocked-specification/agent/net/IHttpResourceLoadDetails';
+import IHttpResourceLoadDetails from '@stag-org/unblocked-specification/agent/net/IHttpResourceLoadDetails';
 import { parseRawHeaders, toLowerCase } from '../lib/Utils';
 import IMitmRequestContext from '../interfaces/IMitmRequestContext';
 import ResourceState from '../interfaces/ResourceState';

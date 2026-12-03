@@ -1,11 +1,11 @@
-import IViewport from '@ulixee/unblocked-specification/agent/browser/IViewport';
-import Browser from '@ulixee/unblocked-agent/lib/Browser';
-import ChromeEngine from '@ulixee/unblocked-agent/lib/ChromeEngine';
+import IViewport from '@stag-org/unblocked-specification/agent/browser/IViewport';
+import Browser from '@stag-org/unblocked-agent/lib/Browser';
+import ChromeEngine from '@stag-org/unblocked-agent/lib/ChromeEngine';
 import {
   IBrowserContextHooks,
   IBrowserHooks,
-} from '@ulixee/unblocked-specification/agent/hooks/IHooks';
-import IBrowser from '@ulixee/unblocked-specification/agent/browser/IBrowser';
+} from '@stag-org/unblocked-specification/agent/hooks/IHooks';
+import IBrowser from '@stag-org/unblocked-specification/agent/browser/IBrowser';
 import { Helpers } from './index';
 
 // eslint-disable-next-line import/no-dynamic-require

@@ -1,20 +1,20 @@
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import TimeoutError from '@ulixee/commons/interfaces/TimeoutError';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Log from '@ulixee/commons/lib/Logger';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import { isSemverSatisfied } from '@ulixee/commons/lib/VersionUtils';
-import ICoreCommandRequestPayload from '@ulixee/hero-interfaces/ICoreCommandRequestPayload';
-import ICoreListenerPayload from '@ulixee/hero-interfaces/ICoreListenerPayload';
-import ISessionCreateOptions from '@ulixee/hero-interfaces/ISessionCreateOptions';
-import ISessionMeta from '@ulixee/hero-interfaces/ISessionMeta';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import TimeoutError from '@stag-org/commons/interfaces/TimeoutError';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Log from '@stag-org/commons/lib/Logger';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import { isSemverSatisfied } from '@stag-org/commons/lib/VersionUtils';
+import ICoreCommandRequestPayload from '@stag-org/hero-interfaces/ICoreCommandRequestPayload';
+import ICoreListenerPayload from '@stag-org/hero-interfaces/ICoreListenerPayload';
+import ISessionCreateOptions from '@stag-org/hero-interfaces/ISessionCreateOptions';
+import ISessionMeta from '@stag-org/hero-interfaces/ISessionMeta';
 import IConnectionToClient, {
   IConnectionToClientEvents,
-} from '@ulixee/net/interfaces/IConnectionToClient';
-import ICoreResponsePayload from '@ulixee/net/interfaces/ICoreResponsePayload';
-import ITransport from '@ulixee/net/interfaces/ITransport';
-import EmittingTransportToClient from '@ulixee/net/lib/EmittingTransportToClient';
-import BrowserLaunchError from '@ulixee/unblocked-agent/errors/BrowserLaunchError';
+} from '@stag-org/net/interfaces/IConnectionToClient';
+import ICoreResponsePayload from '@stag-org/net/interfaces/ICoreResponsePayload';
+import ITransport from '@stag-org/net/interfaces/ITransport';
+import EmittingTransportToClient from '@stag-org/net/lib/EmittingTransportToClient';
+import BrowserLaunchError from '@stag-org/unblocked-agent/errors/BrowserLaunchError';
 import HeroCore from '../index';
 import CommandRunner, { ICommandableTarget } from '../lib/CommandRunner';
 import { ICommandPresetMeta } from '../lib/Commands';

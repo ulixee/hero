@@ -1,4 +1,4 @@
-import { createPromise } from '@ulixee/commons/lib/utils';
+import { createPromise } from '@stag-org/commons/lib/utils';
 import { Helpers, TestLogger } from '@ulixee/unblocked-agent-testing';
 import {
   getTlsConnection,

@@ -67,7 +67,7 @@ page.interact([{ command: 'click', mousePosition: aElem, verification: 'exactEle
 Import KeyboardKey from IKeyboardLayoutUS for all valid KeyboardChar values (e.g. `KeyboardKey['\n']`, `KeyboardKey.Enter`).
 
 ```ts
-import { KeyboardKey } from '@ulixee/unblocked-specification/agent/interact/IKeyboardLayoutUS';
+import { KeyboardKey } from '@stag-org/unblocked-specification/agent/interact/IKeyboardLayoutUS';
 ```
 
 ## Using Shortcuts

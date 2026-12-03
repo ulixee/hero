@@ -1,4 +1,4 @@
-import '@ulixee/commons/lib/SourceMapSupport';
+import '@stag-org/commons/lib/SourceMapSupport';
 import extractFoundationalProbes from '@double-agent/runner/lib/extractFoundationalProbes';
 import { getExternalDataPath } from '../paths';
 

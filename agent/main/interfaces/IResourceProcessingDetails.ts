@@ -1,4 +1,4 @@
-import IHttpHeaders from '@ulixee/unblocked-specification/agent/net/IHttpHeaders';
+import IHttpHeaders from '@stag-org/unblocked-specification/agent/net/IHttpHeaders';
 
 export default interface IResourceProcessingDetails {
   socketId: number;

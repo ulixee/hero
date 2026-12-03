@@ -1,5 +1,5 @@
-import { IUnblockedPluginClass } from '@ulixee/unblocked-specification/plugin/IUnblockedPlugin';
-import type ISessionRegistry from '@ulixee/hero-core/interfaces/ISessionRegistry';
+import { IUnblockedPluginClass } from '@stag-org/unblocked-specification/plugin/IUnblockedPlugin';
+import type ISessionRegistry from '@stag-org/hero-core/interfaces/ISessionRegistry';
 
 export default interface ICoreConfigureOptions {
   maxConcurrentClientCount?: number;

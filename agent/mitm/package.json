@@ -1,12 +1,12 @@
 {
-  "name": "@ulixee/unblocked-agent-mitm",
+  "name": "@stag-org/unblocked-agent-mitm",
   "version": "2.0.0-alpha.34",
   "description": "Man-in-the-middle proxy to fix chrome request/response",
   "main": "index.js",
   "dependencies": {
-    "@ulixee/commons": "2.0.0-alpha.34",
-    "@ulixee/unblocked-agent-mitm-socket": "2.0.0-alpha.34",
-    "@ulixee/unblocked-specification": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
+    "@stag-org/unblocked-agent-mitm-socket": "2.0.0-alpha.34",
+    "@stag-org/unblocked-specification": "2.0.0-alpha.34",
     "dns-packet": "^5.2.4",
     "moment": "^2.29.4"
   },
@@ -17,5 +17,8 @@
     "http-proxy-agent": "^7.0.2",
     "proxy": "^2.2.0",
     "ws": "^8.18.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

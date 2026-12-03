@@ -1,9 +1,9 @@
-import HeroClient, { ConnectionToHeroCore } from '@ulixee/hero';
-import HeroCore, { Session } from '@ulixee/hero-core';
+import HeroClient, { ConnectionToHeroCore } from '@stag-org/hero';
+import HeroCore, { Session } from '@stag-org/hero-core';
 import { Helpers, Hero } from '@ulixee/hero-testing';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
 
-import TransportBridge from '@ulixee/net/lib/TransportBridge';
+import TransportBridge from '@stag-org/net/lib/TransportBridge';
 
 let koaServer: ITestKoaServer;
 let core: HeroCore;

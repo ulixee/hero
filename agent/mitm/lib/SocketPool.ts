@@ -1,9 +1,9 @@
-import Queue from '@ulixee/commons/lib/Queue';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import MitmSocket from '@ulixee/unblocked-agent-mitm-socket';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
+import Queue from '@stag-org/commons/lib/Queue';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import MitmSocket from '@stag-org/unblocked-agent-mitm-socket';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
 import { ClientHttp2Session } from 'http2';
 import RequestSession from '../handlers/RequestSession';
 import Http2SessionBinding from './Http2SessionBinding';

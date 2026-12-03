@@ -26,11 +26,14 @@
     "version:check": "ulx-repo-version-check fix",
     "version:bump": "ulx-repo-version-bump"
   },
-  "repository": "git@github.com:ulixee/hero.git",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Stag-Org/hero.git"
+  },
   "author": "Data Liberation Foundation",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/ulixee/hero/issues"
+    "url": "https://github.com/Stag-Org/hero/issues"
   },
   "homepage": "https://ulixee.org",
   "engines": {

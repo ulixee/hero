@@ -7,7 +7,7 @@ If you're migrating a script from SecretAgent, you can expect to find:
 - features that let you react to the changing state/flow of a web page ([FlowHandlers](../basic-client/flow-handling.md))
 - a much slimmer version of SecretAgent. Non-core functions have been exported: Remote is moved out to @ulixee/cloud; Replay is in a new tool called ChromeAlive!; the internal "Puppet" engine is now in the [Unblocked](https://github.com/ulixee/unblocked) project.
 
-Otherwise, Hero is an evolution of SecretAgent (and started from a git fork). You'll mostly just need to copy/replace of `const { Agent } = require('secret-agent')` with `const Hero = require('@ulixee/hero-playground')`.
+Otherwise, Hero is an evolution of SecretAgent (and started from a git fork). You'll mostly just need to copy/replace of `const { Agent } = require('secret-agent')` with `const Hero = require('@stag-org/hero-playground')`.
 
 ```js
 import { Agent } from 'secret-agent';
@@ -27,7 +27,7 @@ run().catch(error => console.log(error));
 ```
 
 ```js
-import Hero from '@ulixee/hero-playground';
+import Hero from '@stag-org/hero-playground';
 
 async function run() {
   const hero = new Hero();
@@ -53,7 +53,7 @@ If you were using the default "Agent" from `const agent = require('secret-agent'
 
 If you use a Client/Server Setup, you'll find that we moved the `Server` module out of SecretAgent, and into [@ulixee/cloud][cloud]. You get the same functionality out of the box - a Server you can install on a machine and your DOM, interactions and other commands all serialize seamlessly.
 
-To avoid installing the whole Chrome infrastructure on your client side, you can use the light client - `npm i @ulixee/hero`. It's the equivalent of `@secret-agent/client`.
+To avoid installing the whole Chrome infrastructure on your client side, you can use the light client - `npm i @stag-org/hero`. It's the equivalent of `@secret-agent/client`.
 
 ## Handlers
 

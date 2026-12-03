@@ -1,14 +1,14 @@
 import { Protocol } from 'devtools-protocol';
-import { getResourceTypeForChromeValue } from '@ulixee/unblocked-specification/agent/net/IResourceType';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import { bindFunctions } from '@ulixee/commons/lib/utils';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
+import { getResourceTypeForChromeValue } from '@stag-org/unblocked-specification/agent/net/IResourceType';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import { bindFunctions } from '@stag-org/commons/lib/utils';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
 import {
   IBrowserNetworkEvents,
   IBrowserResourceRequest,
-} from '@ulixee/unblocked-specification/agent/browser/IBrowserNetworkEvents';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+} from '@stag-org/unblocked-specification/agent/browser/IBrowserNetworkEvents';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 import { URL } from 'url';
 import DevtoolsSession from './DevtoolsSession';
 import AuthChallengeResponse = Protocol.Fetch.AuthChallengeResponseResponse;

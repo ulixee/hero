@@ -1,4 +1,4 @@
-import Pool from '@ulixee/unblocked-agent/lib/Pool';
+import Pool from '@stag-org/unblocked-agent/lib/Pool';
 import { Helpers, TestLogger } from '@ulixee/unblocked-agent-testing';
 import { ITestKoaServer } from '@ulixee/unblocked-agent-testing/helpers';
 import BrowserEmulator from '../index';

@@ -1,10 +1,10 @@
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import { createPromise } from '@ulixee/commons/lib/utils';
-import { IWorker, IWorkerEvents } from '@ulixee/unblocked-specification/agent/browser/IWorker';
-import { IBrowserContextHooks } from '@ulixee/unblocked-specification/agent/hooks/IHooks';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import { createPromise } from '@stag-org/commons/lib/utils';
+import { IWorker, IWorkerEvents } from '@stag-org/unblocked-specification/agent/browser/IWorker';
+import { IBrowserContextHooks } from '@stag-org/unblocked-specification/agent/hooks/IHooks';
 import Protocol from 'devtools-protocol';
 import BrowserContext from './BrowserContext';
 import ConsoleMessage from './ConsoleMessage';

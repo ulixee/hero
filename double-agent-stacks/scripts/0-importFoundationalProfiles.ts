@@ -1,4 +1,4 @@
-import '@ulixee/commons/lib/SourceMapSupport';
+import '@stag-org/commons/lib/SourceMapSupport';
 import importBrowserProfiles from '@double-agent/runner/lib/importFoundationalProfiles';
 import * as Fs from 'fs';
 import { getExternalDataPath } from '../paths';

@@ -1,21 +1,21 @@
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import Log from '@ulixee/commons/lib/Logger';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import Core from '@ulixee/hero-core';
-import SessionDb from '@ulixee/hero-core/dbs/SessionDb';
-import ISessionRegistry from '@ulixee/hero-core/interfaces/ISessionRegistry';
-import Session from '@ulixee/hero-core/lib/Session';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import Log from '@stag-org/commons/lib/Logger';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import Core from '@stag-org/hero-core';
+import SessionDb from '@stag-org/hero-core/dbs/SessionDb';
+import ISessionRegistry from '@stag-org/hero-core/interfaces/ISessionRegistry';
+import Session from '@stag-org/hero-core/lib/Session';
 import DomChangesTable, {
   IDomChangeRecord,
   IDomRecording,
-} from '@ulixee/hero-core/models/DomChangesTable';
-import { IFrameNavigationRecord } from '@ulixee/hero-core/models/FrameNavigationsTable';
-import { IStorageChangesEntry } from '@ulixee/hero-core/models/StorageChangesTable';
-import { DomActionType } from '@ulixee/hero-interfaces/IDomChangeEvent';
-import IDomStateAssertionBatch from '@ulixee/hero-interfaces/IDomStateAssertionBatch';
-import IResourceFilterProperties from '@ulixee/hero-interfaces/IResourceFilterProperties';
-import IResourceSummary from '@ulixee/hero-interfaces/IResourceSummary';
-import BrowserContext from '@ulixee/unblocked-agent/lib/BrowserContext';
+} from '@stag-org/hero-core/models/DomChangesTable';
+import { IFrameNavigationRecord } from '@stag-org/hero-core/models/FrameNavigationsTable';
+import { IStorageChangesEntry } from '@stag-org/hero-core/models/StorageChangesTable';
+import { DomActionType } from '@stag-org/hero-interfaces/IDomChangeEvent';
+import IDomStateAssertionBatch from '@stag-org/hero-interfaces/IDomStateAssertionBatch';
+import IResourceFilterProperties from '@stag-org/hero-interfaces/IResourceFilterProperties';
+import IResourceSummary from '@stag-org/hero-interfaces/IResourceSummary';
+import BrowserContext from '@stag-org/unblocked-agent/lib/BrowserContext';
 import * as Path from 'path';
 import { NodeType } from './DomNode';
 import DomRebuilder from './DomRebuilder';

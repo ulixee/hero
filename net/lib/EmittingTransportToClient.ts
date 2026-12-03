@@ -1,7 +1,7 @@
-import ITypedEventEmitter from '@ulixee/commons/interfaces/ITypedEventEmitter';
-import addGlobalInstance from '@ulixee/commons/lib/addGlobalInstance';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import '@ulixee/commons/lib/SourceMapSupport';
+import ITypedEventEmitter from '@stag-org/commons/interfaces/ITypedEventEmitter';
+import addGlobalInstance from '@stag-org/commons/lib/addGlobalInstance';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import '@stag-org/commons/lib/SourceMapSupport';
 import ITransport, { ITransportEvents } from '../interfaces/ITransport';
 
 let counter = 0;

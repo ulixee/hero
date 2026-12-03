@@ -2,22 +2,22 @@ import RequestSession, {
   IRequestSessionHttpErrorEvent,
   IRequestSessionRequestEvent,
   IRequestSessionResponseEvent,
-} from '@ulixee/unblocked-agent-mitm/handlers/RequestSession';
-import IResourceMeta from '@ulixee/unblocked-specification/agent/net/IResourceMeta';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import MitmRequestContext from '@ulixee/unblocked-agent-mitm/lib/MitmRequestContext';
-import { IBrowserResourceRequest } from '@ulixee/unblocked-specification/agent/browser/IBrowserNetworkEvents';
-import { ICookie } from '@ulixee/unblocked-specification/agent/net/ICookie';
-import { IPageEvents } from '@ulixee/unblocked-specification/agent/browser/IPage';
-import IHttpResourceLoadDetails from '@ulixee/unblocked-specification/agent/net/IHttpResourceLoadDetails';
-import HeadersHandler from '@ulixee/unblocked-agent-mitm/handlers/HeadersHandler';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
+} from '@stag-org/unblocked-agent-mitm/handlers/RequestSession';
+import IResourceMeta from '@stag-org/unblocked-specification/agent/net/IResourceMeta';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import MitmRequestContext from '@stag-org/unblocked-agent-mitm/lib/MitmRequestContext';
+import { IBrowserResourceRequest } from '@stag-org/unblocked-specification/agent/browser/IBrowserNetworkEvents';
+import { ICookie } from '@stag-org/unblocked-specification/agent/net/ICookie';
+import { IPageEvents } from '@stag-org/unblocked-specification/agent/browser/IPage';
+import IHttpResourceLoadDetails from '@stag-org/unblocked-specification/agent/net/IHttpResourceLoadDetails';
+import HeadersHandler from '@stag-org/unblocked-agent-mitm/handlers/HeadersHandler';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
 import { Cookie } from 'tough-cookie';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import IBrowserRequestMatcher from '@ulixee/unblocked-agent-mitm/interfaces/IBrowserRequestMatcher';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import IMitmRequestContext from '@ulixee/unblocked-agent-mitm/interfaces/IMitmRequestContext';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import IBrowserRequestMatcher from '@stag-org/unblocked-agent-mitm/interfaces/IBrowserRequestMatcher';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import IMitmRequestContext from '@stag-org/unblocked-agent-mitm/interfaces/IMitmRequestContext';
 import { IMitmRequestPendingBrowserRequest, IResourceEvents } from '../interfaces/IResourceEvents';
 import BrowserContext from './BrowserContext';
 

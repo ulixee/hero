@@ -1,5 +1,5 @@
 {
-  "name": "@ulixee/hero",
+  "name": "@stag-org/hero",
   "version": "2.0.0-alpha.34",
   "description": "The client interface for Hero",
   "exports": {
@@ -21,16 +21,19 @@
   },
   "dependencies": {
     "@ulixee/awaited-dom": "1.4.2",
-    "@ulixee/commons": "2.0.0-alpha.34",
-    "@ulixee/hero-interfaces": "2.0.0-alpha.34",
-    "@ulixee/hero-plugin-utils": "2.0.0-alpha.34",
-    "@ulixee/js-path": "2.0.0-alpha.34",
-    "@ulixee/net": "2.0.0-alpha.34",
-    "@ulixee/unblocked-specification": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
+    "@stag-org/hero-interfaces": "2.0.0-alpha.34",
+    "@stag-org/hero-plugin-utils": "2.0.0-alpha.34",
+    "@stag-org/js-path": "2.0.0-alpha.34",
+    "@stag-org/net": "2.0.0-alpha.34",
+    "@stag-org/unblocked-specification": "2.0.0-alpha.34",
     "linkedom": "^0.14.11"
   },
   "devDependencies": {
-    "@ulixee/hero-core": "2.0.0-alpha.34",
+    "@stag-org/hero-core": "2.0.0-alpha.34",
     "@ulixee/hero-testing": "2.0.0-alpha.34"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

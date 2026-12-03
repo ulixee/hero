@@ -1,6 +1,6 @@
-import '@ulixee/commons/lib/SourceMapSupport';
-import { Agent } from '@ulixee/unblocked-agent';
-import { readFileAsJson } from '@ulixee/commons/lib/fileUtils';
+import '@stag-org/commons/lib/SourceMapSupport';
+import { Agent } from '@stag-org/unblocked-agent';
+import { readFileAsJson } from '@stag-org/commons/lib/fileUtils';
 import * as Fs from 'fs';
 import { getDataFilePath } from '../lib/paths';
 

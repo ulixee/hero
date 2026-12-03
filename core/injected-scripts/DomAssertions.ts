@@ -1,7 +1,7 @@
-import type { IJsPath } from '@ulixee/js-path';
+import type { IJsPath } from '@stag-org/js-path';
 import IDomStateAssertionBatch, {
   IAssertionAndResult,
-} from '@ulixee/hero-interfaces/IDomStateAssertionBatch';
+} from '@stag-org/hero-interfaces/IDomStateAssertionBatch';
 
 declare let JsPath: any;
 

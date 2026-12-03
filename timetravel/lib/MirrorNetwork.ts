@@ -1,12 +1,12 @@
-import IResourceSummary from '@ulixee/hero-interfaces/IResourceSummary';
-import { decompressBuffer } from '@ulixee/commons/lib/bufferUtils';
-import { bindFunctions } from '@ulixee/commons/lib/utils';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import ResourcesTable, { IResourcesRecord } from '@ulixee/hero-core/models/ResourcesTable';
-import SessionDb from '@ulixee/hero-core/dbs/SessionDb';
-import { Protocol } from '@ulixee/unblocked-specification/agent/browser/IDevtoolsSession';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import IHttpHeaders from '@ulixee/unblocked-specification/agent/net/IHttpHeaders';
+import IResourceSummary from '@stag-org/hero-interfaces/IResourceSummary';
+import { decompressBuffer } from '@stag-org/commons/lib/bufferUtils';
+import { bindFunctions } from '@stag-org/commons/lib/utils';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import ResourcesTable, { IResourcesRecord } from '@stag-org/hero-core/models/ResourcesTable';
+import SessionDb from '@stag-org/hero-core/dbs/SessionDb';
+import { Protocol } from '@stag-org/unblocked-specification/agent/browser/IDevtoolsSession';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import IHttpHeaders from '@stag-org/unblocked-specification/agent/net/IHttpHeaders';
 import Fetch = Protocol.Fetch;
 
 interface ISessionResourceDetails {

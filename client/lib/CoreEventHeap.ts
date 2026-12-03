@@ -1,9 +1,9 @@
-import { IJsPath } from '@ulixee/js-path';
-import ISessionMeta from '@ulixee/hero-interfaces/ISessionMeta';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import Log from '@ulixee/commons/lib/Logger';
-import ICoreCommandRequestPayload from '@ulixee/hero-interfaces/ICoreCommandRequestPayload';
-import DisconnectedError from '@ulixee/net/errors/DisconnectedError';
+import { IJsPath } from '@stag-org/js-path';
+import ISessionMeta from '@stag-org/hero-interfaces/ISessionMeta';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import Log from '@stag-org/commons/lib/Logger';
+import ICoreCommandRequestPayload from '@stag-org/hero-interfaces/ICoreCommandRequestPayload';
+import DisconnectedError from '@stag-org/net/errors/DisconnectedError';
 import ConnectionToHeroCore from '../connections/ConnectionToHeroCore';
 import ICommandCounter from '../interfaces/ICommandCounter';
 import CallsiteLocator from './CallsiteLocator';

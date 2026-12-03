@@ -1,16 +1,19 @@
 {
-  "name": "@ulixee/hero-timetravel",
+  "name": "@stag-org/hero-timetravel",
   "version": "2.0.0-alpha.34",
   "description": "The interface to playback and examine previous Hero sessions",
   "dependencies": {
-    "@ulixee/commons": "2.0.0-alpha.34",
-    "@ulixee/hero-core": "2.0.0-alpha.34",
-    "@ulixee/hero-interfaces": "2.0.0-alpha.34",
-    "@ulixee/unblocked-agent": "2.0.0-alpha.34",
-    "@ulixee/unblocked-specification": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
+    "@stag-org/hero-core": "2.0.0-alpha.34",
+    "@stag-org/hero-interfaces": "2.0.0-alpha.34",
+    "@stag-org/unblocked-agent": "2.0.0-alpha.34",
+    "@stag-org/unblocked-specification": "2.0.0-alpha.34",
     "nanoid": "^3.3.11"
   },
   "devDependencies": {
     "@ulixee/hero-testing": "2.0.0-alpha.34"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

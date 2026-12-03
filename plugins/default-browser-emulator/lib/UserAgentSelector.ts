@@ -1,5 +1,5 @@
-import { IVersion } from '@ulixee/unblocked-specification/plugin/IUserAgentOption';
-import UserAgent from '@ulixee/real-user-agents/lib/UserAgent';
+import { IVersion } from '@stag-org/unblocked-specification/plugin/IUserAgentOption';
+import UserAgent from '@stag-org/real-user-agents/lib/UserAgent';
 
 const compareVersions = require('compare-versions');
 

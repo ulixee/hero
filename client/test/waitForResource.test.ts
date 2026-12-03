@@ -1,7 +1,7 @@
-import IResourceMeta from '@ulixee/unblocked-specification/agent/net/IResourceMeta';
+import IResourceMeta from '@stag-org/unblocked-specification/agent/net/IResourceMeta';
 import { Helpers } from '@ulixee/hero-testing/index';
-import ICoreCommandRequestPayload from '@ulixee/hero-interfaces/ICoreCommandRequestPayload';
-import ICoreResponsePayload from '@ulixee/net/interfaces/ICoreResponsePayload';
+import ICoreCommandRequestPayload from '@stag-org/hero-interfaces/ICoreCommandRequestPayload';
+import ICoreResponsePayload from '@stag-org/net/interfaces/ICoreResponsePayload';
 import Hero from '../index';
 import MockConnectionToCore from './_MockConnectionToCore';
 

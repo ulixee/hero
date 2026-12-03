@@ -1,5 +1,5 @@
-import AgentEnv from '@ulixee/unblocked-agent/env';
-import { loadEnv, parseEnvBool, parseEnvPath } from '@ulixee/commons/lib/envUtils';
+import AgentEnv from '@stag-org/unblocked-agent/env';
+import { loadEnv, parseEnvBool, parseEnvPath } from '@stag-org/commons/lib/envUtils';
 
 loadEnv(__dirname);
 const env = process.env;

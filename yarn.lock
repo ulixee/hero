@@ -1958,6 +1958,11 @@
     progress "^2.0.3"
     tar "^7.4.3"
 
+"@ulixee/js-path@^2.0.0-alpha.18":
+  version "2.0.0-alpha.34"
+  resolved "https://registry.yarnpkg.com/@ulixee/js-path/-/js-path-2.0.0-alpha.34.tgz#6c0ab5d0eb5e9d312b525fbc124bb01a9cb943b2"
+  integrity sha512-Q/JHg9LW2uSV7J1eoEta8XUlyntv26ZOE6fBkyhQ2GO+IR1rzRv10qmy8k02q8eKRgtNdvPGPEm8iO2A/nz08g==
+
 "@ulixee/repo-tools@^1.0.34":
   version "1.0.34"
   resolved "https://registry.yarnpkg.com/@ulixee/repo-tools/-/repo-tools-1.0.34.tgz#4a07326b1621b1495c972fcc8c4370de0065a183"

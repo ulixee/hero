@@ -1,6 +1,6 @@
-import '@ulixee/commons/lib/SourceMapSupport';
+import '@stag-org/commons/lib/SourceMapSupport';
 import * as Fs from 'fs';
-import { Agent } from '@ulixee/unblocked-agent';
+import { Agent } from '@stag-org/unblocked-agent';
 import { getDataFilePath } from '../lib/paths';
 
 export default async function importChromiumData(): Promise<void> {

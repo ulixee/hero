@@ -1,6 +1,6 @@
 import { Database as SqliteDatabase } from 'better-sqlite3';
-import SqliteTable from '@ulixee/commons/lib/SqliteTable';
-import { IWebsocketMessage } from '@ulixee/unblocked-agent/lib/WebsocketMessages';
+import SqliteTable from '@stag-org/commons/lib/SqliteTable';
+import { IWebsocketMessage } from '@stag-org/unblocked-agent/lib/WebsocketMessages';
 
 export default class WebsocketMessagesTable extends SqliteTable<IWebsocketMessageRecord> {
   constructor(db: SqliteDatabase) {

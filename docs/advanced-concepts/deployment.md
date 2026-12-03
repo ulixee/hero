@@ -23,10 +23,10 @@ const { CloudNode } = require('@ulixee/cloud');
 
 Your [Hero](../basic-client/hero.md) instance must be configured to point at this Remote Core (and any others you've set up).
 
-NOTE: you can use the `@ulixee/hero` npm package if you don't want to install a full browser engine on the machine coordinating all your scrapes. That example is shown below.
+NOTE: you can use the `@stag-org/hero` npm package if you don't want to install a full browser engine on the machine coordinating all your scrapes. That example is shown below.
 
 ```javascript
-const Hero = require('@ulixee/hero');
+const Hero = require('@stag-org/hero');
 
 (async () => {
   const hero = new Hero({
@@ -44,15 +44,15 @@ const Hero = require('@ulixee/hero');
 If you want to run Hero all in one process, you'll want to run a fullstack deployment. Make sure you add both client and core to your project.
 
 ```bash
-npm i --save @ulixee/hero @ulixee/hero-core
+npm i --save @stag-org/hero @stag-org/hero-core
 ```
 
 To connect your client and core, you'll create a transport bridge that will pipe commands back and forth.
 
 ```javascript
-import HeroCore from '@ulixee/hero-core';
-import { TransportBridge } from '@ulixee/net';
-import { ConnectionToHeroCore } from '@ulixee/hero';
+import HeroCore from '@stag-org/hero-core';
+import { TransportBridge } from '@stag-org/net';
+import { ConnectionToHeroCore } from '@stag-org/hero';
 
 const bridge = new TransportBridge();
 const connectionToCore = new ConnectionToHeroCore(bridge.transportToCore);
@@ -71,15 +71,15 @@ async function main() {
 
 If you have an existing HTTP server and you want to run your client code separately, you can integrate with an Http/Https server (eg, you might do this to load balance a large volume of scrapes).
 
-Add `@ulixee/hero-core` and `@ulixee/net` to your server project:
+Add `@stag-org/hero-core` and `@stag-org/net` to your server project:
 
 ```bash
-npm i --save @ulixee/hero-core @ulixee/net
+npm i --save @stag-org/hero-core @stag-org/net
 ```
 
 ```js
-import HeroCore from '@ulixee/hero-core';
-import { WsTransportToClient } from '@ulixee/net';
+import HeroCore from '@stag-org/hero-core';
+import { WsTransportToClient } from '@stag-org/net';
 import * as WebSocket from 'ws';
 import * as http from 'http';
 import * as https from 'https';
@@ -102,10 +102,10 @@ async function bindHeroCore(yourHttpServer: http.Server | https.Server) {
 }
 ```
 
-Add `@ulixee/hero` to your client project:
+Add `@stag-org/hero` to your client project:
 
 ```bash
-npm i --save @ulixee/hero
+npm i --save @stag-org/hero
 ```
 
 ```js

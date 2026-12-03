@@ -1,6 +1,6 @@
 import { Database as SqliteDatabase } from 'better-sqlite3';
-import { ILogEntry } from '@ulixee/commons/lib/Logger';
-import SqliteTable from '@ulixee/commons/lib/SqliteTable';
+import { ILogEntry } from '@stag-org/commons/lib/Logger';
+import SqliteTable from '@stag-org/commons/lib/SqliteTable';
 
 export default class SessionLogsTable extends SqliteTable<ISessionLogRecord> {
   constructor(db: SqliteDatabase) {

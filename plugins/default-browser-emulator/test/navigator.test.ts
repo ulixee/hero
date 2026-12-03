@@ -1,7 +1,7 @@
 import * as Fs from 'fs';
 import * as Helpers from '@ulixee/unblocked-agent-testing/helpers';
-import { Browser } from '@ulixee/unblocked-agent';
-import { LoadStatus } from '@ulixee/unblocked-specification/agent/browser/Location';
+import { Browser } from '@stag-org/unblocked-agent';
+import { LoadStatus } from '@stag-org/unblocked-specification/agent/browser/Location';
 import { TestLogger } from '@ulixee/unblocked-agent-testing';
 import { defaultHooks } from '@ulixee/unblocked-agent-testing/browserUtils';
 import BrowserEmulator from '../index';

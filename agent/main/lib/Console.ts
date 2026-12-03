@@ -1,10 +1,10 @@
 // Currently this only used to support communication from chrome (injected scripts) to unblocked agent
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import TypedEventEmitter from '@ulixee/commons/lib/TypedEventEmitter';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import TypedEventEmitter from '@stag-org/commons/lib/TypedEventEmitter';
 import DevtoolsSession from './DevtoolsSession';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
 import Protocol from 'devtools-protocol';
-import { IConsoleEvents } from '@ulixee/unblocked-specification/agent/browser/IConsole';
+import { IConsoleEvents } from '@stag-org/unblocked-specification/agent/browser/IConsole';
 
 const SCRIPT_PLACEHOLDER = '';
 

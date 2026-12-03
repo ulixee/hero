@@ -1,12 +1,12 @@
 import { Helpers, Hero } from '@ulixee/hero-testing';
-import Core from '@ulixee/hero-core';
-import { CorePlugin } from '@ulixee/execute-js-plugin';
-import ICorePluginCreateOptions from '@ulixee/hero-interfaces/ICorePluginCreateOptions';
-import ICorePlugin, { ISessionSummary } from '@ulixee/hero-interfaces/ICorePlugin';
-import type IEmulationProfile from '@ulixee/unblocked-specification/plugin/IEmulationProfile';
-import type { PluginCustomConfig } from '@ulixee/unblocked-specification/plugin/IUnblockedPlugin';
-import { TransportBridge } from '@ulixee/net';
-import { ConnectionToHeroCore } from '@ulixee/hero';
+import Core from '@stag-org/hero-core';
+import { CorePlugin } from '@stag-org/execute-js-plugin';
+import ICorePluginCreateOptions from '@stag-org/hero-interfaces/ICorePluginCreateOptions';
+import ICorePlugin, { ISessionSummary } from '@stag-org/hero-interfaces/ICorePlugin';
+import type IEmulationProfile from '@stag-org/unblocked-specification/plugin/IEmulationProfile';
+import type { PluginCustomConfig } from '@stag-org/unblocked-specification/plugin/IUnblockedPlugin';
+import { TransportBridge } from '@stag-org/net';
+import { ConnectionToHeroCore } from '@stag-org/hero';
 
 let core: Core;
 let connectionToCore: ConnectionToHeroCore;

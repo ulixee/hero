@@ -1,4 +1,4 @@
-import '@ulixee/commons/lib/SourceMapSupport';
+import '@stag-org/commons/lib/SourceMapSupport';
 import { program } from 'commander';
 import { exit } from 'process';
 import { IRunnerFactory } from '@double-agent/runner/interfaces/IRunnerFactory';

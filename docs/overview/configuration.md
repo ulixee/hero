@@ -4,9 +4,9 @@ Configuration variables can be defined at a few levels:
 
 - `Hero` At an instance level, configured via [new Hero()](../basic-client/hero.md#constructor).
 - `Connection` At a connection level, which can be configured when creating a new [ConnectionToCore](../advanced-client/connection-to-core.md#configuration).
-- `Core` At an internal level, using the `@ulixee/hero-core` module of Hero. This must be run in the environment where your Browser Engine(s) and `@ulixee/hero-core` module are running. If you're running remote, this will be your server.
+- `Core` At an internal level, using the `@stag-org/hero-core` module of Hero. This must be run in the environment where your Browser Engine(s) and `@stag-org/hero-core` module are running. If you're running remote, this will be your server.
 
-The internal `@ulixee/hero-core` module can receive several configuration options on [start](#core-start.md), or when a new [connection](../advanced-client/connection-to-core.md) is established.
+The internal `@stag-org/hero-core` module can receive several configuration options on [start](#core-start.md), or when a new [connection](../advanced-client/connection-to-core.md) is established.
 
 ### Connection To Core <div class="specs"><i>Hero</i></div>
 

@@ -1,7 +1,7 @@
-import HeroCore from '@ulixee/hero-core';
-import Hero from '@ulixee/hero';
-import { TransportBridge } from '@ulixee/net';
-import { ConnectionToHeroCore } from '@ulixee/hero';
+import HeroCore from '@stag-org/hero-core';
+import Hero from '@stag-org/hero';
+import { TransportBridge } from '@stag-org/net';
+import { ConnectionToHeroCore } from '@stag-org/hero';
 
 async function start() {
   await HeroCore.start()

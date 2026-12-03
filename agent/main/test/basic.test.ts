@@ -1,8 +1,10 @@
 import { BrowserUtils, Helpers, TestLogger } from '@ulixee/unblocked-agent-testing/index';
-import TypeSerializer, { stringifiedTypeSerializerClass } from '@ulixee/commons/lib/TypeSerializer';
-import getTestObject from '@ulixee/commons/test/helpers/getTestObject';
+import TypeSerializer, {
+  stringifiedTypeSerializerClass,
+} from '@stag-org/commons/lib/TypeSerializer';
+import getTestObject from '@stag-org/commons/test/helpers/getTestObject';
 
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
 import { Browser, BrowserContext } from '../index';
 
 describe('basic tests', () => {

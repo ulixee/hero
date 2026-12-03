@@ -1,4 +1,4 @@
-import IHttpResourceLoadDetails from '@ulixee/unblocked-specification/agent/net/IHttpResourceLoadDetails';
+import IHttpResourceLoadDetails from '@stag-org/unblocked-specification/agent/net/IHttpResourceLoadDetails';
 import IMitmRequestContext from './IMitmRequestContext';
 
 export default interface IBrowserRequestMatcher {

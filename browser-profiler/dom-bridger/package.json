@@ -10,9 +10,9 @@
     "generate": "yarn generateRawMappings && yarn generatePathPatterns"
   },
   "dependencies": {
-    "@ulixee/commons": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
     "@ulixee/unblocked-browser-profiler": "2.0.0-alpha.34",
-    "@ulixee/unblocked-specification": "2.0.0-alpha.34",
+    "@stag-org/unblocked-specification": "2.0.0-alpha.34",
     "lodash": "^4.17.20"
   }
 }

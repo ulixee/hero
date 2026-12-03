@@ -1,10 +1,10 @@
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import MitmSocket from '@ulixee/unblocked-agent-mitm-socket';
-import { IBrowserResourceRequest } from '@ulixee/unblocked-specification/agent/browser/IBrowserNetworkEvents';
-import IHttpHeaders from '@ulixee/unblocked-specification/agent/net/IHttpHeaders';
-import IResourceRequest from '@ulixee/unblocked-specification/agent/net/IResourceRequest';
-import IResourceResponse from '@ulixee/unblocked-specification/agent/net/IResourceResponse';
-import OriginType, { isOriginType } from '@ulixee/unblocked-specification/agent/net/OriginType';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import MitmSocket from '@stag-org/unblocked-agent-mitm-socket';
+import { IBrowserResourceRequest } from '@stag-org/unblocked-specification/agent/browser/IBrowserNetworkEvents';
+import IHttpHeaders from '@stag-org/unblocked-specification/agent/net/IHttpHeaders';
+import IResourceRequest from '@stag-org/unblocked-specification/agent/net/IResourceRequest';
+import IResourceResponse from '@stag-org/unblocked-specification/agent/net/IResourceResponse';
+import OriginType, { isOriginType } from '@stag-org/unblocked-specification/agent/net/OriginType';
 import * as http from 'http';
 import * as http2 from 'http2';
 import { TLSSocket } from 'tls';

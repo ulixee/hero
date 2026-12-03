@@ -1,10 +1,10 @@
 import { Helpers, TestLogger } from '@ulixee/unblocked-agent-testing/index';
 import { ITestKoaServer } from '@ulixee/unblocked-agent-testing/helpers';
-import Pool from '@ulixee/unblocked-agent/lib/Pool';
+import Pool from '@stag-org/unblocked-agent/lib/Pool';
 import { IncomingHttpHeaders, IncomingMessage } from 'http';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import IUserAgentOption from '@ulixee/unblocked-specification/plugin/IUserAgentOption';
-import IBrowserEngine from '@ulixee/unblocked-specification/agent/browser/IBrowserEngine';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import IUserAgentOption from '@stag-org/unblocked-specification/plugin/IUserAgentOption';
+import IBrowserEngine from '@stag-org/unblocked-specification/agent/browser/IBrowserEngine';
 import BrowserEmulator from '../index';
 import BrowserData from '../lib/BrowserData';
 

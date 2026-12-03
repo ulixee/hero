@@ -1,6 +1,6 @@
-import Core from '@ulixee/hero-core';
-import DefaultHero, { ConnectionToHeroCore, IHeroCreateOptions } from '@ulixee/hero';
-import TransportBridge from '@ulixee/net/lib/TransportBridge';
+import Core from '@stag-org/hero-core';
+import DefaultHero, { ConnectionToHeroCore, IHeroCreateOptions } from '@stag-org/hero';
+import TransportBridge from '@stag-org/net/lib/TransportBridge';
 
 let core: Core;
 export default class TestHero extends DefaultHero {

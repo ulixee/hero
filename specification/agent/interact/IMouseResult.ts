@@ -1,4 +1,4 @@
-import { INodeVisibility } from '@ulixee/js-path';
+import { INodeVisibility } from '@stag-org/js-path';
 
 export default interface IMouseResult {
   pageX: number;

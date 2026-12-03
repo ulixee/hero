@@ -1,13 +1,13 @@
-import SessionDb from '@ulixee/hero-core/dbs/SessionDb';
-import { IMouseEventRecord, MouseEventType } from '@ulixee/hero-core/models/MouseEventsTable';
-import { IFocusRecord } from '@ulixee/hero-core/models/FocusEventsTable';
-import { IScrollRecord } from '@ulixee/hero-core/models/ScrollEventsTable';
-import ICommandWithResult from '@ulixee/hero-core/interfaces/ICommandWithResult';
-import CommandFormatter from '@ulixee/hero-core/lib/CommandFormatter';
+import SessionDb from '@stag-org/hero-core/dbs/SessionDb';
+import { IMouseEventRecord, MouseEventType } from '@stag-org/hero-core/models/MouseEventsTable';
+import { IFocusRecord } from '@stag-org/hero-core/models/FocusEventsTable';
+import { IScrollRecord } from '@stag-org/hero-core/models/ScrollEventsTable';
+import ICommandWithResult from '@stag-org/hero-core/interfaces/ICommandWithResult';
+import CommandFormatter from '@stag-org/hero-core/lib/CommandFormatter';
 import DomChangesTable, {
   IDomChangeRecord,
   IDomRecording,
-} from '@ulixee/hero-core/models/DomChangesTable';
+} from '@stag-org/hero-core/models/DomChangesTable';
 import CommandTimeline from '../lib/CommandTimeline';
 
 export default class TimetravelTicks {

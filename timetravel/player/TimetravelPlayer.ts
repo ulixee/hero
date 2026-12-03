@@ -1,7 +1,7 @@
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import SessionDb from '@ulixee/hero-core/dbs/SessionDb';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import SessionDb from '@stag-org/hero-core/dbs/SessionDb';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
 import TimetravelTab from './TimetravelTab';
 import MirrorPage from '../lib/MirrorPage';
 import { ITabDetails } from './TimetravelTicks';

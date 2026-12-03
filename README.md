@@ -16,7 +16,7 @@ Check out our [website for more details](https://ulixee.org).
 You can get a playground started with Hero very quickly. A playground is a one-time use hero instance that will shut down once you've run a single script. This is great for quick scripts or testing.
 
 ```shell script
-npm i --save @ulixee/hero-playground
+npm i --save @stag-org/hero-playground
 ```
 
 Once you're ready to graduate to deploying, check out the docs here: [Deploying Hero](./docs/advanced-concepts/deployment).
@@ -26,7 +26,7 @@ Once you're ready to graduate to deploying, check out the docs here: [Deploying 
 Hero provides access to the W3C DOM specification without the need for Puppeteer's complicated evaluate callbacks and multi-context switching:
 
 ```js
-const Hero = require('@ulixee/hero-playground');
+const Hero = require('@stag-org/hero-playground');
 
 (async () => {
   const hero = new Hero();

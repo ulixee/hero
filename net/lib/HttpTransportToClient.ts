@@ -1,6 +1,6 @@
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import '@ulixee/commons/lib/SourceMapSupport';
-import TypeSerializer from '@ulixee/commons/lib/TypeSerializer';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import '@stag-org/commons/lib/SourceMapSupport';
+import TypeSerializer from '@stag-org/commons/lib/TypeSerializer';
 import { IncomingMessage, ServerResponse } from 'http';
 import * as QueryString from 'querystring';
 import { URL } from 'url';

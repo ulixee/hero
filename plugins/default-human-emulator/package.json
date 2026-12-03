@@ -1,15 +1,18 @@
 {
-  "name": "@ulixee/default-human-emulator",
+  "name": "@stag-org/default-human-emulator",
   "version": "2.0.0-alpha.34",
   "description": "Default human emulator based on Xetera/ghost-cursor",
   "main": "index.js",
   "dependencies": {
-    "@ulixee/commons": "2.0.0-alpha.34",
-    "@ulixee/unblocked-specification": "2.0.0-alpha.34"
+    "@stag-org/commons": "2.0.0-alpha.34",
+    "@stag-org/unblocked-specification": "2.0.0-alpha.34"
   },
   "devDependencies": {
-    "@ulixee/js-path": "2.0.0-alpha.34",
-    "@ulixee/unblocked-agent": "2.0.0-alpha.34",
+    "@stag-org/js-path": "2.0.0-alpha.34",
+    "@stag-org/unblocked-agent": "2.0.0-alpha.34",
     "@ulixee/unblocked-agent-testing": "2.0.0-alpha.34"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

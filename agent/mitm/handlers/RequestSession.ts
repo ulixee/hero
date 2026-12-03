@@ -1,23 +1,23 @@
 import * as http from 'http';
-import IResolvablePromise from '@ulixee/commons/interfaces/IResolvablePromise';
-import { createPromise } from '@ulixee/commons/lib/utils';
-import IResourceType from '@ulixee/unblocked-specification/agent/net/IResourceType';
-import IHttpResourceLoadDetails from '@ulixee/unblocked-specification/agent/net/IHttpResourceLoadDetails';
-import IResourceRequest from '@ulixee/unblocked-specification/agent/net/IResourceRequest';
-import IHttpHeaders from '@ulixee/unblocked-specification/agent/net/IHttpHeaders';
+import IResolvablePromise from '@stag-org/commons/interfaces/IResolvablePromise';
+import { createPromise } from '@stag-org/commons/lib/utils';
+import IResourceType from '@stag-org/unblocked-specification/agent/net/IResourceType';
+import IHttpResourceLoadDetails from '@stag-org/unblocked-specification/agent/net/IHttpResourceLoadDetails';
+import IResourceRequest from '@stag-org/unblocked-specification/agent/net/IResourceRequest';
+import IHttpHeaders from '@stag-org/unblocked-specification/agent/net/IHttpHeaders';
 import * as http2 from 'http2';
-import IResourceResponse from '@ulixee/unblocked-specification/agent/net/IResourceResponse';
+import IResourceResponse from '@stag-org/unblocked-specification/agent/net/IResourceResponse';
 import * as net from 'net';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import MitmSocket from '@ulixee/unblocked-agent-mitm-socket/index';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import MitmSocket from '@stag-org/unblocked-agent-mitm-socket/index';
 import { URL } from 'url';
 import {
   IBrowserContextHooks,
   INetworkHooks,
-} from '@ulixee/unblocked-specification/agent/hooks/IHooks';
-import { IPage } from '@ulixee/unblocked-specification/agent/browser/IPage';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+} from '@stag-org/unblocked-specification/agent/hooks/IHooks';
+import { IPage } from '@stag-org/unblocked-specification/agent/browser/IPage';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 import MitmRequestAgent from '../lib/MitmRequestAgent';
 import IMitmRequestContext from '../interfaces/IMitmRequestContext';
 import { Dns } from '../lib/Dns';

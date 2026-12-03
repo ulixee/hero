@@ -1,9 +1,9 @@
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import Logger from '@ulixee/commons/lib/Logger';
-import { createPromise } from '@ulixee/commons/lib/utils';
-import MitmSocket from '@ulixee/unblocked-agent-mitm-socket';
-import MitmSocketSession from '@ulixee/unblocked-agent-mitm-socket/lib/MitmSocketSession';
-import MitmEnv from '@ulixee/unblocked-agent-mitm/env'; // eslint-disable-line import/no-extraneous-dependencies
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import Logger from '@stag-org/commons/lib/Logger';
+import { createPromise } from '@stag-org/commons/lib/utils';
+import MitmSocket from '@stag-org/unblocked-agent-mitm-socket';
+import MitmSocketSession from '@stag-org/unblocked-agent-mitm-socket/lib/MitmSocketSession';
+import MitmEnv from '@stag-org/unblocked-agent-mitm/env'; // eslint-disable-line import/no-extraneous-dependencies
 import * as Fs from 'fs';
 import * as http from 'http';
 import { IncomingMessage, RequestListener, Server } from 'http';

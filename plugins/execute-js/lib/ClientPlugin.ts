@@ -1,8 +1,8 @@
-import { ISendToCoreFn } from '@ulixee/hero-interfaces/IClientPlugin';
-import ClientPlugin from '@ulixee/hero-plugin-utils/lib/ClientPlugin';
-import type Hero from '@ulixee/hero';
-import type Tab from '@ulixee/hero/lib/Tab';
-import type FrameEnvironment from '@ulixee/hero/lib/FrameEnvironment';
+import { ISendToCoreFn } from '@stag-org/hero-interfaces/IClientPlugin';
+import ClientPlugin from '@stag-org/hero-plugin-utils/lib/ClientPlugin';
+import type Hero from '@stag-org/hero';
+import type Tab from '@stag-org/hero/lib/Tab';
+import type FrameEnvironment from '@stag-org/hero/lib/FrameEnvironment';
 import { IExecuteJsArgs } from './IExecuteJsArgs';
 
 const { name: pluginId } = require('../package.json');

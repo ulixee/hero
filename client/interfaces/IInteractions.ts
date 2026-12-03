@@ -1,9 +1,9 @@
-import { IKeyboardKeyCode } from '@ulixee/unblocked-specification/agent/interact/IKeyboardLayoutUS';
-import { IKeyboardShortcut } from '@ulixee/unblocked-specification/agent/interact/IKeyboardShortcuts';
+import { IKeyboardKeyCode } from '@stag-org/unblocked-specification/agent/interact/IKeyboardLayoutUS';
+import { IKeyboardShortcut } from '@stag-org/unblocked-specification/agent/interact/IKeyboardShortcuts';
 import {
   IElementInteractVerification,
   IMousePositionXY,
-} from '@ulixee/unblocked-specification/agent/interact/IInteractions';
+} from '@stag-org/unblocked-specification/agent/interact/IInteractions';
 import { ISuperElement } from '@ulixee/awaited-dom/base/interfaces/super';
 
 export type IInteraction = ICommand | ICommandDetailed;

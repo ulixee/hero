@@ -1,6 +1,6 @@
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import { ILifecycleEvents, INavigationLoader } from '@ulixee/unblocked-specification/agent/browser/IFrame';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import { ILifecycleEvents, INavigationLoader } from '@stag-org/unblocked-specification/agent/browser/IFrame';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 
 export class NavigationLoader {
   public get isNavigationComplete(): boolean {

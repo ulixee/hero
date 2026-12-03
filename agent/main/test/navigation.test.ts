@@ -4,10 +4,10 @@ import {
   LoadStatus,
   LocationStatus,
   LocationTrigger,
-} from '@ulixee/unblocked-specification/agent/browser/Location';
-import { InteractionCommand } from '@ulixee/unblocked-specification/agent/interact/IInteractions';
+} from '@stag-org/unblocked-specification/agent/browser/Location';
+import { InteractionCommand } from '@stag-org/unblocked-specification/agent/interact/IInteractions';
 import { getLogo, ITestKoaServer } from '@ulixee/unblocked-agent-testing/helpers';
-import { ContentPaint } from '@ulixee/unblocked-specification/agent/browser/INavigation';
+import { ContentPaint } from '@stag-org/unblocked-specification/agent/browser/INavigation';
 import FrameNavigationsObserver from '../lib/FrameNavigationsObserver';
 import { Agent, Page, Pool } from '../index';
 

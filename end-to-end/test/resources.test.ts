@@ -1,7 +1,7 @@
 import { Hero, Helpers } from '@ulixee/hero-testing';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
-import { InternalPropertiesSymbol } from '@ulixee/hero/lib/internal';
-import Resource from '@ulixee/hero/lib/Resource';
+import { InternalPropertiesSymbol } from '@stag-org/hero/lib/internal';
+import Resource from '@stag-org/hero/lib/Resource';
 
 let koaServer: ITestKoaServer;
 beforeAll(async () => {

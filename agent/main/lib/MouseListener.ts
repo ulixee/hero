@@ -1,6 +1,6 @@
-import IMouseResult from '@ulixee/unblocked-specification/agent/interact/IMouseResult';
-import { INodeVisibility } from '@ulixee/js-path';
-import IWindowOffset from '@ulixee/unblocked-specification/agent/browser/IWindowOffset';
+import IMouseResult from '@stag-org/unblocked-specification/agent/interact/IMouseResult';
+import { INodeVisibility } from '@stag-org/js-path';
+import IWindowOffset from '@stag-org/unblocked-specification/agent/browser/IWindowOffset';
 import Frame from './Frame';
 import InjectedScripts from './InjectedScripts';
 

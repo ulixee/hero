@@ -1,5 +1,5 @@
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import Log, { hasBeenLoggedSymbol } from '@ulixee/commons/lib/Logger';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import Log, { hasBeenLoggedSymbol } from '@stag-org/commons/lib/Logger';
 import * as http from 'http';
 import { ClientHttp2Stream, Http2ServerRequest, Http2ServerResponse } from 'http2';
 import IMitmRequestContext from '../interfaces/IMitmRequestContext';

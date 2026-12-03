@@ -1,20 +1,20 @@
 import INavigation, {
   ContentPaint,
   NavigationStatus,
-} from '@ulixee/unblocked-specification/agent/browser/INavigation';
-import { NavigationReason } from '@ulixee/unblocked-specification/agent/browser/NavigationReason';
-import { createPromise } from '@ulixee/commons/lib/utils';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+} from '@stag-org/unblocked-specification/agent/browser/INavigation';
+import { NavigationReason } from '@stag-org/unblocked-specification/agent/browser/NavigationReason';
+import { createPromise } from '@stag-org/commons/lib/utils';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 import {
   IDomPaintEvent,
   ILoadStatus,
   LoadStatus,
-} from '@ulixee/unblocked-specification/agent/browser/Location';
+} from '@stag-org/unblocked-specification/agent/browser/Location';
 import {
   IFrameNavigationEvents,
   IFrameNavigations,
-} from '@ulixee/unblocked-specification/agent/browser/IFrameNavigations';
+} from '@stag-org/unblocked-specification/agent/browser/IFrameNavigations';
 import Frame from './Frame';
 
 export default class FrameNavigations

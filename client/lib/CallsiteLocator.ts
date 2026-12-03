@@ -1,5 +1,5 @@
-import ISourceCodeLocation from '@ulixee/commons/interfaces/ISourceCodeLocation';
-import Callsite from '@ulixee/commons/lib/Callsite';
+import ISourceCodeLocation from '@stag-org/commons/interfaces/ISourceCodeLocation';
+import Callsite from '@stag-org/commons/lib/Callsite';
 import * as Path from 'path';
 
 const AwaitedDomPath = require

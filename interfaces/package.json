@@ -1,12 +1,15 @@
 {
-  "name": "@ulixee/hero-interfaces",
+  "name": "@stag-org/hero-interfaces",
   "version": "2.0.0-alpha.34",
   "description": "Core interfaces used by Hero",
   "dependencies": {
     "@ulixee/awaited-dom": "1.4.2",
-    "@ulixee/commons": "2.0.0-alpha.34",
-    "@ulixee/js-path": "2.0.0-alpha.34",
-    "@ulixee/unblocked-specification": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
+    "@stag-org/js-path": "2.0.0-alpha.34",
+    "@stag-org/unblocked-specification": "2.0.0-alpha.34",
     "devtools-protocol": "^0.0.1137505"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

@@ -1,9 +1,9 @@
-import '@ulixee/commons/lib/SourceMapSupport';
-import DefaultHero, { ConnectionToHeroCore, IHeroCreateOptions } from '@ulixee/hero';
-import Core from '@ulixee/hero-core';
-import TransportBridge from '@ulixee/net/lib/TransportBridge';
+import '@stag-org/commons/lib/SourceMapSupport';
+import DefaultHero, { ConnectionToHeroCore, IHeroCreateOptions } from '@stag-org/hero';
+import Core from '@stag-org/hero-core';
+import TransportBridge from '@stag-org/net/lib/TransportBridge';
 
-export * from '@ulixee/hero';
+export * from '@stag-org/hero';
 export { Core };
 
 // eslint-disable-next-line @typescript-eslint/naming-convention

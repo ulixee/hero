@@ -1,7 +1,7 @@
 import { Helpers, Hero } from '@ulixee/hero-testing';
-import { InternalPropertiesSymbol } from '@ulixee/hero/lib/internal';
-import CoreSession from '@ulixee/hero/lib/CoreSession';
-import { HeroReplay } from '@ulixee/hero';
+import { InternalPropertiesSymbol } from '@stag-org/hero/lib/internal';
+import CoreSession from '@stag-org/hero/lib/CoreSession';
+import { HeroReplay } from '@stag-org/hero';
 
 let koaServer: Helpers.ITestKoaServer;
 beforeAll(async () => {

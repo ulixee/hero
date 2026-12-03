@@ -1,11 +1,11 @@
 // NOTE: do not use node dependencies
 
-import type { IDomChangeEvent, INodeData } from '@ulixee/hero-interfaces/IDomChangeEvent';
-import type { IMouseEvent } from '@ulixee/hero-interfaces/IMouseEvent';
-import type { IFocusEvent } from '@ulixee/hero-interfaces/IFocusEvent';
-import type { IScrollEvent } from '@ulixee/hero-interfaces/IScrollEvent';
-import type { ILoadEvent } from '@ulixee/hero-interfaces/ILoadEvent';
-import type ITypeSerializer from '@ulixee/commons/interfaces/ITypeSerializer';
+import type { IDomChangeEvent, INodeData } from '@stag-org/hero-interfaces/IDomChangeEvent';
+import type { IMouseEvent } from '@stag-org/hero-interfaces/IMouseEvent';
+import type { IFocusEvent } from '@stag-org/hero-interfaces/IFocusEvent';
+import type { IScrollEvent } from '@stag-org/hero-interfaces/IScrollEvent';
+import type { ILoadEvent } from '@stag-org/hero-interfaces/ILoadEvent';
+import type ITypeSerializer from '@stag-org/commons/interfaces/ITypeSerializer';
 
 declare global {
   let TypeSerializer: ITypeSerializer;

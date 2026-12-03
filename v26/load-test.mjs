@@ -7,25 +7,36 @@ import path from 'node:path';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(process.argv[2] || path.join(here, '..', 'build'));
 const req = createRequire(path.join(root, 'package.json'));
+// This branch names Hero's packages @stag-org/*; upstream's npm releases are @ulixee/*. Use whichever is installed.
+const scope =
+  ['@stag-org', '@ulixee'].find(s => {
+    try {
+      req.resolve(`${s}/hero-core`);
+      return true;
+    } catch {
+      return false;
+    }
+  }) || '@stag-org';
 
 const pkgs = [
-  '@ulixee/commons/lib/utils',
-  '@ulixee/net',
-  '@ulixee/js-path',
-  '@ulixee/unblocked-specification/agent/browser/IBrowser',
-  '@ulixee/unblocked-agent-mitm-socket',
-  '@ulixee/unblocked-agent-mitm',
-  '@ulixee/unblocked-agent',
-  '@ulixee/real-user-agents',
-  '@ulixee/default-browser-emulator',
-  '@ulixee/default-human-emulator',
-  '@ulixee/hero-plugin-utils',
-  '@ulixee/hero-timetravel',
-  '@ulixee/execute-js-plugin',
-  '@ulixee/hero',
-  '@ulixee/hero-core',
-  '@ulixee/hero-playground',
-];
+  'commons/lib/utils',
+  'net',
+  'js-path',
+  'unblocked-specification/agent/browser/IBrowser',
+  'unblocked-agent-mitm-socket',
+  'unblocked-agent-mitm',
+  'unblocked-agent',
+  'real-user-agents',
+  'default-browser-emulator',
+  'default-human-emulator',
+  'hero-plugin-utils',
+  'hero-timetravel',
+  'execute-js-plugin',
+  'hero',
+  'hero-core',
+  'hero-playground',
+].map(p => `${scope}/${p}`);
+console.log('package scope:', scope);
 
 let failed = 0;
 for (const p of pkgs) {
@@ -37,7 +48,7 @@ for (const p of pkgs) {
     console.log('CJS FAIL', p, '->', e.code || '', e.message.split('\n')[0]);
   }
 }
-for (const p of ['@ulixee/hero', '@ulixee/hero-core']) {
+for (const p of [`${scope}/hero`, `${scope}/hero-core`]) {
   try {
     const url = pathToFileURL(req.resolve(p)).href.replace(/index\.(cjs|js)$/, 'index.mjs');
     const m = await import(url);

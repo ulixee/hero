@@ -1,8 +1,8 @@
-import type IResourceMeta from '@ulixee/unblocked-specification/agent/net/IResourceMeta';
-import { IBrowserResourceRequest } from '@ulixee/unblocked-specification/agent/browser/IBrowserNetworkEvents';
-import { ICookie } from '@ulixee/unblocked-specification/agent/net/ICookie';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import IResourceType from '@ulixee/unblocked-specification/agent/net/IResourceType';
+import type IResourceMeta from '@stag-org/unblocked-specification/agent/net/IResourceMeta';
+import { IBrowserResourceRequest } from '@stag-org/unblocked-specification/agent/browser/IBrowserNetworkEvents';
+import { ICookie } from '@stag-org/unblocked-specification/agent/net/ICookie';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import IResourceType from '@stag-org/unblocked-specification/agent/net/IResourceType';
 import IResourceProcessingDetails from './IResourceProcessingDetails';
 
 export interface IResourceEvents {

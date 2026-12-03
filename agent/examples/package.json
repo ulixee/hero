@@ -3,7 +3,7 @@
   "private": true,
   "version": "2.0.0-alpha.34",
   "dependencies": {
-    "@ulixee/js-path": "2.0.0-alpha.34",
-    "@ulixee/unblocked-agent": "2.0.0-alpha.34"
+    "@stag-org/js-path": "2.0.0-alpha.34",
+    "@stag-org/unblocked-agent": "2.0.0-alpha.34"
   }
 }

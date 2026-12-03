@@ -1,8 +1,8 @@
-import { LocationStatus } from '@ulixee/hero';
+import { LocationStatus } from '@stag-org/hero';
 import { Helpers, Hero } from '@ulixee/hero-testing';
-import Core from '@ulixee/hero-core';
+import Core from '@stag-org/hero-core';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
-import ExecuteJsPlugin from '@ulixee/execute-js-plugin';
+import ExecuteJsPlugin from '@stag-org/execute-js-plugin';
 import ExecuteJsCorePlugin from '../lib/CorePlugin';
 
 let koaServer: ITestKoaServer;

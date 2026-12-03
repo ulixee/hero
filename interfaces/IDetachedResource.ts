@@ -1,4 +1,4 @@
-import IResourceMeta from '@ulixee/unblocked-specification/agent/net/IResourceMeta';
+import IResourceMeta from '@stag-org/unblocked-specification/agent/net/IResourceMeta';
 import IWebsocketMessage from './IWebsocketMessage';
 
 export default interface IDetachedResource {

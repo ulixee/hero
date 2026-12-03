@@ -1,14 +1,14 @@
 // eslint-disable-next-line max-classes-per-file
 import * as net from 'net';
 import { unlink } from 'fs';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import { createIpcSocketPath } from '@ulixee/commons/lib/IpcUtils';
-import IHttpSocketWrapper from '@ulixee/unblocked-specification/agent/net/IHttpSocketWrapper';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import IHttpSocketConnectOptions from '@ulixee/unblocked-specification/agent/net/IHttpSocketConnectOptions';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import TimeoutError from '@ulixee/commons/interfaces/TimeoutError';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import { createIpcSocketPath } from '@stag-org/commons/lib/IpcUtils';
+import IHttpSocketWrapper from '@stag-org/unblocked-specification/agent/net/IHttpSocketWrapper';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import IHttpSocketConnectOptions from '@stag-org/unblocked-specification/agent/net/IHttpSocketConnectOptions';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import TimeoutError from '@stag-org/commons/interfaces/TimeoutError';
 import MitmSocketSession from './lib/MitmSocketSession';
 
 let idCounter = 0;
