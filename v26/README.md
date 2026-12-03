@@ -14,6 +14,7 @@ used to check that, plus a postinstall patch for people who use the npm-publishe
 | `yarn.lock` | Chrome 143, `better-sqlite3` 12.11.1, `yargs` 17.7.2 → 17.7.3 | yargs 17.7.2 can't be loaded via `require('yargs/yargs')` on Node 26 (its extensionless CommonJS file sits in a `"type": "module"` package, which Node 26 now runs as ESM). 17.7.3 fixes that. Nothing else in the lockfile moved. |
 | `double-agent-stacks/data/external/userAgentConfig.json` | `chrome-139-0, chrome-138-0` → `chrome-143-0, chrome-142-0` | What `syncLatestAgentIds.ts` writes for the new default browser. |
 | `.github/workflows/lint-and-test.yml` | Node `26` added to the test matrix; `PUPPETEER_SKIP_DOWNLOAD` on the Node 26 job | See "Known Node 26 issues" below. |
+| `.github/workflows/{js-branch,double-agent-rsync,emulator-data,profile-doms,new-profiles}.yml` | `node-version` `18` → `20` | With `engines.node` at `>=20`, `yarn` refuses to install on Node 18. |
 | `.nvmrc` | `20` → `26` | |
 | `tsconfig.json`, `tsconfig.dist.json` | exclude `v26` | Keeps this folder out of `build/`. |
 
