@@ -81,14 +81,29 @@ variables exist they will fail.
 
 ## Publishing to GitHub Packages
 
-Not tried yet. Upstream's flow, from its scripts: `yarn build:dist` compiles into `build-dist/` and writes each
-package's final `package.json` (with the `publishConfig` above); `build-dist/package.json` then has a `dist` script
-that runs lerna-lite's `publish from-package`. You need a token with `write:packages` in `~/.npmrc`
-(`//npm.pkg.github.com/:_authToken=…`).
+All 17 packages were published as `2.0.0-alpha.34` on 2026-12-03, under the `latest` tag as upstream did (npm 11
+refuses a prerelease version without an explicit `--tag`). GitHub made them **internal**, like every other
+`@stag-org` package: members of the organization can install them; nobody else can see them. They are linked to
+this repo. The version matches upstream's so that `@stag-org/unblocked-agent-mitm-socket` can keep downloading its
+prebuilt Go binary from ulixee/hero's `v2.0.0-alpha.34` release (the Go code is unchanged); GitHub Packages won't
+accept the same version twice, so the next publish needs a version bump, and new binaries if the Go code changes.
+
+How it was done:
+
+```bash
+node .yarn/releases/yarn-1.22.22.cjs build:dist    # build-dist/<package>/ with each final package.json
+cd build-dist/<package> && npm publish --tag latest  # for each of the 17, with a write:packages token in ~/.npmrc
+```
+
+`build-dist/package.json` also has upstream's `dist` script (lerna-lite `publish from-package`), which publishes
+whatever isn't on the registry yet; that wasn't used.
 
 To use them in another project, add `@stag-org:registry=https://npm.pkg.github.com` and a token with
 `read:packages` to its `.npmrc`, then `npm install @stag-org/hero-playground` (or `@stag-org/hero` +
-`@stag-org/hero-core`).
+`@stag-org/hero-core`). They already carry Chrome 143's emulation data, so they don't need
+`npm-postinstall/`'s patch. npm 11.20 warns that `better-sqlite3`, `@stag-org/unblocked-agent-mitm-socket` and
+`@ulixee/chrome-143-0` have install scripts not yet in an `allowScripts` list; it still runs them, but approving
+them (`npm install-scripts approve <pkg>`) keeps that working if npm starts enforcing it.
 
 ## Building on Node 26
 
@@ -140,6 +155,7 @@ them, and fails the install if Hero couldn't use Chrome 143.
 | npm `alpha.34` + `npm-postinstall/` | 143.0.7499.193 | Chrome 143, macOS 26.1 | 10/10 |
 | This branch's `build/` (`@ulixee` names) | 143.0.7499.193 | Chrome 143, macOS 12.1 | 10/10 |
 | This branch's `build/` (`@stag-org` names, clean rebuild) | 143.0.7499.193 | Chrome 143, macOS 14.1 | 10/10 |
+| `npm install @stag-org/hero-playground` from GitHub Packages | 143.0.7499.193 | Chrome 143, macOS 15.1 | 10/10 |
 
 The emulated OS is picked at random per session. In every run the only Node warning was `DEP0194`, and the
 only Hero log warnings were Chrome's own GPU messages on stderr. `load-test.mjs` loaded every package with no
@@ -166,5 +182,5 @@ The one failure everywhere is `agent/mitm/test/dns.test.js` ("should cache and r
 Locally on macOS, `default-browser-emulator/test/polyfills.test.js` fails 5/5 (Chrome stops responding while the
 DOM extractor walks `window`), with Chrome 139 too and on Node 24. It passes on GitHub's Linux and Windows runners.
 
-Not tested: how well Chrome 143 avoids bot detection (DoubleAgent), publishing to GitHub Packages, and the data
+Not tested: how well Chrome 143 avoids bot detection (DoubleAgent), and the data
 workflows (they need the secrets, variables and server described above).
