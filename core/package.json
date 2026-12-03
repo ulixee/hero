@@ -44,7 +44,7 @@
     "@ulixee/unblocked-agent": "2.0.0-alpha.34",
     "@ulixee/unblocked-agent-mitm": "2.0.0-alpha.34",
     "@ulixee/unblocked-specification": "2.0.0-alpha.34",
-    "better-sqlite3": "^11.1.2",
+    "better-sqlite3": "^12.10.0",
     "moment": "^2.29.4",
     "nanoid": "^3.3.11",
     "ws": "^8.18.0"

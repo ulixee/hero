@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [macos-latest, windows-latest, ubuntu-22.04]
-        node-version: [20, 22]
+        node-version: [20, 22, 26]
         include:
           - node-version: 20.x
             os: ubuntu-22.04
@@ -64,6 +64,9 @@ jobs:
 
       - name: Build modules
         run: yarn build
+        env:
+          # puppeteer 23 (used only by DoubleAgent) cannot unpack its Chrome download on Node 26; no Jest test needs it
+          PUPPETEER_SKIP_DOWNLOAD: ${{ matrix.node-version == 26 && 'true' || '' }}
 
       - name: Linux - Add Chrome Env
         if: ${{ matrix.browser }}

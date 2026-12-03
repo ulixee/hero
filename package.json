@@ -34,7 +34,7 @@
   },
   "homepage": "https://ulixee.org",
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "devDependencies": {
     "@commitlint/cli": "^18.6.0",
