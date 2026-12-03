@@ -13,8 +13,8 @@ used to check that, plus a postinstall patch for people who use the npm-publishe
 | `package.json`, `agent/testing/package.json` | `engines.node` `>=18` → `>=20` | `better-sqlite3` 12 no longer supports Node 18. |
 | `yarn.lock` | Chrome 143, `better-sqlite3` 12.11.1, `yargs` 17.7.2 → 17.7.3 | yargs 17.7.2 can't be loaded via `require('yargs/yargs')` on Node 26 (its extensionless CommonJS file sits in a `"type": "module"` package, which Node 26 now runs as ESM). 17.7.3 fixes that. Nothing else in the lockfile moved. |
 | `double-agent-stacks/data/external/userAgentConfig.json` | `chrome-139-0, chrome-138-0` → `chrome-143-0, chrome-142-0` | What `syncLatestAgentIds.ts` writes for the new default browser. |
-| `.github/workflows/lint-and-test.yml` | Node `26` added to the test matrix; `PUPPETEER_SKIP_DOWNLOAD` on the Node 26 job | See "Known Node 26 issues" below. |
-| `.github/workflows/{js-branch,double-agent-rsync,emulator-data,profile-doms,new-profiles}.yml` | `node-version` `18` → `20` | With `engines.node` at `>=20`, `yarn` refuses to install on Node 18. |
+| `.github/workflows/lint-and-test.yml` | Test matrix runs Node 26 only (was 20 and 22), including the older-Chrome jobs; `PUPPETEER_SKIP_DOWNLOAD`; lint runs on the Ubuntu job again | Lint was tied to Node 18, which upstream had already dropped from the matrix, so it had stopped running. It passes on Node 26 (662 files, 0 errors). Puppeteer: see "Known Node 26 issues" below. |
+| `.github/workflows/{js-branch,double-agent-probes,double-agent-rsync,emulator-data,profile-doms,new-profiles}.yml` | `node-version` `18`/`20` → `26`; `PUPPETEER_SKIP_DOWNLOAD` | None of these jobs runs DoubleAgent's puppeteer runner. The data workflows need Ulixee's secrets and servers, so they can't run on a fork; `emulator-data` and `new-profiles` also build `main`, not this branch. |
 | `.nvmrc` | `20` → `26` | |
 | `tsconfig.json`, `tsconfig.dist.json` | exclude `v26` | Keeps this folder out of `build/`. |
 
@@ -84,11 +84,21 @@ The emulated OS is picked at random per session. In every run the only Node warn
 only Hero log warnings were Chrome's own GPU messages on stderr. `load-test.mjs` loaded every package with no
 deprecation warnings.
 
-Repo Jest tests run on this branch's `build/` (Node 26, Chrome 143): `default-browser-emulator/test/detection.test.js`
-and `agent/main/test/BrowserProcess.test.js` pass (42 tests). `default-browser-emulator/test/polyfills.test.js`
-fails 5/5: Chrome stops responding while the DOM extractor walks `window`, and the later tests find it closed. It
-fails the same way with Chrome 139 and on Node 24, so this branch didn't cause it. Upstream's own CI on `main` was
-failing on every job in May 2026; those logs have expired.
+The full Jest suite on GitHub Actions (run [47161493026](https://github.com/ngault/hero/actions/runs/47161493026),
+when the matrix still had Node 20, 22 and 26):
 
-Not tested: Linux and Windows, how well Chrome 143 avoids bot detection (DoubleAgent), and the rest of the Jest
-suite.
+| Runner | Node 20 | Node 22 | Node 26 |
+|---|---|---|---|
+| Ubuntu 22.04, Chrome 143 | 644 passed, 1 failed | 644 passed, 1 failed | 644 passed, 1 failed |
+| Ubuntu 22.04, Chrome 135 / 130 / 120 | 644 passed, 1 failed each | – | – |
+| Windows | 643 passed, 1 failed | 643 passed, 1 failed | 643 passed, 1 failed |
+| macOS | cancelled at the 30-minute job limit | cancelled | cancelled |
+
+The one failure everywhere is `agent/mitm/test/dns.test.js` ("should cache and round robin results"): it looks up
+`stateofscraping.org`, which no longer has DNS records. The macOS jobs run out of time on every Node version.
+
+Locally on macOS, `default-browser-emulator/test/polyfills.test.js` fails 5/5 (Chrome stops responding while the
+DOM extractor walks `window`), with Chrome 139 too and on Node 24. It passes on GitHub's Linux and Windows runners.
+
+Not tested: how well Chrome 143 avoids bot detection (DoubleAgent), and the data workflows (they need Ulixee's
+secrets).

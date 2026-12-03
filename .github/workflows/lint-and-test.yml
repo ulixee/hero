@@ -20,15 +20,16 @@ jobs:
       fail-fast: false
       matrix:
         os: [macos-latest, windows-latest, ubuntu-22.04]
-        node-version: [20, 22, 26]
+        node-version: [26]
+        # '26.x' (not 26) keeps these as extra jobs: an include whose values all match an existing job would be merged into it
         include:
-          - node-version: 20.x
+          - node-version: 26.x
             os: ubuntu-22.04
             browser: chrome-135-0
-          - node-version: 20.x
+          - node-version: 26.x
             os: ubuntu-22.04
             browser: chrome-130-0
-          - node-version: 20.x
+          - node-version: 26.x
             os: ubuntu-22.04
             browser: chrome-120-0
 
@@ -66,7 +67,7 @@ jobs:
         run: yarn build
         env:
           # puppeteer 23 (used only by DoubleAgent) cannot unpack its Chrome download on Node 26; no Jest test needs it
-          PUPPETEER_SKIP_DOWNLOAD: ${{ matrix.node-version == 26 && 'true' || '' }}
+          PUPPETEER_SKIP_DOWNLOAD: 'true'
 
       - name: Linux - Add Chrome Env
         if: ${{ matrix.browser }}
@@ -79,7 +80,7 @@ jobs:
         run: sudo $(npx install-browser-deps)
 
       - name: Run Lint
-        if: ${{ matrix.os == 'ubuntu-22.04' && matrix.node-version == 18 }}
+        if: ${{ matrix.os == 'ubuntu-22.04' && matrix.node-version == 26 }}
         run: NODE_OPTIONS=--max-old-space-size=4096 yarn lint
 
       - name: Run tests

@@ -9,6 +9,9 @@ jobs:
   profiler:
     name: 'Update Emulator Profile Data'
     runs-on: ubuntu-latest
+    env:
+      # puppeteer 23 (used only by DoubleAgent's puppeteer runner) cannot unpack its Chrome download on Node 26; this job doesn't use it
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
     timeout-minutes: 60
     steps:
       - name: Install pcap
@@ -30,7 +33,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 26
           cache: 'yarn'
           cache-dependency-path: hero/yarn.lock
 
