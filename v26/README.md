@@ -181,9 +181,51 @@ up `stateofscraping.org`, which no longer has DNS records. This branch now point
 the file's other tests already use) and accepts any domain with two or more addresses. Two other tests failed once
 and passed when their jobs were re-run, so treat them as flaky: "should emulate in a shared worker"
 (`detection.test.js`, Chrome 130 job) and "should override webrtc ip when mitm disabled" (`publicIp.test.js`,
-Windows). The macOS jobs ran out of time on every Node version: in 28 minutes they got through 15 of the 88 test
-files, mostly waiting on `end-to-end` tests that hang until their 2-minute timeout. The macOS job now gets 90
-minutes (the other jobs keep 30).
+Windows).
+
+### Why the macOS job failed: GoogleUpdater replaced Hero's Chrome
+
+The macOS jobs ran out of time on every Node version (in 28 minutes they got through 15 of the 88 test files). With
+a 90-minute limit the job finished in 48 minutes but failed 214 of 657 tests, nearly all with
+`Emulation.setLocaleOverride: Invalid locale name`. Upstream's macOS job has failed the same way since at least
+May 2026.
+
+The cause is Google's updater, not Hero or the runner:
+
+1. A Google-branded Chrome registers itself with GoogleUpdater about 19 seconds after it starts
+   (`chrome/browser/updater/scheduler.cc`). It registers under its bundle ID, `com.google.Chrome`, with its own app
+   folder as the path to update. No command-line switch turns this off.
+2. The Chrome that `@ulixee/chrome-143-0` downloads to `~/Library/Caches/ulixee/chrome/143.0.7499.193/` is Google's
+   signed build with that same bundle ID. Its `KSUpdateURL=https://localhost/...` used to keep the old Keystone
+   updater away, but the current GoogleUpdater ignores it.
+3. So Hero's Chrome takes over the system Chrome's update registration, and GoogleUpdater updates it **in place**.
+   On the macos-26 runner, a few minutes into the run, the folder named `143.0.7499.193` started Chrome
+   158.0.8127.108.
+4. Chrome 158 parses the locale as a strict BCP 47 tag (Chromium changed this in August 2026), so it rejects the
+   `en-US,en` that Hero sends by default (`defaultLocale` in every `as-chrome-*/config.json`). It still accepts
+   `en-US` or `fr-CH`. Each new page then fails to start. Chrome 143 only checks that ICU can find a language, so a
+   fresh runner, Linux and Windows all pass.
+
+Run on its own, a fresh Chrome 143 on the runner accepted every locale. The failure only appeared after a test file
+that kept a browser open for minutes (`agent/main/test/navigation.test.js`). With the probe branch's logging, the
+failing pages reported `Chrome/158.0.8127.108` while Hero had launched the 143 binary.
+
+**CI fix:** the macOS job now makes Hero's Chrome folder root-owned before the tests
+(`sudo chown -R root:wheel ~/Library/Caches/ulixee/chrome`). Chrome doesn't register a root-owned app (it would ask
+an admin to set up a system-wide updater instead), and the user-level updater can't write to it. In a test run of
+`navigation.test.js` followed by `proxyLeak.test.js`, all 81 tests passed, the folder still held 143.0.7499.193, and
+`navigation.test.js` took 36 s instead of 378 s. The macOS job keeps its 90-minute limit; the other jobs keep 30.
+
+**This affects any Mac with Google Chrome installed, not just CI.** On the Mac used for this branch, GoogleUpdater's
+registration for `com.google.chrome` (in `~/Library/Application Support/Google/GoogleUpdater/prefs.json`) pointed
+at Hero's 143 folder after a Hero run. That means:
+
+- the next update check can silently replace Hero's Chrome 143 with the current Chrome, which then fails the same
+  way (and no longer matches the 143 emulation data);
+- the real Chrome in `/Applications` may stop updating until it is opened again, which re-registers it.
+
+Fixing that for users means the downloaded Chrome must not register as `com.google.Chrome` (for example, a
+different bundle ID, which needs re-signing), or Hero must detect the swap. Neither is done here.
 
 Locally on macOS, `default-browser-emulator/test/polyfills.test.js` fails 5/5 (Chrome stops responding while the
 DOM extractor walks `window`), with Chrome 139 too and on Node 24. It passes on GitHub's Linux and Windows runners.

@@ -81,6 +81,13 @@ jobs:
         working-directory: ./build
         run: sudo $(npx install-browser-deps)
 
+      # Google Chrome registers itself with GoogleUpdater about 19 s after it starts. Hero's downloaded Chrome is a
+      # Google-signed build, so the runner's updater then replaces it in place with the current release (158 on the
+      # macos-26 image), which rejects Hero's 'en-US,en' locale. Chrome skips that registration for a root-owned app.
+      - name: macOS - Keep GoogleUpdater from replacing Hero's Chrome
+        if: ${{ matrix.os == 'macos-latest' }}
+        run: sudo chown -R root:wheel ~/Library/Caches/ulixee/chrome
+
       - name: Run Lint
         if: ${{ matrix.os == 'ubuntu-22.04' && matrix.node-version == 26 }}
         run: NODE_OPTIONS=--max-old-space-size=4096 yarn lint
