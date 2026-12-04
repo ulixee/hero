@@ -213,8 +213,29 @@ failing pages reported `Chrome/158.0.8127.108` while Hero had launched the 143 b
 **CI fix:** the macOS job now makes Hero's Chrome folder root-owned before the tests
 (`sudo chown -R root:wheel ~/Library/Caches/ulixee/chrome`). Chrome doesn't register a root-owned app (it would ask
 an admin to set up a system-wide updater instead), and the user-level updater can't write to it. In a test run of
-`navigation.test.js` followed by `proxyLeak.test.js`, all 81 tests passed, the folder still held 143.0.7499.193, and
-`navigation.test.js` took 36 s instead of 378 s. The macOS job keeps its 90-minute limit; the other jobs keep 30.
+`navigation.test.js` followed by `proxyLeak.test.js`, all 81 tests passed and the folder still held 143.0.7499.193.
+The macOS job keeps its 90-minute limit; the other jobs keep 30.
+
+The full matrix with the fix (run [47415248344](https://github.com/Stag-Org/hero/actions/runs/47415248344)) had no
+locale errors anywhere:
+
+| Job | First attempt | Re-run of failed jobs |
+|---|---|---|
+| macOS | 640 passed, 3 failed (16 min) | 642 passed, 1 failed (21 min) |
+| Ubuntu 22.04, Chrome 143 | 644 passed, 1 failed | 644 passed, 1 failed |
+| Ubuntu 22.04, Chrome 135 / 130 / 120 | 645 passed each | – |
+| Windows | 644 passed | – |
+
+The failures left look flaky; none came back on re-run:
+
+- macOS: `Worker.test.js` (two tests, "Target closed") and `DomStateGenerator.test.js` ("extracts common asserts
+  only from the given time range", which depends on timing) failed on the first attempt only.
+- macOS: `navigation.test.js` "can wait for another page" (without MITM) sometimes hangs until its 60-second
+  timeout, and the file retries it 3 times, so it then takes about 5 minutes instead of 40 s. It failed the same
+  way before the fix, and passed in 2 of the 3 runs with it.
+- Ubuntu, Chrome 143: three runs in a row each had one test fail with `read ECONNRESET`, a different test each time
+  (`interact.test.js` in the human emulator, then two different tests in `agent/main/test/Pool.test.js`). Worth
+  watching.
 
 **This affects any Mac with Google Chrome installed, not just CI.** On the Mac used for this branch, GoogleUpdater's
 registration for `com.google.chrome` (in `~/Library/Application Support/Google/GoogleUpdater/prefs.json`) pointed
