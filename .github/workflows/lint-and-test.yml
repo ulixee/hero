@@ -14,7 +14,9 @@ concurrency:
 jobs:
   test:
     name: Test ${{matrix.browser || 'chrome-latest' }} (node ${{ matrix.node-version }}; ${{ matrix.os }})
-    timeout-minutes: 30
+    # macOS runners get through the suite far more slowly (some end-to-end tests hang until their 2-minute
+    # timeouts) and never finished in 30 minutes
+    timeout-minutes: ${{ matrix.os == 'macos-latest' && 90 || 30 }}
 
     strategy:
       fail-fast: false

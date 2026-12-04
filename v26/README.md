@@ -181,7 +181,9 @@ up `stateofscraping.org`, which no longer has DNS records. This branch now point
 the file's other tests already use) and accepts any domain with two or more addresses. Two other tests failed once
 and passed when their jobs were re-run, so treat them as flaky: "should emulate in a shared worker"
 (`detection.test.js`, Chrome 130 job) and "should override webrtc ip when mitm disabled" (`publicIp.test.js`,
-Windows). The macOS jobs run out of time on every Node version.
+Windows). The macOS jobs ran out of time on every Node version: in 28 minutes they got through 15 of the 88 test
+files, mostly waiting on `end-to-end` tests that hang until their 2-minute timeout. The macOS job now gets 90
+minutes (the other jobs keep 30).
 
 Locally on macOS, `default-browser-emulator/test/polyfills.test.js` fails 5/5 (Chrome stops responding while the
 DOM extractor walks `window`), with Chrome 139 too and on Node 24. It passes on GitHub's Linux and Windows runners.
