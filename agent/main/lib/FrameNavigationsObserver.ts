@@ -1,4 +1,4 @@
-import { assert } from '@ulixee/commons/lib/utils';
+import { assert } from '@stag-org/commons/lib/utils';
 import {
   ILoadStatus,
   ILocationTrigger,
@@ -6,16 +6,16 @@ import {
   LoadStatusPipeline,
   LocationStatus,
   LocationTrigger,
-} from '@ulixee/unblocked-specification/agent/browser/Location';
-import { NavigationReason } from '@ulixee/unblocked-specification/agent/browser/NavigationReason';
+} from '@stag-org/unblocked-specification/agent/browser/Location';
+import { NavigationReason } from '@stag-org/unblocked-specification/agent/browser/NavigationReason';
 import INavigation, {
   ContentPaint,
   NavigationStatus,
-} from '@ulixee/unblocked-specification/agent/browser/INavigation';
-import type IResolvablePromise from '@ulixee/commons/interfaces/IResolvablePromise';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import type { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
+} from '@stag-org/unblocked-specification/agent/browser/INavigation';
+import type IResolvablePromise from '@stag-org/commons/interfaces/IResolvablePromise';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import type { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
 import type FrameNavigations from './FrameNavigations';
 import type IWaitForOptions from '../interfaces/IWaitForOptions';
 

@@ -1,7 +1,7 @@
-import { pickRandom } from '@ulixee/commons/lib/utils';
+import { pickRandom } from '@stag-org/commons/lib/utils';
 import { Helpers, TestLogger } from '@ulixee/unblocked-agent-testing';
-import AgentEnv from '@ulixee/unblocked-agent/env'; // eslint-disable-line import/no-extraneous-dependencies
-import { INetworkHooks } from '@ulixee/unblocked-specification/agent/hooks/IHooks';
+import AgentEnv from '@stag-org/unblocked-agent/env'; // eslint-disable-line import/no-extraneous-dependencies
+import { INetworkHooks } from '@stag-org/unblocked-specification/agent/hooks/IHooks';
 import { LookupAddress, promises as nodeDns } from 'dns';
 import RequestSession from '../handlers/RequestSession';
 import { Dns } from '../lib/Dns';
@@ -133,14 +133,16 @@ describe('basic', () => {
     TestLogger.testNumber += 1;
   });
   test('should cache and round robin results', async () => {
-    const domain = 'stateofscraping.org';
+    // needs a domain with several A records (stateofscraping.org, used before, no longer resolves);
+    // ulixee.org is already relied on above and has 4
+    const domain = 'ulixee.org';
     const spy = jest.spyOn<any, any>(dns, 'lookupDnsEntry');
     const ip = await dns.lookupIp(domain);
     expect(ip).toBeTruthy();
     expect(Dns.dnsEntries.get(domain).isResolved).toBeTruthy();
 
     const cached = await Dns.dnsEntries.get(domain).promise;
-    expect(cached.aRecords).toHaveLength(2);
+    expect(cached.aRecords.length).toBeGreaterThanOrEqual(2);
 
     const ip2 = await dns.lookupIp(domain);
     expect(ip2).toBeTruthy();

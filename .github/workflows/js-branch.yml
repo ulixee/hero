@@ -12,6 +12,11 @@ jobs:
   build:
     name: Build Javascript
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      # puppeteer 23 (used only by DoubleAgent's puppeteer runner) cannot unpack its Chrome download on Node 26; this job doesn't use it
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -19,7 +24,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 26
           cache: yarn
 
       - name: Build modules
@@ -46,14 +51,14 @@ jobs:
       - name: Publish branch
         run: |
           cd build-dist
-          git config --global user.email "staff@ulixee.org"
-          git config --global user.name "CI"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
           git init -b main
           git add agent/mitm-socket/dist/** -f
           git add plugins/default-browser-emulator/data/** -f
           git add -A
           git commit -m 'Auto-build Javascript files'
-          git push -f https://ulixee:${{ env.GH_TOKEN }}@github.com/ulixee/hero.git main:${{ github.ref_name }}-built-js
+          git push -f https://x-access-token:${{ env.GH_TOKEN }}@github.com/${{ github.repository }}.git main:${{ github.ref_name }}-built-js
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

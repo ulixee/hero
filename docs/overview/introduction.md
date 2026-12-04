@@ -15,13 +15,13 @@ A few cool highlights about Hero:
 To get started using Hero in your project, we have a "playground" that allows you to run examples out of the box. It can be installed using the following commands:
 
 ```bash
-npm i --save @ulixee/hero-playground
+npm i --save @stag-org/hero-playground
 ```
 
 You can drop the "-playground" whenever you want and use Hero directly (the core functionality is exactly the same):
 
 ```bash
-npm i --save @ulixee/hero
+npm i --save @stag-org/hero
 ```
 
 Just make sure your Ulixee development environment is setup and ready to go, such as making sure [`@ulixee/cloud`](https://ulixee.org/docs/cloud) is installed and running:
@@ -35,7 +35,7 @@ npx @ulixee/cloud start
 Hero provides access to the W3C DOM specification without the need for Puppeteer's complicated evaluate callbacks and multi-context switching:
 
 ```js
-const Hero = require('@ulixee/hero-playground');
+const Hero = require('@stag-org/hero-playground');
 
 (async () => {
   const hero = new Hero();

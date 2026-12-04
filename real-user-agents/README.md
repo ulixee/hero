@@ -22,7 +22,7 @@ Source data can be updated by using `npm run update`.
 ## Installation
 
 ```shell script
-npm i --save @ulixee/real-user-agents
+npm i --save @stag-org/real-user-agents
 ```
 
 ## Contributing

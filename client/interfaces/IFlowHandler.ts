@@ -1,5 +1,5 @@
-import IDomState from '@ulixee/hero-interfaces/IDomState';
-import ISourceCodeLocation from '@ulixee/commons/interfaces/ISourceCodeLocation';
+import IDomState from '@stag-org/hero-interfaces/IDomState';
+import ISourceCodeLocation from '@stag-org/commons/interfaces/ISourceCodeLocation';
 import DomState from '../lib/DomState';
 
 export default interface IFlowHandler {

@@ -1,5 +1,5 @@
-import IResourceMeta from '@ulixee/unblocked-specification/agent/net/IResourceMeta';
-import IWebsocketMessage from '@ulixee/hero-interfaces/IWebsocketMessage';
+import IResourceMeta from '@stag-org/unblocked-specification/agent/net/IResourceMeta';
+import IWebsocketMessage from '@stag-org/hero-interfaces/IWebsocketMessage';
 
 export default interface IDetachedResourceDetails extends Required<IResourceMeta>, IResponseBody {
   response: Required<IResourceMeta['response']> & IResponseBody;

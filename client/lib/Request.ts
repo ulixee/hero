@@ -2,7 +2,7 @@ import FetchRequest from '@ulixee/awaited-dom/impl/official-klasses/Request';
 import AwaitedPath from '@ulixee/awaited-dom/base/AwaitedPath';
 import StateMachine from '@ulixee/awaited-dom/base/StateMachine';
 import { IRequestInfo, IRequestInit } from '@ulixee/awaited-dom/base/interfaces/official';
-import { INodePointer } from '@ulixee/js-path';
+import { INodePointer } from '@stag-org/js-path';
 import CoreFrameEnvironment from './CoreFrameEnvironment';
 import IAwaitedOptions from '../interfaces/IAwaitedOptions';
 

@@ -1,7 +1,7 @@
-import Log from '@ulixee/commons/lib/Logger';
-import Core, { Session } from '@ulixee/hero-core';
-import CorePlugins from '@ulixee/hero-core/lib/CorePlugins';
-import BrowserContext from '@ulixee/unblocked-agent/lib/BrowserContext';
+import Log from '@stag-org/commons/lib/Logger';
+import Core, { Session } from '@stag-org/hero-core';
+import CorePlugins from '@stag-org/hero-core/lib/CorePlugins';
+import BrowserContext from '@stag-org/unblocked-agent/lib/BrowserContext';
 
 const { log } = Log(module);
 

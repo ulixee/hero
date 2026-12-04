@@ -1,5 +1,5 @@
-import { IPluginClass } from '@ulixee/hero-interfaces/IPlugin';
-import { IPluginType } from '@ulixee/hero-interfaces/IPluginTypes';
+import { IPluginClass } from '@stag-org/hero-interfaces/IPlugin';
+import { IPluginType } from '@stag-org/hero-interfaces/IPluginTypes';
 import extractPlugins from './extractPlugins';
 import filterPlugins from './filterPlugins';
 

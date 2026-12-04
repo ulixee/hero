@@ -1,6 +1,6 @@
 import { Database as SqliteDatabase } from 'better-sqlite3';
-import SqliteTable from '@ulixee/commons/lib/SqliteTable';
-import IViewport from '@ulixee/unblocked-specification/agent/browser/IViewport';
+import SqliteTable from '@stag-org/commons/lib/SqliteTable';
+import IViewport from '@stag-org/unblocked-specification/agent/browser/IViewport';
 
 export default class TabsTable extends SqliteTable<ITabsRecord> {
   constructor(db: SqliteDatabase) {

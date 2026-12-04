@@ -1,7 +1,7 @@
-import { IJsPath } from '@ulixee/js-path';
-import ICoreListenerPayload from '@ulixee/hero-interfaces/ICoreListenerPayload';
-import ISessionMeta from '@ulixee/hero-interfaces/ISessionMeta';
-import Logger from '@ulixee/commons/lib/Logger';
+import { IJsPath } from '@stag-org/js-path';
+import ICoreListenerPayload from '@stag-org/hero-interfaces/ICoreListenerPayload';
+import ISessionMeta from '@stag-org/hero-interfaces/ISessionMeta';
+import Logger from '@stag-org/commons/lib/Logger';
 import Session from './Session';
 import { IRemoteEventListener } from '../interfaces/IRemoteEventListener';
 

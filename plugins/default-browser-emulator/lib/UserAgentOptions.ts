@@ -1,11 +1,11 @@
 import { UAParser } from 'ua-parser-js';
-import { pickRandom } from '@ulixee/commons/lib/utils';
+import { pickRandom } from '@stag-org/commons/lib/utils';
 import IUserAgentOption, {
   IVersion,
-} from '@ulixee/unblocked-specification/plugin/IUserAgentOption';
-import RealUserAgents from '@ulixee/real-user-agents';
-import UserAgent from '@ulixee/real-user-agents/lib/UserAgent';
-import findUaClientHintsPlatformVersion from '@ulixee/real-user-agents/lib/findUaClientHintsPlatformVersion';
+} from '@stag-org/unblocked-specification/plugin/IUserAgentOption';
+import RealUserAgents from '@stag-org/real-user-agents';
+import UserAgent from '@stag-org/real-user-agents/lib/UserAgent';
+import findUaClientHintsPlatformVersion from '@stag-org/real-user-agents/lib/findUaClientHintsPlatformVersion';
 import DataLoader from './DataLoader';
 import UserAgentSelector from './UserAgentSelector';
 import { createBrowserId, createOsId } from './BrowserData';

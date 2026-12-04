@@ -1,6 +1,6 @@
-import IHttpHeaders from '@ulixee/unblocked-specification/agent/net/IHttpHeaders';
-import IResourceRequest from '@ulixee/unblocked-specification/agent/net/IResourceRequest';
-import IResourceMeta from '@ulixee/unblocked-specification/agent/net/IResourceMeta';
+import IHttpHeaders from '@stag-org/unblocked-specification/agent/net/IHttpHeaders';
+import IResourceRequest from '@stag-org/unblocked-specification/agent/net/IResourceRequest';
+import IResourceMeta from '@stag-org/unblocked-specification/agent/net/IResourceMeta';
 import CoreTab from './CoreTab';
 
 export default class ResourceRequest {

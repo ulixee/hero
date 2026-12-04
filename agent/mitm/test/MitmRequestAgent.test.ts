@@ -4,7 +4,7 @@ import * as https from 'https';
 import * as net from 'net';
 import { Helpers, TestLogger } from '@ulixee/unblocked-agent-testing';
 import { getProxyAgent, runHttpsServer } from '@ulixee/unblocked-agent-testing/helpers';
-import CertificateGenerator from '@ulixee/unblocked-agent-mitm-socket/lib/CertificateGenerator';
+import CertificateGenerator from '@stag-org/unblocked-agent-mitm-socket/lib/CertificateGenerator';
 import WebSocket = require('ws');
 import { HttpProxyAgent } from 'http-proxy-agent';
 import MitmServer from '../lib/MitmProxy';

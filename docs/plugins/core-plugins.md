@@ -6,10 +6,10 @@
 
 Adding a new plugin is as simple as creating a javascript class with the correct properties and methods, then registering it with `hero.use()`.
 
-We recommend using the CorePlugin base class provided by `@ulixee/hero-plugin-utils`, which handles setting most of the required properties and methods, everything except the static `id` property. Here's a simple plugin that adds a single hello() method to hero, which outputs to the browser's console.
+We recommend using the CorePlugin base class provided by `@stag-org/hero-plugin-utils`, which handles setting most of the required properties and methods, everything except the static `id` property. Here's a simple plugin that adds a single hello() method to hero, which outputs to the browser's console.
 
 ```javascript
-import { ClientPlugin, CorePlugin } from '@ulixee/hero-plugin-utils';
+import { ClientPlugin, CorePlugin } from '@stag-org/hero-plugin-utils';
 
 export class ClientHelloPlugin extends ClientPlugin {
   static readonly id = 'hello-plugin';
@@ -33,17 +33,17 @@ As shown above, you can export multiple plugins from the same file. Also a clien
 To register this plugin in Hero, just pass it to `hero.use()`. In the following example we pass through a path to the plugin file instead of the plugin class itself -- we're doing this because by default Core runs in a separate process from Client.
 
 ```javascript
-import hero from '@ulixee/hero';
+import hero from '@stag-org/hero';
 
 hero.use(require.resolve('./HelloPlugin'));
 
 await hero.hello('World');
 ```
 
-NOTE: you can also register a plugin "directly" in Hero-Core. You do need to understand the [Client vs Core](../advanced-concepts/client-vs-core.md) separation. Wherever your `Core` process is going to be initialized, you can add code to tap into `@ulixee/hero-core`.
+NOTE: you can also register a plugin "directly" in Hero-Core. You do need to understand the [Client vs Core](../advanced-concepts/client-vs-core.md) separation. Wherever your `Core` process is going to be initialized, you can add code to tap into `@stag-org/hero-core`.
 
 ```javascript
-import HeroCore from '@ulixee/hero-core';
+import HeroCore from '@stag-org/hero-core';
 import CorePlugin from './HelloPlugin'
 
 // run before main code (or during initialization)

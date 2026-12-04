@@ -6,18 +6,18 @@ import {
   IMousePositionXY,
   InteractionCommand,
   isMousePositionXY,
-} from '@ulixee/unblocked-specification/agent/interact/IInteractions';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+} from '@stag-org/unblocked-specification/agent/interact/IInteractions';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 import IInteractionsHelper, {
   IRectLookup,
-} from '@ulixee/unblocked-specification/agent/interact/IInteractionsHelper';
-import IPoint from '@ulixee/unblocked-specification/agent/browser/IPoint';
-import IMouseResult from '@ulixee/unblocked-specification/agent/interact/IMouseResult';
-import logger from '@ulixee/commons/lib/Logger';
+} from '@stag-org/unblocked-specification/agent/interact/IInteractionsHelper';
+import IPoint from '@stag-org/unblocked-specification/agent/browser/IPoint';
+import IMouseResult from '@stag-org/unblocked-specification/agent/interact/IMouseResult';
+import logger from '@stag-org/commons/lib/Logger';
 import IUnblockedPlugin, {
   UnblockedPluginClassDecorator,
-} from '@ulixee/unblocked-specification/plugin/IUnblockedPlugin';
-import IEmulationProfile from '@ulixee/unblocked-specification/plugin/IEmulationProfile';
+} from '@stag-org/unblocked-specification/plugin/IUnblockedPlugin';
+import IEmulationProfile from '@stag-org/unblocked-specification/plugin/IEmulationProfile';
 import generateVector from './generateVector';
 import { name } from './package.json';
 

@@ -1,26 +1,26 @@
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import IViewport from '@ulixee/unblocked-specification/agent/browser/IViewport';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import InjectedScripts, { CorePageInjectedScript } from '@ulixee/hero-core/lib/InjectedScripts';
-import { IMouseEventRecord } from '@ulixee/hero-core/models/MouseEventsTable';
-import { IScrollRecord } from '@ulixee/hero-core/models/ScrollEventsTable';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import IViewport from '@stag-org/unblocked-specification/agent/browser/IViewport';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import InjectedScripts, { CorePageInjectedScript } from '@stag-org/hero-core/lib/InjectedScripts';
+import { IMouseEventRecord } from '@stag-org/hero-core/models/MouseEventsTable';
+import { IScrollRecord } from '@stag-org/hero-core/models/ScrollEventsTable';
 import DomChangesTable, {
   IDocument,
   IDomChangeRecord,
   IDomRecording,
   IPaintEvent,
-} from '@ulixee/hero-core/models/DomChangesTable';
-import Log from '@ulixee/commons/lib/Logger';
+} from '@stag-org/hero-core/models/DomChangesTable';
+import Log from '@stag-org/commons/lib/Logger';
 import * as fs from 'fs';
-import { IFrontendDomChangeEvent } from '@ulixee/hero-interfaces/IDomChangeEvent';
-import { Tab } from '@ulixee/hero-core';
-import { IFrame } from '@ulixee/unblocked-specification/agent/browser/IFrame';
-import Queue from '@ulixee/commons/lib/Queue';
-import { ITabEventParams } from '@ulixee/hero-core/lib/Tab';
-import Page from '@ulixee/unblocked-agent/lib/Page';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import BrowserContext from '@ulixee/unblocked-agent/lib/BrowserContext';
+import { IFrontendDomChangeEvent } from '@stag-org/hero-interfaces/IDomChangeEvent';
+import { Tab } from '@stag-org/hero-core';
+import { IFrame } from '@stag-org/unblocked-specification/agent/browser/IFrame';
+import Queue from '@stag-org/commons/lib/Queue';
+import { ITabEventParams } from '@stag-org/hero-core/lib/Tab';
+import Page from '@stag-org/unblocked-agent/lib/Page';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import BrowserContext from '@stag-org/unblocked-agent/lib/BrowserContext';
 import MirrorNetwork from './MirrorNetwork';
 
 const { log } = Log(module);

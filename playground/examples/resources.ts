@@ -1,4 +1,4 @@
-import Hero, { LocationStatus } from '@ulixee/hero-playground';
+import Hero, { LocationStatus } from '@stag-org/hero-playground';
 
 (async () => {
   const hero = new Hero({

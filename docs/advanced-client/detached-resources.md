@@ -9,7 +9,7 @@ Examples of this include JSON files, HTML Documents, PDFs, etc.
 Saving them for extraction can be desirable because you can reload them into a [HeroReplay](../basic-client/hero-replay.md) instance repeatedly without having to restart a Headless browser (which can be significantly slower). Once they're saved, you can rapidly iterate on your extraction logic (eg, to transform a JSON payload) until it produces the desired output.
 
 ```js
-import Hero from '@ulixee/hero-playground';
+import Hero from '@stag-org/hero-playground';
 
 async function run() {
   const hero = new Hero();

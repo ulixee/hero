@@ -1,14 +1,14 @@
 import { Helpers, TestLogger } from '@ulixee/unblocked-agent-testing';
-import RequestSession from '@ulixee/unblocked-agent-mitm/handlers/RequestSession';
+import RequestSession from '@stag-org/unblocked-agent-mitm/handlers/RequestSession';
 import { AddressInfo } from 'node:net';
 import { createProxy } from 'proxy';
 import * as Proxy from 'proxy';
-import MitmServer from '@ulixee/unblocked-agent-mitm/lib/MitmProxy';
+import MitmServer from '@stag-org/unblocked-agent-mitm/lib/MitmProxy';
 import { ITestKoaServer } from '@ulixee/unblocked-agent-testing/helpers';
-import Pool from '@ulixee/unblocked-agent/lib/Pool';
+import Pool from '@stag-org/unblocked-agent/lib/Pool';
 import * as http from 'http';
-import { createPromise } from '@ulixee/commons/lib/utils';
-import IHttpSocketAgent from '@ulixee/unblocked-specification/agent/net/IHttpSocketAgent';
+import { createPromise } from '@stag-org/commons/lib/utils';
+import IHttpSocketAgent from '@stag-org/unblocked-specification/agent/net/IHttpSocketAgent';
 import lookupPublicIp, { IpLookupServices } from '../lib/helpers/lookupPublicIp';
 import BrowserEmulator from '../index';
 

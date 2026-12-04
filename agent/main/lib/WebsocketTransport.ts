@@ -1,7 +1,7 @@
-import Log from '@ulixee/commons/lib/Logger';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
+import Log from '@stag-org/commons/lib/Logger';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
 import * as WebSocket from 'ws';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
 import IConnectionTransport from '../interfaces/IConnectionTransport';
 
 const { log } = Log(module);

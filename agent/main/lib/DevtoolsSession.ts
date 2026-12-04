@@ -17,17 +17,17 @@
 
 import { ProtocolMapping } from 'devtools-protocol/types/protocol-mapping';
 import { Protocol } from 'devtools-protocol';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import IResolvablePromise from '@ulixee/commons/interfaces/IResolvablePromise';
-import { createPromise } from '@ulixee/commons/lib/utils';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import IResolvablePromise from '@stag-org/commons/interfaces/IResolvablePromise';
+import { createPromise } from '@stag-org/commons/lib/utils';
 import IDevtoolsSession, {
   DevtoolsEvents,
   IDevtoolsEventMessage,
   IDevtoolsResponseMessage,
-} from '@ulixee/unblocked-specification/agent/browser/IDevtoolsSession';
-import Log from '@ulixee/commons/lib/Logger';
-import TimeoutError from '@ulixee/commons/interfaces/TimeoutError';
+} from '@stag-org/unblocked-specification/agent/browser/IDevtoolsSession';
+import Log from '@stag-org/commons/lib/Logger';
+import TimeoutError from '@stag-org/commons/interfaces/TimeoutError';
 import ProtocolError from '../errors/ProtocolError';
 import { Connection } from './Connection';
 import RemoteObject = Protocol.Runtime.RemoteObject;

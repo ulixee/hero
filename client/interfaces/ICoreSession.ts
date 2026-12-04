@@ -1,7 +1,7 @@
-import IDataSnippet from '@ulixee/hero-interfaces/IDataSnippet';
-import IDetachedElement from '@ulixee/hero-interfaces/IDetachedElement';
-import IDetachedResource from '@ulixee/hero-interfaces/IDetachedResource';
-import ITypedEventEmitter from '@ulixee/commons/interfaces/ITypedEventEmitter';
+import IDataSnippet from '@stag-org/hero-interfaces/IDataSnippet';
+import IDetachedElement from '@stag-org/hero-interfaces/IDetachedElement';
+import IDetachedResource from '@stag-org/hero-interfaces/IDetachedResource';
+import ITypedEventEmitter from '@stag-org/commons/interfaces/ITypedEventEmitter';
 
 // This interface exists for DatastoreInternal to import
 

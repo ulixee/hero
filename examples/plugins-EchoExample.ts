@@ -1,5 +1,5 @@
-import Core from '@ulixee/hero-core';
-import Hero from '@ulixee/hero';
+import Core from '@stag-org/hero-core';
+import Hero from '@stag-org/hero';
 import * as Path from 'path';
 
 // NOTE: You need to start a Ulixee Cloud **in this same process** to run this example

@@ -8,7 +8,7 @@
     "@double-agent/collect-controller": "2.0.0-alpha.34",
     "@double-agent/config": "2.0.0-alpha.34",
     "@double-agent/tls-server": "2.0.0-alpha.34",
-    "@ulixee/commons": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
     "axios": "^1.7.7",
     "cookie": "^0.4.0",
     "diff": "^4.0.2",

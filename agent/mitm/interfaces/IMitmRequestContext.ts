@@ -1,7 +1,7 @@
 import * as http from 'http';
 import * as http2 from 'http2';
-import IHttpResourceLoadDetails from '@ulixee/unblocked-specification/agent/net/IHttpResourceLoadDetails';
-import MitmSocket from '@ulixee/unblocked-agent-mitm-socket';
+import IHttpResourceLoadDetails from '@stag-org/unblocked-specification/agent/net/IHttpResourceLoadDetails';
+import MitmSocket from '@stag-org/unblocked-agent-mitm-socket';
 import RequestSession from '../handlers/RequestSession';
 import CacheHandler from '../handlers/CacheHandler';
 import ResourceState from './ResourceState';

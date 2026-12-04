@@ -24,7 +24,7 @@ You should clean up any unwanted or unneeded session databases manually. You can
 You can subscribe to closed Session databases for automated cleanup (this will run wherever your Core is running).
 
 ```js
-import { Session } from '@ulixee/hero-core';
+import { Session } from '@stag-org/hero-core';
 import * as Fs from 'fs'
 
 Session.events.on('closed', ({ id, databasePath }) => {

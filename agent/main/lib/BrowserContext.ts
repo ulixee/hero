@@ -1,22 +1,22 @@
-import { assert } from '@ulixee/commons/lib/utils';
+import { assert } from '@stag-org/commons/lib/utils';
 import IBrowserContext, {
   IBrowserContextEvents,
-} from '@ulixee/unblocked-specification/agent/browser/IBrowserContext';
-import { ICookie } from '@ulixee/unblocked-specification/agent/net/ICookie';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
+} from '@stag-org/unblocked-specification/agent/browser/IBrowserContext';
+import { ICookie } from '@stag-org/unblocked-specification/agent/net/ICookie';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
 import { URL } from 'url';
 import Protocol from 'devtools-protocol';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
 import ProtocolMapping from 'devtools-protocol/types/protocol-mapping';
 import {
   IBrowserContextHooks,
   IInteractHooks,
-} from '@ulixee/unblocked-specification/agent/hooks/IHooks';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import IDomStorage from '@ulixee/unblocked-specification/agent/browser/IDomStorage';
-import Log from '@ulixee/commons/lib/Logger';
+} from '@stag-org/unblocked-specification/agent/hooks/IHooks';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import IDomStorage from '@stag-org/unblocked-specification/agent/browser/IDomStorage';
+import Log from '@stag-org/commons/lib/Logger';
 import IProxyConnectionOptions from '../interfaces/IProxyConnectionOptions';
 import ICommandMarker from '../interfaces/ICommandMarker';
 import Page, { IPageCreateOptions } from './Page';

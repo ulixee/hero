@@ -18,6 +18,7 @@
     "**/build",
     "build",
     "build-dist",
+    "v26",
     "examples/*.js",
     "browser-emulator-builder/data",
     "double-agent/probe-data",

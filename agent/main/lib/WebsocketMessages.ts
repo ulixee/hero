@@ -1,5 +1,5 @@
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
 
 export interface IWebsocketMessage {
   resourceId: number;

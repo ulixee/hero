@@ -1,6 +1,6 @@
-import { stringifiedTypeSerializerClass } from '@ulixee/commons/lib/TypeSerializer';
-import IDevtoolsSession from '@ulixee/unblocked-specification/agent/browser/IDevtoolsSession';
-import { IPage } from '@ulixee/unblocked-specification/agent/browser/IPage';
+import { stringifiedTypeSerializerClass } from '@stag-org/commons/lib/TypeSerializer';
+import IDevtoolsSession from '@stag-org/unblocked-specification/agent/browser/IDevtoolsSession';
+import { IPage } from '@stag-org/unblocked-specification/agent/browser/IPage';
 import * as fs from 'fs';
 
 const pageScripts = {

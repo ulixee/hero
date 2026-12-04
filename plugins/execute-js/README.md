@@ -1,7 +1,7 @@
 ```
-import HeroCore from '@ulixee/hero-core';
-import Hero from '@ulixee/hero';
-import ExecuteJsPlugin from '@ulixee/execute-js-plugin';
+import HeroCore from '@stag-org/hero-core';
+import Hero from '@stag-org/hero';
+import ExecuteJsPlugin from '@stag-org/execute-js-plugin';
 
 HeroCore.use(ExecuteJsPlugin);
 

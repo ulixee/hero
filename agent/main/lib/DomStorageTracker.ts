@@ -1,13 +1,13 @@
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
 import IDomStorage, {
   IDomStorageForOrigin,
-} from '@ulixee/unblocked-specification/agent/browser/IDomStorage';
-import { IFrame } from '@ulixee/unblocked-specification/agent/browser/IFrame';
-import { IIndexedDB } from '@ulixee/unblocked-specification/agent/browser/IIndexedDB';
+} from '@stag-org/unblocked-specification/agent/browser/IDomStorage';
+import { IFrame } from '@stag-org/unblocked-specification/agent/browser/IFrame';
+import { IIndexedDB } from '@stag-org/unblocked-specification/agent/browser/IIndexedDB';
 import Protocol from 'devtools-protocol';
 import DevtoolsSession from './DevtoolsSession';
 import NetworkManager from './NetworkManager';

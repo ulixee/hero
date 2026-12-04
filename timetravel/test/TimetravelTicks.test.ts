@@ -1,4 +1,4 @@
-import Core, { Session } from '@ulixee/hero-core';
+import Core, { Session } from '@stag-org/hero-core';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
 import { Helpers } from '@ulixee/hero-testing/index';
 import TimetravelTicks from '../player/TimetravelTicks';

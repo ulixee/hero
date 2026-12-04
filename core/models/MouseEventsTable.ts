@@ -1,6 +1,6 @@
 import { Database as SqliteDatabase } from 'better-sqlite3';
-import SqliteTable from '@ulixee/commons/lib/SqliteTable';
-import { IMouseEvent } from '@ulixee/hero-interfaces/IMouseEvent';
+import SqliteTable from '@stag-org/commons/lib/SqliteTable';
+import { IMouseEvent } from '@stag-org/hero-interfaces/IMouseEvent';
 
 export default class MouseEventsTable extends SqliteTable<IMouseEventRecord> {
   constructor(db: SqliteDatabase) {

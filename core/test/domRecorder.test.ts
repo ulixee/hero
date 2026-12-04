@@ -1,8 +1,8 @@
 import { Helpers } from '@ulixee/hero-testing';
-import { LocationStatus } from '@ulixee/unblocked-specification/agent/browser/Location';
-import { InteractionCommand } from '@ulixee/unblocked-specification/agent/interact/IInteractions';
+import { LocationStatus } from '@stag-org/unblocked-specification/agent/browser/Location';
+import { InteractionCommand } from '@stag-org/unblocked-specification/agent/interact/IInteractions';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
-import { DomActionType } from '@ulixee/hero-interfaces/IDomChangeEvent';
+import { DomActionType } from '@stag-org/hero-interfaces/IDomChangeEvent';
 import ConnectionToHeroClient from '../connections/ConnectionToHeroClient';
 import { MouseEventType } from '../models/MouseEventsTable';
 import Core, { Session } from '../index';

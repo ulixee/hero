@@ -3,7 +3,7 @@
 This is the primary class to interact with Unblocked Agent. The following is a simple example:
 
 ```js
-const { Agent } = require('@ulixee/unblocked-agent');
+const { Agent } = require('@stag-org/unblocked-agent');
 
 (async () => {
   const agent = new Agent();

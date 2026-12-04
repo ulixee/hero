@@ -1,5 +1,5 @@
-import '@ulixee/commons/lib/SourceMapSupport';
-import { loadEnv, parseEnvBool } from '@ulixee/commons/lib/envUtils';
+import '@stag-org/commons/lib/SourceMapSupport';
+import { loadEnv, parseEnvBool } from '@stag-org/commons/lib/envUtils';
 import * as Path from 'path';
 
 loadEnv(Path.resolve(__dirname, '..'));

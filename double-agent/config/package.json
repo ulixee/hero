@@ -6,7 +6,7 @@
   "dependencies": {
     "@double-agent/analyze": "2.0.0-alpha.34",
     "@double-agent/collect": "2.0.0-alpha.34",
-    "@ulixee/commons": "2.0.0-alpha.34",
-    "@ulixee/real-user-agents": "2.0.0-alpha.34"
+    "@stag-org/commons": "2.0.0-alpha.34",
+    "@stag-org/real-user-agents": "2.0.0-alpha.34"
   }
 }

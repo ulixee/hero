@@ -1,12 +1,15 @@
 {
-  "name": "@ulixee/unblocked-specification",
+  "name": "@stag-org/unblocked-specification",
   "version": "2.0.0-alpha.34",
   "description": "Interfaces to interact with Unblocked Agent Plugins",
   "dependencies": {
-    "@ulixee/js-path": "2.0.0-alpha.34",
+    "@stag-org/js-path": "2.0.0-alpha.34",
     "devtools-protocol": "^0.0.1137505"
   },
   "devDependencies": {
-    "@ulixee/commons": "2.0.0-alpha.34"
+    "@stag-org/commons": "2.0.0-alpha.34"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

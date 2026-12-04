@@ -1,6 +1,6 @@
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Log from '@ulixee/commons/lib/Logger';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Log from '@stag-org/commons/lib/Logger';
 import IApiHandlers from '../interfaces/IApiHandlers';
 import IConnectionToClient, { IConnectionToClientEvents } from '../interfaces/IConnectionToClient';
 import ICoreEventPayload from '../interfaces/ICoreEventPayload';

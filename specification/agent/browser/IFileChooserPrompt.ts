@@ -1,4 +1,4 @@
-import { IJsPath } from '@ulixee/js-path';
+import { IJsPath } from '@stag-org/js-path';
 
 export default interface IFileChooserPrompt {
   frameId: number;

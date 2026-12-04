@@ -1,5 +1,5 @@
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import ShutdownHandler from '@ulixee/commons/lib/ShutdownHandler';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import ShutdownHandler from '@stag-org/commons/lib/ShutdownHandler';
 import * as readline from 'readline';
 import { ReadLine } from 'readline';
 

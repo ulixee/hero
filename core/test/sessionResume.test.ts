@@ -1,9 +1,9 @@
 import { Helpers } from '@ulixee/hero-testing';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
-import ISessionCreateOptions from '@ulixee/hero-interfaces/ISessionCreateOptions';
-import IUserProfile from '@ulixee/hero-interfaces/IUserProfile';
-import Interactor from '@ulixee/unblocked-agent/lib/Interactor';
-import DefaultBrowserEmulator from '@ulixee/default-browser-emulator';
+import ISessionCreateOptions from '@stag-org/hero-interfaces/ISessionCreateOptions';
+import IUserProfile from '@stag-org/hero-interfaces/IUserProfile';
+import Interactor from '@stag-org/unblocked-agent/lib/Interactor';
+import DefaultBrowserEmulator from '@stag-org/default-browser-emulator';
 import Core, { Tab } from '../index';
 import ConnectionToHeroClient from '../connections/ConnectionToHeroClient';
 import Session from '../lib/Session';

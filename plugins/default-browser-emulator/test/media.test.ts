@@ -1,6 +1,6 @@
 import { Helpers, TestLogger, testIfNotOnGithubWindows } from '@ulixee/unblocked-agent-testing';
 import { ITestKoaServer } from '@ulixee/unblocked-agent-testing/helpers';
-import { Pool } from '@ulixee/unblocked-agent';
+import { Pool } from '@stag-org/unblocked-agent';
 import BrowserEmulator from '../index';
 
 let koaServer: ITestKoaServer;

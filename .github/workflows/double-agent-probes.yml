@@ -9,12 +9,15 @@ jobs:
   profiler:
     name: 'Update Probes Data'
     runs-on: ubuntu-latest
+    env:
+      # puppeteer 23 (used only by DoubleAgent's puppeteer runner) cannot unpack its Chrome download on Node 26; this job doesn't use it
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
     steps:
       - name: Install pcap
         run: sudo apt-get install -y libpcap-dev
 
       - name: Clone Profile Data
-        run: git clone https://github.com/ulixee/browser-profile-data.git
+        run: git clone https://github.com/Stag-Org/browser-profile-data.git
         working-directory: ..
 
       - uses: actions/checkout@v4
@@ -25,7 +28,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 26
           cache: 'yarn'
 
       - name: Yarn build

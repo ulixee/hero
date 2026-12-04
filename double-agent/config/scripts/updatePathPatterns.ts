@@ -1,4 +1,4 @@
-import '@ulixee/commons/lib/SourceMapSupport';
+import '@stag-org/commons/lib/SourceMapSupport';
 import * as Fs from 'fs';
 import * as Path from 'path';
 import Config from '../index';

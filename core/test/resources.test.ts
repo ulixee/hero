@@ -1,6 +1,6 @@
 import { Helpers } from '@ulixee/hero-testing';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import { defaultBrowserEngine } from '@ulixee/default-browser-emulator';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import { defaultBrowserEngine } from '@stag-org/default-browser-emulator';
 import ConnectionToHeroClient from '../connections/ConnectionToHeroClient';
 import Core, { Session } from '../index';
 import { stringToRegex } from '../lib/Tab';

@@ -1,14 +1,17 @@
 {
-  "name": "@ulixee/net",
+  "name": "@stag-org/net",
   "version": "2.0.0-alpha.34",
   "private": true,
   "description": "Common networking for the Ulixee projects",
   "license": "MIT",
   "dependencies": {
-    "@ulixee/commons": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
     "ws": "^8.18.0"
   },
   "devDependencies": {
     "@types/ws": "^7.4.7"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

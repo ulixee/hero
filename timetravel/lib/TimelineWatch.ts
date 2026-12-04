@@ -1,15 +1,15 @@
-import { LoadStatus } from '@ulixee/unblocked-specification/agent/browser/Location';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { ContentPaint } from '@ulixee/unblocked-specification/agent/browser/INavigation';
-import { Session, Tab } from '@ulixee/hero-core';
-import { bindFunctions } from '@ulixee/commons/lib/utils';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import IResolvablePromise from '@ulixee/commons/interfaces/IResolvablePromise';
-import ICommandMeta from '@ulixee/hero-interfaces/ICommandMeta';
-import Log from '@ulixee/commons/lib/Logger';
-import { IFrameNavigationEvents } from '@ulixee/unblocked-specification/agent/browser/IFrameNavigations';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+import { LoadStatus } from '@stag-org/unblocked-specification/agent/browser/Location';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { ContentPaint } from '@stag-org/unblocked-specification/agent/browser/INavigation';
+import { Session, Tab } from '@stag-org/hero-core';
+import { bindFunctions } from '@stag-org/commons/lib/utils';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import IResolvablePromise from '@stag-org/commons/interfaces/IResolvablePromise';
+import ICommandMeta from '@stag-org/hero-interfaces/ICommandMeta';
+import Log from '@stag-org/commons/lib/Logger';
+import { IFrameNavigationEvents } from '@stag-org/unblocked-specification/agent/browser/IFrameNavigations';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 
 const { log } = Log(module);
 

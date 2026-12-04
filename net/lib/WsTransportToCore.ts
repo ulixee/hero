@@ -1,10 +1,10 @@
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import IResolvablePromise from '@ulixee/commons/interfaces/IResolvablePromise';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import TypeSerializer from '@ulixee/commons/lib/TypeSerializer';
-import { toUrl } from '@ulixee/commons/lib/utils';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import IResolvablePromise from '@stag-org/commons/interfaces/IResolvablePromise';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import TypeSerializer from '@stag-org/commons/lib/TypeSerializer';
+import { toUrl } from '@stag-org/commons/lib/utils';
 import WebSocket = require('ws');
 import DisconnectedError from '../errors/DisconnectedError';
 import ITransport, { ITransportEvents } from '../interfaces/ITransport';

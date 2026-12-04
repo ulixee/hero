@@ -1,4 +1,4 @@
-import IPoint from '@ulixee/unblocked-specification/agent/browser/IPoint';
+import IPoint from '@stag-org/unblocked-specification/agent/browser/IPoint';
 import Bezier from './Bezier';
 
 export default function generateVector(

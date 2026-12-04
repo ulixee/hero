@@ -1,7 +1,7 @@
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { Protocol } from '@ulixee/unblocked-specification/agent/browser/IDevtoolsSession';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { Protocol } from '@stag-org/unblocked-specification/agent/browser/IDevtoolsSession';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 import DevtoolsSession from './DevtoolsSession';
 import Frame from './Frame';
 import BrowserContext from './BrowserContext';

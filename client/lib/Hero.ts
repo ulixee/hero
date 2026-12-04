@@ -1,25 +1,25 @@
-import { BlockedResourceType } from '@ulixee/hero-interfaces/ITabOptions';
-import { bindFunctions } from '@ulixee/commons/lib/utils';
-import ISessionCreateOptions from '@ulixee/hero-interfaces/ISessionCreateOptions';
+import { BlockedResourceType } from '@stag-org/hero-interfaces/ITabOptions';
+import { bindFunctions } from '@stag-org/commons/lib/utils';
+import ISessionCreateOptions from '@stag-org/hero-interfaces/ISessionCreateOptions';
 import SuperDocument from '@ulixee/awaited-dom/impl/super-klasses/SuperDocument';
-import IDomStorage from '@ulixee/unblocked-specification/agent/browser/IDomStorage';
-import IUserProfile from '@ulixee/hero-interfaces/IUserProfile';
+import IDomStorage from '@stag-org/unblocked-specification/agent/browser/IDomStorage';
+import IUserProfile from '@stag-org/hero-interfaces/IUserProfile';
 import { IRequestInit } from '@ulixee/awaited-dom/base/interfaces/official';
-import addGlobalInstance from '@ulixee/commons/lib/addGlobalInstance';
+import addGlobalInstance from '@stag-org/commons/lib/addGlobalInstance';
 import Response from '@ulixee/awaited-dom/impl/official-klasses/Response';
 import {
   ISuperElement,
   ISuperNode,
   ISuperNodeList,
 } from '@ulixee/awaited-dom/base/interfaces/super';
-import IWaitForResourceOptions from '@ulixee/hero-interfaces/IWaitForResourceOptions';
-import IWaitForElementOptions from '@ulixee/hero-interfaces/IWaitForElementOptions';
+import IWaitForResourceOptions from '@stag-org/hero-interfaces/IWaitForResourceOptions';
+import IWaitForElementOptions from '@stag-org/hero-interfaces/IWaitForElementOptions';
 import {
   ILoadStatus,
   ILocationTrigger,
-} from '@ulixee/unblocked-specification/agent/browser/Location';
+} from '@stag-org/unblocked-specification/agent/browser/Location';
 import Request from '@ulixee/awaited-dom/impl/official-klasses/Request';
-import IWaitForOptions from '@ulixee/hero-interfaces/IWaitForOptions';
+import IWaitForOptions from '@stag-org/hero-interfaces/IWaitForOptions';
 import {
   IElementIsolate,
   IHTMLFrameElementIsolate,
@@ -28,26 +28,26 @@ import {
   INodeIsolate,
 } from '@ulixee/awaited-dom/base/interfaces/isolate';
 import CSSStyleDeclaration from '@ulixee/awaited-dom/impl/official-klasses/CSSStyleDeclaration';
-import IHeroMeta from '@ulixee/hero-interfaces/IHeroMeta';
-import IScreenshotOptions from '@ulixee/unblocked-specification/agent/browser/IScreenshotOptions';
-import { INodeVisibility } from '@ulixee/js-path';
-import IClientPlugin, { IClientPluginClass } from '@ulixee/hero-interfaces/IClientPlugin';
-import { PluginTypes } from '@ulixee/hero-interfaces/IPluginTypes';
-import requirePlugins from '@ulixee/hero-plugin-utils/lib/utils/requirePlugins';
-import filterPlugins from '@ulixee/hero-plugin-utils/lib/utils/filterPlugins';
-import extractPlugins from '@ulixee/hero-plugin-utils/lib/utils/extractPlugins';
-import IFlowCommandOptions from '@ulixee/hero-interfaces/IFlowCommandOptions';
-import DisconnectedError from '@ulixee/net/errors/DisconnectedError';
-import { IPluginClass } from '@ulixee/hero-interfaces/IPlugin';
+import IHeroMeta from '@stag-org/hero-interfaces/IHeroMeta';
+import IScreenshotOptions from '@stag-org/unblocked-specification/agent/browser/IScreenshotOptions';
+import { INodeVisibility } from '@stag-org/js-path';
+import IClientPlugin, { IClientPluginClass } from '@stag-org/hero-interfaces/IClientPlugin';
+import { PluginTypes } from '@stag-org/hero-interfaces/IPluginTypes';
+import requirePlugins from '@stag-org/hero-plugin-utils/lib/utils/requirePlugins';
+import filterPlugins from '@stag-org/hero-plugin-utils/lib/utils/filterPlugins';
+import extractPlugins from '@stag-org/hero-plugin-utils/lib/utils/extractPlugins';
+import IFlowCommandOptions from '@stag-org/hero-interfaces/IFlowCommandOptions';
+import DisconnectedError from '@stag-org/net/errors/DisconnectedError';
+import { IPluginClass } from '@stag-org/hero-interfaces/IPlugin';
 import {
   IElementInteractVerification,
   IMousePositionXY,
   isMousePositionXY,
-} from '@ulixee/unblocked-specification/agent/interact/IInteractions';
-import IDomState, { IDomStateAllFn } from '@ulixee/hero-interfaces/IDomState';
-import IResourceFilterProperties from '@ulixee/hero-interfaces/IResourceFilterProperties';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import ShutdownHandler from '@ulixee/commons/lib/ShutdownHandler';
+} from '@stag-org/unblocked-specification/agent/interact/IInteractions';
+import IDomState, { IDomStateAllFn } from '@stag-org/hero-interfaces/IDomState';
+import IResourceFilterProperties from '@stag-org/hero-interfaces/IResourceFilterProperties';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import ShutdownHandler from '@stag-org/commons/lib/ShutdownHandler';
 import { EventEmitter } from 'events';
 import DetachedElement from './DetachedElement';
 import DetachedResource from './DetachedResource';

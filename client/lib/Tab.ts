@@ -7,17 +7,17 @@ import {
 import { IRequestInit } from '@ulixee/awaited-dom/base/interfaces/official';
 import SuperDocument from '@ulixee/awaited-dom/impl/super-klasses/SuperDocument';
 import Storage from '@ulixee/awaited-dom/impl/official-klasses/Storage';
-import addGlobalInstance from '@ulixee/commons/lib/addGlobalInstance';
+import addGlobalInstance from '@stag-org/commons/lib/addGlobalInstance';
 import CSSStyleDeclaration from '@ulixee/awaited-dom/impl/official-klasses/CSSStyleDeclaration';
 import Request from '@ulixee/awaited-dom/impl/official-klasses/Request';
 import {
   ILoadStatus,
   ILocationTrigger,
-} from '@ulixee/unblocked-specification/agent/browser/Location';
-import IWaitForResourceOptions from '@ulixee/hero-interfaces/IWaitForResourceOptions';
-import IWaitForElementOptions from '@ulixee/hero-interfaces/IWaitForElementOptions';
+} from '@stag-org/unblocked-specification/agent/browser/Location';
+import IWaitForResourceOptions from '@stag-org/hero-interfaces/IWaitForResourceOptions';
+import IWaitForElementOptions from '@stag-org/hero-interfaces/IWaitForElementOptions';
 import Response from '@ulixee/awaited-dom/impl/official-klasses/Response';
-import IWaitForOptions from '@ulixee/hero-interfaces/IWaitForOptions';
+import IWaitForOptions from '@stag-org/hero-interfaces/IWaitForOptions';
 import {
   IElementIsolate,
   IHTMLFrameElementIsolate,
@@ -25,12 +25,12 @@ import {
   IHTMLObjectElementIsolate,
   INodeIsolate,
 } from '@ulixee/awaited-dom/base/interfaces/isolate';
-import IScreenshotOptions from '@ulixee/unblocked-specification/agent/browser/IScreenshotOptions';
+import IScreenshotOptions from '@stag-org/unblocked-specification/agent/browser/IScreenshotOptions';
 import AwaitedPath from '@ulixee/awaited-dom/base/AwaitedPath';
-import { INodeVisibility } from '@ulixee/js-path';
-import IResourceFilterProperties from '@ulixee/hero-interfaces/IResourceFilterProperties';
-import IDomState, { IDomStateAllFn } from '@ulixee/hero-interfaces/IDomState';
-import IFlowCommandOptions from '@ulixee/hero-interfaces/IFlowCommandOptions';
+import { INodeVisibility } from '@stag-org/js-path';
+import IResourceFilterProperties from '@stag-org/hero-interfaces/IResourceFilterProperties';
+import IDomState, { IDomStateAllFn } from '@stag-org/hero-interfaces/IDomState';
+import IFlowCommandOptions from '@stag-org/hero-interfaces/IFlowCommandOptions';
 import CoreTab from './CoreTab';
 import Resource, { createResource } from './Resource';
 import IWaitForResourceFilter from '../interfaces/IWaitForResourceFilter';

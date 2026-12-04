@@ -1,10 +1,10 @@
 import { Helpers } from '@ulixee/hero-testing';
-import { InteractionCommand } from '@ulixee/unblocked-specification/agent/interact/IInteractions';
+import { InteractionCommand } from '@stag-org/unblocked-specification/agent/interact/IInteractions';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
-import Core, { Session, Tab } from '@ulixee/hero-core';
-import ConnectionToHeroClient from '@ulixee/hero-core/connections/ConnectionToHeroClient';
-import InjectedScripts from '@ulixee/hero-core/lib/InjectedScripts';
-import DomChangesTable from '@ulixee/hero-core/models/DomChangesTable';
+import Core, { Session, Tab } from '@stag-org/hero-core';
+import ConnectionToHeroClient from '@stag-org/hero-core/connections/ConnectionToHeroClient';
+import InjectedScripts from '@stag-org/hero-core/lib/InjectedScripts';
+import DomChangesTable from '@stag-org/hero-core/models/DomChangesTable';
 import { inspect } from 'util';
 import MirrorContext from '../lib/MirrorContext';
 import MirrorPage from '../lib/MirrorPage';

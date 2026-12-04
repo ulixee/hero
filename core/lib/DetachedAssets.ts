@@ -1,6 +1,6 @@
-import IDataSnippet from '@ulixee/hero-interfaces/IDataSnippet';
-import IDetachedElement from '@ulixee/hero-interfaces/IDetachedElement';
-import IDetachedResource from '@ulixee/hero-interfaces/IDetachedResource';
+import IDataSnippet from '@stag-org/hero-interfaces/IDataSnippet';
+import IDetachedElement from '@stag-org/hero-interfaces/IDetachedElement';
+import IDetachedResource from '@stag-org/hero-interfaces/IDetachedResource';
 import SessionDb from '../dbs/SessionDb';
 
 export default class DetachedAssets {

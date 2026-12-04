@@ -1,8 +1,8 @@
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import TypeSerializer from '@ulixee/commons/lib/TypeSerializer';
-import { bindFunctions } from '@ulixee/commons/lib/utils';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import TypeSerializer from '@stag-org/commons/lib/TypeSerializer';
+import { bindFunctions } from '@stag-org/commons/lib/utils';
 import { IncomingMessage } from 'http';
 import WebSocket = require('ws');
 import ITransport, { ITransportEvents } from '../interfaces/ITransport';

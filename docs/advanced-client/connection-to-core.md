@@ -5,8 +5,8 @@
 When you install Hero, it comes ready to run locally with a Chrome engine and client all in your local codebase. However, as you begin to scale the number of concurrent scrapes, you will end up needing to manage a fleet of "engines" running on a number of computers.
 
 ```javascript
-const { Hero: BaseHero } = require('@ulixee/hero');
-const { Hero: PlaygroundHero } = require('@ulixee/hero-playground');
+const { Hero: BaseHero } = require('@stag-org/hero');
+const { Hero: PlaygroundHero } = require('@stag-org/hero-playground');
 
 (async () => {
   // starts a Hero Core and automatically connects

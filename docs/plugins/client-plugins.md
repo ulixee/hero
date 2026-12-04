@@ -6,10 +6,10 @@
 
 Adding a new plugin is as simple as creating a javascript class with the correct properties and methods, then registering it with `hero.use()`.
 
-We recommend using the ClientPlugin base class in @ulixee/hero-plugin-utils, which handles setting most of the required properties and methods, everything except the static `id` property. Here's a simple plugin that adds a single hello() method to hero: 
+We recommend using the ClientPlugin base class in @stag-org/hero-plugin-utils, which handles setting most of the required properties and methods, everything except the static `id` property. Here's a simple plugin that adds a single hello() method to hero: 
 
 ```javascript
-import { ClientPlugin } from '@ulixee/hero-plugin-utils';
+import { ClientPlugin } from '@stag-org/hero-plugin-utils';
 
 export default class ClientHelloPlugin extends ClientPlugin {
   static readonly id = 'client-hello-plugin';
@@ -24,7 +24,7 @@ export default class ClientHelloPlugin extends ClientPlugin {
 To register this ClientHelloPlugin in Hero, just pass it to `hero.use()`:
 
 ```javascript
-import hero from '@ulixee/hero';
+import hero from '@stag-org/hero';
 import ClientHelloPlugin from './ClientHelloPlugin';
 
 hero.use(ClientHelloPlugin);

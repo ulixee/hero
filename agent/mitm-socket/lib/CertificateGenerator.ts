@@ -1,7 +1,7 @@
-import Log from '@ulixee/commons/lib/Logger';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
+import Log from '@stag-org/commons/lib/Logger';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
 import BaseIpcHandler from './BaseIpcHandler';
 
 const { log } = Log(module);

@@ -1,13 +1,13 @@
-import IDomStateResult from '@ulixee/hero-interfaces/IDomStateResult';
-import IDomStateListenArgs from '@ulixee/hero-interfaces/IDomStateListenArgs';
-import { bindFunctions } from '@ulixee/commons/lib/utils';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import { IJsPath } from '@ulixee/js-path';
-import IDomStateAssertionBatch from '@ulixee/hero-interfaces/IDomStateAssertionBatch';
+import IDomStateResult from '@stag-org/hero-interfaces/IDomStateResult';
+import IDomStateListenArgs from '@stag-org/hero-interfaces/IDomStateListenArgs';
+import { bindFunctions } from '@stag-org/commons/lib/utils';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import { IJsPath } from '@stag-org/js-path';
+import IDomStateAssertionBatch from '@stag-org/hero-interfaces/IDomStateAssertionBatch';
 import { createHash } from 'crypto';
-import Log from '@ulixee/commons/lib/Logger';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+import Log from '@stag-org/commons/lib/Logger';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 import CommandRunner from './CommandRunner';
 import Tab from './Tab';
 

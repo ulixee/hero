@@ -1,31 +1,31 @@
-import IEmulationProfile from '@ulixee/unblocked-specification/plugin/IEmulationProfile';
-import IUnblockedPlugins from '@ulixee/unblocked-specification/plugin/IUnblockedPlugins';
+import IEmulationProfile from '@stag-org/unblocked-specification/plugin/IEmulationProfile';
+import IUnblockedPlugins from '@stag-org/unblocked-specification/plugin/IUnblockedPlugins';
 import IUnblockedPlugin, {
   IUnblockedPluginClass, PluginConfigs,
-} from '@ulixee/unblocked-specification/plugin/IUnblockedPlugin';
+} from '@stag-org/unblocked-specification/plugin/IUnblockedPlugin';
 import { URL } from 'url';
 import {
   IInteractionGroups,
   IInteractionStep,
-} from '@ulixee/unblocked-specification/agent/interact/IInteractions';
-import IInteractionsHelper from '@ulixee/unblocked-specification/agent/interact/IInteractionsHelper';
-import IHttpResourceLoadDetails from '@ulixee/unblocked-specification/agent/net/IHttpResourceLoadDetails';
-import IHttp2ConnectSettings from '@ulixee/unblocked-specification/agent/net/IHttp2ConnectSettings';
-import IBrowserContext from '@ulixee/unblocked-specification/agent/browser/IBrowserContext';
-import { IWorker } from '@ulixee/unblocked-specification/agent/browser/IWorker';
-import { IPage } from '@ulixee/unblocked-specification/agent/browser/IPage';
-import IBrowser from '@ulixee/unblocked-specification/agent/browser/IBrowser';
-import IBrowserUserConfig from '@ulixee/unblocked-specification/agent/browser/IBrowserUserConfig';
-import IHttpSocketAgent from '@ulixee/unblocked-specification/agent/net/IHttpSocketAgent';
-import ITlsSettings from '@ulixee/unblocked-specification/agent/net/ITlsSettings';
-import ITcpSettings from '@ulixee/unblocked-specification/agent/net/ITcpSettings';
-import IDnsSettings from '@ulixee/unblocked-specification/agent/net/IDnsSettings';
-import IPoint from '@ulixee/unblocked-specification/agent/browser/IPoint';
-import IDevtoolsSession from '@ulixee/unblocked-specification/agent/browser/IDevtoolsSession';
+} from '@stag-org/unblocked-specification/agent/interact/IInteractions';
+import IInteractionsHelper from '@stag-org/unblocked-specification/agent/interact/IInteractionsHelper';
+import IHttpResourceLoadDetails from '@stag-org/unblocked-specification/agent/net/IHttpResourceLoadDetails';
+import IHttp2ConnectSettings from '@stag-org/unblocked-specification/agent/net/IHttp2ConnectSettings';
+import IBrowserContext from '@stag-org/unblocked-specification/agent/browser/IBrowserContext';
+import { IWorker } from '@stag-org/unblocked-specification/agent/browser/IWorker';
+import { IPage } from '@stag-org/unblocked-specification/agent/browser/IPage';
+import IBrowser from '@stag-org/unblocked-specification/agent/browser/IBrowser';
+import IBrowserUserConfig from '@stag-org/unblocked-specification/agent/browser/IBrowserUserConfig';
+import IHttpSocketAgent from '@stag-org/unblocked-specification/agent/net/IHttpSocketAgent';
+import ITlsSettings from '@stag-org/unblocked-specification/agent/net/ITlsSettings';
+import ITcpSettings from '@stag-org/unblocked-specification/agent/net/ITcpSettings';
+import IDnsSettings from '@stag-org/unblocked-specification/agent/net/IDnsSettings';
+import IPoint from '@stag-org/unblocked-specification/agent/browser/IPoint';
+import IDevtoolsSession from '@stag-org/unblocked-specification/agent/browser/IDevtoolsSession';
 import ChromeApp from '@ulixee/chrome-app';
-import { IHooksProvider } from '@ulixee/unblocked-specification/agent/hooks/IHooks';
-import { IFrame } from '@ulixee/unblocked-specification/agent/browser/IFrame';
-import IResourceType from '@ulixee/unblocked-specification/agent/net/IResourceType';
+import { IHooksProvider } from '@stag-org/unblocked-specification/agent/hooks/IHooks';
+import { IFrame } from '@stag-org/unblocked-specification/agent/browser/IFrame';
+import IResourceType from '@stag-org/unblocked-specification/agent/net/IResourceType';
 import ChromeEngine from './ChromeEngine';
 import Interactor from './Interactor';
 import { IncomingMessage, ServerResponse } from 'http';

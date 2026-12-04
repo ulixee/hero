@@ -1,11 +1,11 @@
-import IUserProfile from '@ulixee/hero-interfaces/IUserProfile';
+import IUserProfile from '@stag-org/hero-interfaces/IUserProfile';
 import IDomStorage, {
   IDomStorageForOrigin,
-} from '@ulixee/unblocked-specification/agent/browser/IDomStorage';
-import Log from '@ulixee/commons/lib/Logger';
-import { assert } from '@ulixee/commons/lib/utils';
-import Page from '@ulixee/unblocked-agent/lib/Page';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
+} from '@stag-org/unblocked-specification/agent/browser/IDomStorage';
+import Log from '@stag-org/commons/lib/Logger';
+import { assert } from '@stag-org/commons/lib/utils';
+import Page from '@stag-org/unblocked-agent/lib/Page';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
 import Session from './Session';
 import InjectedScripts from './InjectedScripts';
 

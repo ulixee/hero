@@ -14,21 +14,24 @@ concurrency:
 jobs:
   test:
     name: Test ${{matrix.browser || 'chrome-latest' }} (node ${{ matrix.node-version }}; ${{ matrix.os }})
-    timeout-minutes: 30
+    # macOS runners get through the suite far more slowly (some end-to-end tests hang until their 2-minute
+    # timeouts) and never finished in 30 minutes
+    timeout-minutes: ${{ matrix.os == 'macos-latest' && 90 || 30 }}
 
     strategy:
       fail-fast: false
       matrix:
         os: [macos-latest, windows-latest, ubuntu-22.04]
-        node-version: [20, 22]
+        node-version: [26]
+        # '26.x' (not 26) keeps these as extra jobs: an include whose values all match an existing job would be merged into it
         include:
-          - node-version: 20.x
+          - node-version: 26.x
             os: ubuntu-22.04
             browser: chrome-135-0
-          - node-version: 20.x
+          - node-version: 26.x
             os: ubuntu-22.04
             browser: chrome-130-0
-          - node-version: 20.x
+          - node-version: 26.x
             os: ubuntu-22.04
             browser: chrome-120-0
 
@@ -64,6 +67,9 @@ jobs:
 
       - name: Build modules
         run: yarn build
+        env:
+          # puppeteer 23 (used only by DoubleAgent) cannot unpack its Chrome download on Node 26; no Jest test needs it
+          PUPPETEER_SKIP_DOWNLOAD: 'true'
 
       - name: Linux - Add Chrome Env
         if: ${{ matrix.browser }}
@@ -75,8 +81,15 @@ jobs:
         working-directory: ./build
         run: sudo $(npx install-browser-deps)
 
+      # Google Chrome registers itself with GoogleUpdater about 19 s after it starts. Hero's downloaded Chrome is a
+      # Google-signed build, so the runner's updater then replaces it in place with the current release (158 on the
+      # macos-26 image), which rejects Hero's 'en-US,en' locale. Chrome skips that registration for a root-owned app.
+      - name: macOS - Keep GoogleUpdater from replacing Hero's Chrome
+        if: ${{ matrix.os == 'macos-latest' }}
+        run: sudo chown -R root:wheel ~/Library/Caches/ulixee/chrome
+
       - name: Run Lint
-        if: ${{ matrix.os == 'ubuntu-22.04' && matrix.node-version == 18 }}
+        if: ${{ matrix.os == 'ubuntu-22.04' && matrix.node-version == 26 }}
         run: NODE_OPTIONS=--max-old-space-size=4096 yarn lint
 
       - name: Run tests

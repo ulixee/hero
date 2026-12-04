@@ -1,6 +1,6 @@
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import { registerSerializableErrorType } from '@ulixee/commons/lib/TypeSerializer';
-import addGlobalInstance from '@ulixee/commons/lib/addGlobalInstance';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import { registerSerializableErrorType } from '@stag-org/commons/lib/TypeSerializer';
+import addGlobalInstance from '@stag-org/commons/lib/addGlobalInstance';
 
 export default class DisconnectedError extends CanceledPromiseError {
   public code = 'DisconnectedError';

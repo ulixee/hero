@@ -1,9 +1,9 @@
-import ICommandMeta from '@ulixee/hero-interfaces/ICommandMeta';
-import { IJsPath } from '@ulixee/js-path';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import ICommandMarker from '@ulixee/unblocked-agent/interfaces/ICommandMarker';
-import ICoreCommandRequestPayload from '@ulixee/hero-interfaces/ICoreCommandRequestPayload';
+import ICommandMeta from '@stag-org/hero-interfaces/ICommandMeta';
+import { IJsPath } from '@stag-org/js-path';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import ICommandMarker from '@stag-org/unblocked-agent/interfaces/ICommandMarker';
+import ICoreCommandRequestPayload from '@stag-org/hero-interfaces/ICoreCommandRequestPayload';
 import { IRemoteEmitFn } from '../interfaces/IRemoteEventListener';
 import { IEventRecord } from '../models/AwaitedEventsTable';
 import SessionDb from '../dbs/SessionDb';

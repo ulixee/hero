@@ -1,5 +1,5 @@
 import { Helpers, TestLogger } from '@ulixee/unblocked-agent-testing';
-import { createPromise } from '@ulixee/commons/lib/utils';
+import { createPromise } from '@stag-org/commons/lib/utils';
 import * as http2 from 'http2';
 import * as stream from 'stream';
 import WebSocket = require('ws');

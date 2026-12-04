@@ -1,6 +1,6 @@
 import { defaultBrowserEngine } from '@ulixee/unblocked-agent-testing/browserUtils';
 import { TestLogger } from '@ulixee/unblocked-agent-testing/index';
-import { IPageEvents } from '@ulixee/unblocked-specification/agent/browser/IPage';
+import { IPageEvents } from '@stag-org/unblocked-specification/agent/browser/IPage';
 import { TestServer } from './server';
 import { Browser, BrowserContext, Page } from '../index';
 

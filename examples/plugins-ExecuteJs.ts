@@ -1,6 +1,6 @@
-import Core from '@ulixee/hero-core';
-import Hero from '@ulixee/hero'
-import ExecuteJsPlugin from '@ulixee/execute-js-plugin';
+import Core from '@stag-org/hero-core';
+import Hero from '@stag-org/hero'
+import ExecuteJsPlugin from '@stag-org/execute-js-plugin';
 
 Core.use(ExecuteJsPlugin);
 

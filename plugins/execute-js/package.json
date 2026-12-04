@@ -1,18 +1,21 @@
 {
-  "name": "@ulixee/execute-js-plugin",
+  "name": "@stag-org/execute-js-plugin",
   "version": "2.0.0-alpha.34",
   "description": "Plugin that allows executing javascript in the remote browser context",
   "main": "index.js",
   "dependencies": {
-    "@ulixee/hero-interfaces": "2.0.0-alpha.34",
-    "@ulixee/hero-plugin-utils": "2.0.0-alpha.34"
+    "@stag-org/hero-interfaces": "2.0.0-alpha.34",
+    "@stag-org/hero-plugin-utils": "2.0.0-alpha.34"
   },
   "devDependencies": {
-    "@ulixee/commons": "2.0.0-alpha.34",
-    "@ulixee/execute-js-plugin": "2.0.0-alpha.34",
-    "@ulixee/hero": "2.0.0-alpha.34",
-    "@ulixee/hero-core": "2.0.0-alpha.34",
+    "@stag-org/commons": "2.0.0-alpha.34",
+    "@stag-org/execute-js-plugin": "2.0.0-alpha.34",
+    "@stag-org/hero": "2.0.0-alpha.34",
+    "@stag-org/hero-core": "2.0.0-alpha.34",
     "@ulixee/hero-testing": "2.0.0-alpha.34",
-    "@ulixee/net": "2.0.0-alpha.34"
+    "@stag-org/net": "2.0.0-alpha.34"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

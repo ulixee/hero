@@ -1,6 +1,6 @@
 import { Hero, Helpers } from '@ulixee/hero-testing';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
-import { Session } from '@ulixee/hero-core';
+import { Session } from '@stag-org/hero-core';
 
 let koaServer: ITestKoaServer;
 beforeAll(async () => {

@@ -1,30 +1,30 @@
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import IRegisteredEventListener from '@ulixee/commons/interfaces/IRegisteredEventListener';
-import EventSubscriber from '@ulixee/commons/lib/EventSubscriber';
-import { TypedEventEmitter } from '@ulixee/commons/lib/eventUtils';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import Timer from '@ulixee/commons/lib/Timer';
-import IJsPath from '@ulixee/js-path/interfaces/IJsPath';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import IRegisteredEventListener from '@stag-org/commons/interfaces/IRegisteredEventListener';
+import EventSubscriber from '@stag-org/commons/lib/EventSubscriber';
+import { TypedEventEmitter } from '@stag-org/commons/lib/eventUtils';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import Timer from '@stag-org/commons/lib/Timer';
+import IJsPath from '@stag-org/js-path/interfaces/IJsPath';
 import {
   IFrame,
   IFrameEvents,
   ILifecycleEvents,
-} from '@ulixee/unblocked-specification/agent/browser/IFrame';
-import INavigation from '@ulixee/unblocked-specification/agent/browser/INavigation';
-import IPoint from '@ulixee/unblocked-specification/agent/browser/IPoint';
-import IWindowOffset from '@ulixee/unblocked-specification/agent/browser/IWindowOffset';
+} from '@stag-org/unblocked-specification/agent/browser/IFrame';
+import INavigation from '@stag-org/unblocked-specification/agent/browser/INavigation';
+import IPoint from '@stag-org/unblocked-specification/agent/browser/IPoint';
+import IWindowOffset from '@stag-org/unblocked-specification/agent/browser/IWindowOffset';
 import {
   ILoadStatus,
   ILocationTrigger,
   LoadStatus,
-} from '@ulixee/unblocked-specification/agent/browser/Location';
-import { NavigationReason } from '@ulixee/unblocked-specification/agent/browser/NavigationReason';
-import { IInteractHooks } from '@ulixee/unblocked-specification/agent/hooks/IHooks';
+} from '@stag-org/unblocked-specification/agent/browser/Location';
+import { NavigationReason } from '@stag-org/unblocked-specification/agent/browser/NavigationReason';
+import { IInteractHooks } from '@stag-org/unblocked-specification/agent/hooks/IHooks';
 import {
   IElementInteractVerification,
   IInteractionGroups,
-} from '@ulixee/unblocked-specification/agent/interact/IInteractions';
+} from '@stag-org/unblocked-specification/agent/interact/IInteractions';
 import Protocol from 'devtools-protocol';
 import { URL } from 'url';
 import ProtocolError from '../errors/ProtocolError';

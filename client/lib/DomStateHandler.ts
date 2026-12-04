@@ -1,14 +1,14 @@
-import { bindFunctions } from '@ulixee/commons/lib/utils';
-import Timer from '@ulixee/commons/lib/Timer';
-import Resolvable from '@ulixee/commons/lib/Resolvable';
-import { IJsPath } from '@ulixee/js-path';
-import ISessionMeta from '@ulixee/hero-interfaces/ISessionMeta';
-import IDomStateResult from '@ulixee/hero-interfaces/IDomStateResult';
-import { CanceledPromiseError } from '@ulixee/commons/interfaces/IPendingWaitEvent';
-import ISourceCodeLocation from '@ulixee/commons/interfaces/ISourceCodeLocation';
-import IDomState, { IStateAndAssertion } from '@ulixee/hero-interfaces/IDomState';
-import IDomStateListenArgs, { IRawCommand } from '@ulixee/hero-interfaces/IDomStateListenArgs';
-import DisconnectedError from '@ulixee/net/errors/DisconnectedError';
+import { bindFunctions } from '@stag-org/commons/lib/utils';
+import Timer from '@stag-org/commons/lib/Timer';
+import Resolvable from '@stag-org/commons/lib/Resolvable';
+import { IJsPath } from '@stag-org/js-path';
+import ISessionMeta from '@stag-org/hero-interfaces/ISessionMeta';
+import IDomStateResult from '@stag-org/hero-interfaces/IDomStateResult';
+import { CanceledPromiseError } from '@stag-org/commons/interfaces/IPendingWaitEvent';
+import ISourceCodeLocation from '@stag-org/commons/interfaces/ISourceCodeLocation';
+import IDomState, { IStateAndAssertion } from '@stag-org/hero-interfaces/IDomState';
+import IDomStateListenArgs, { IRawCommand } from '@stag-org/hero-interfaces/IDomStateListenArgs';
+import DisconnectedError from '@stag-org/net/errors/DisconnectedError';
 import IFlowCommand from '../interfaces/IFlowCommand';
 import CoreTab from './CoreTab';
 

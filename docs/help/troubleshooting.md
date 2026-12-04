@@ -22,7 +22,7 @@ To output logs to the console during operation, you can set the environmental va
 
 ```js
 process.env.DEBUG = "ulx";
-import Hero from '@ulixee/hero';
+import Hero from '@stag-org/hero';
 
 (async () => {
   const hero = new Hero();
@@ -45,7 +45,7 @@ For example:
 
 ```js
 const debug = require('debug')('MyHero');
-const Logger = require('@ulixee/commons/Logger');
+const Logger = require('@stag-org/commons/Logger');
 
 let logId = 0;
 
@@ -94,7 +94,7 @@ From your main script:
 
 ```
 require('./CustomLogger.js');
-const HeroCore = require('@ulixee/hero-core');
+const HeroCore = require('@stag-org/hero-core');
 
 // your code...
 

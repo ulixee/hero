@@ -1,5 +1,5 @@
-import { Agent } from '@ulixee/unblocked-agent';
-import { IJsPath } from '@ulixee/js-path';
+import { Agent } from '@stag-org/unblocked-agent';
+import { IJsPath } from '@stag-org/js-path';
 
 async function run() {
   const agent = new Agent({

@@ -1,8 +1,8 @@
 import * as Fs from 'fs';
-import IUserAgentOption from '@ulixee/unblocked-specification/plugin/IUserAgentOption';
-import { convertMacOsVersionString } from '@ulixee/real-user-agents/lib/OsUtils';
-import getLocalOperatingSystemMeta from '@ulixee/real-user-agents/lib/getLocalOperatingSystemMeta';
-import { findClosestVersionMatch } from '@ulixee/real-user-agents/lib/VersionUtils';
+import IUserAgentOption from '@stag-org/unblocked-specification/plugin/IUserAgentOption';
+import { convertMacOsVersionString } from '@stag-org/real-user-agents/lib/OsUtils';
+import getLocalOperatingSystemMeta from '@stag-org/real-user-agents/lib/getLocalOperatingSystemMeta';
+import { findClosestVersionMatch } from '@stag-org/real-user-agents/lib/VersionUtils';
 import IBrowserData, {
   IDataBrowserConfig,
   IDataClienthello,

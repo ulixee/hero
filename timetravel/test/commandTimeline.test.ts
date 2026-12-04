@@ -1,7 +1,7 @@
 import { Helpers } from '@ulixee/hero-testing';
-import ICommandMeta from '@ulixee/hero-interfaces/ICommandMeta';
-import INavigation from '@ulixee/unblocked-specification/agent/browser/INavigation';
-import { LoadStatus } from '@ulixee/unblocked-specification/agent/browser/Location';
+import ICommandMeta from '@stag-org/hero-interfaces/ICommandMeta';
+import INavigation from '@stag-org/unblocked-specification/agent/browser/INavigation';
+import { LoadStatus } from '@stag-org/unblocked-specification/agent/browser/Location';
 import CommandTimeline from '../lib/CommandTimeline';
 
 afterAll(Helpers.afterAll);

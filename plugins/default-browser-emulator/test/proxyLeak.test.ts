@@ -3,8 +3,8 @@
 /* eslint-disable prefer-rest-params */
 import { ITestKoaServer } from '@ulixee/unblocked-agent-testing/helpers';
 import { Helpers, TestLogger } from '@ulixee/unblocked-agent-testing/index';
-import Pool from '@ulixee/unblocked-agent/lib/Pool';
-import { LocationStatus } from '@ulixee/unblocked-specification/agent/browser/Location';
+import Pool from '@stag-org/unblocked-agent/lib/Pool';
+import { LocationStatus } from '@stag-org/unblocked-specification/agent/browser/Location';
 import BrowserEmulator, { defaultConfig } from '../index';
 import IBrowserEmulatorConfig, { InjectedScript } from '../interfaces/IBrowserEmulatorConfig';
 import type { Args as ErrorArgs } from '../injected-scripts/error';

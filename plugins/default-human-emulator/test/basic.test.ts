@@ -1,11 +1,11 @@
 import {
   IInteractionStep,
   InteractionCommand,
-} from '@ulixee/unblocked-specification/agent/interact/IInteractions';
-import Log from '@ulixee/commons/lib/Logger';
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import * as rectUtils from '@ulixee/unblocked-agent/lib/rectUtils';
-import IInteractionsHelper from '@ulixee/unblocked-specification/agent/interact/IInteractionsHelper';
+} from '@stag-org/unblocked-specification/agent/interact/IInteractions';
+import Log from '@stag-org/commons/lib/Logger';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import * as rectUtils from '@stag-org/unblocked-agent/lib/rectUtils';
+import IInteractionsHelper from '@stag-org/unblocked-specification/agent/interact/IInteractionsHelper';
 import { Helpers, TestLogger } from '@ulixee/unblocked-agent-testing';
 import HumanEmulator from '../index';
 

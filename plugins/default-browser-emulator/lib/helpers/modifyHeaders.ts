@@ -1,7 +1,7 @@
-import { pickRandom } from '@ulixee/commons/lib/utils';
-import IHttpHeaders from '@ulixee/unblocked-specification/agent/net/IHttpHeaders';
-import IHttpResourceLoadDetails from '@ulixee/unblocked-specification/agent/net/IHttpResourceLoadDetails';
-import IEmulationProfile from '@ulixee/unblocked-specification/plugin/IEmulationProfile';
+import { pickRandom } from '@stag-org/commons/lib/utils';
+import IHttpHeaders from '@stag-org/unblocked-specification/agent/net/IHttpHeaders';
+import IHttpResourceLoadDetails from '@stag-org/unblocked-specification/agent/net/IHttpResourceLoadDetails';
+import IEmulationProfile from '@stag-org/unblocked-specification/plugin/IEmulationProfile';
 import IBrowserData, { IDataHeaderOrder, IDataHeaders } from '../../interfaces/IBrowserData';
 import IUserAgentData from '../../interfaces/IUserAgentData';
 

@@ -1,4 +1,4 @@
-import { IPathStep } from '@ulixee/js-path';
+import { IPathStep } from '@stag-org/js-path';
 
 export default class InjectedScriptError extends Error {
   private readonly pathState: { step: IPathStep; index: number };

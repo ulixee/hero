@@ -1,5 +1,5 @@
 import * as Fs from 'fs';
-import IUserAgentOption from '@ulixee/unblocked-specification/plugin/IUserAgentOption';
+import IUserAgentOption from '@stag-org/unblocked-specification/plugin/IUserAgentOption';
 import * as Path from 'path';
 import { IDataBrowserEngineOptions, IDataCore } from '../interfaces/IBrowserData';
 import BrowserData from './BrowserData';

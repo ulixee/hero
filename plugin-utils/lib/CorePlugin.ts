@@ -1,13 +1,13 @@
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
 import ICorePlugin, {
   CorePluginClassDecorator,
   ICorePluginClass,
   ISessionSummary,
-} from '@ulixee/hero-interfaces/ICorePlugin';
-import { PluginTypes } from '@ulixee/hero-interfaces/IPluginTypes';
-import ICorePluginCreateOptions from '@ulixee/hero-interfaces/ICorePluginCreateOptions';
-import IBrowserEngine from '@ulixee/unblocked-specification/agent/browser/IBrowserEngine';
-import ICorePlugins from '@ulixee/hero-interfaces/ICorePlugins';
+} from '@stag-org/hero-interfaces/ICorePlugin';
+import { PluginTypes } from '@stag-org/hero-interfaces/IPluginTypes';
+import ICorePluginCreateOptions from '@stag-org/hero-interfaces/ICorePluginCreateOptions';
+import IBrowserEngine from '@stag-org/unblocked-specification/agent/browser/IBrowserEngine';
+import ICorePlugins from '@stag-org/hero-interfaces/ICorePlugins';
 
 @CorePluginClassDecorator
 export default class CorePlugin implements ICorePlugin {

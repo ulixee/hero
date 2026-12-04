@@ -1,8 +1,8 @@
 import IDevtoolsSession, {
   Protocol,
-} from '@ulixee/unblocked-specification/agent/browser/IDevtoolsSession';
-import { IPage } from '@ulixee/unblocked-specification/agent/browser/IPage';
-import IEmulationProfile from '@ulixee/unblocked-specification/plugin/IEmulationProfile';
+} from '@stag-org/unblocked-specification/agent/browser/IDevtoolsSession';
+import { IPage } from '@stag-org/unblocked-specification/agent/browser/IPage';
+import IEmulationProfile from '@stag-org/unblocked-specification/plugin/IEmulationProfile';
 
 export default async function setScreensize(
   emulationProfile: IEmulationProfile,

@@ -1,4 +1,4 @@
-import '@ulixee/commons/lib/SourceMapSupport';
+import '@stag-org/commons/lib/SourceMapSupport';
 import AssignmentsClient from '@double-agent/runner/lib/AssignmentsClient';
 import { getLocalDataPath } from '../paths';
 

@@ -1,5 +1,5 @@
-import { IBoundLog } from '@ulixee/commons/interfaces/ILog';
-import Log from '@ulixee/commons/lib/Logger';
+import { IBoundLog } from '@stag-org/commons/interfaces/ILog';
+import Log from '@stag-org/commons/lib/Logger';
 import Session from './Session';
 import Tab from './Tab';
 import { ICommandableTarget } from './CommandRunner';

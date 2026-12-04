@@ -1,6 +1,6 @@
 import { Helpers, Hero } from '@ulixee/hero-testing';
 import { ITestKoaServer } from '@ulixee/hero-testing/helpers';
-import DomState from '@ulixee/hero/lib/DomState';
+import DomState from '@stag-org/hero/lib/DomState';
 
 let koaServer: ITestKoaServer;
 beforeAll(async () => {

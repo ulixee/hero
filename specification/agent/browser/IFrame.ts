@@ -1,5 +1,5 @@
-import type ITypedEventEmitter from '@ulixee/commons/interfaces/ITypedEventEmitter';
-import { IJsPath } from '@ulixee/js-path';
+import type ITypedEventEmitter from '@stag-org/commons/interfaces/ITypedEventEmitter';
+import { IJsPath } from '@stag-org/js-path';
 import { IElementInteractVerification, IInteractionGroups } from '../interact/IInteractions';
 import IDevtoolsSession from './IDevtoolsSession';
 import { IFrameNavigations } from './IFrameNavigations';

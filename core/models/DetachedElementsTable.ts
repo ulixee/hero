@@ -1,6 +1,6 @@
 import { Database as SqliteDatabase } from 'better-sqlite3';
-import SqliteTable from '@ulixee/commons/lib/SqliteTable';
-import IDetachedElement from '@ulixee/hero-interfaces/IDetachedElement';
+import SqliteTable from '@stag-org/commons/lib/SqliteTable';
+import IDetachedElement from '@stag-org/hero-interfaces/IDetachedElement';
 import { formatJsPath } from '../lib/CommandFormatter';
 
 export default class DetachedElementsTable extends SqliteTable<IDetachedElement & { id?: number }> {
